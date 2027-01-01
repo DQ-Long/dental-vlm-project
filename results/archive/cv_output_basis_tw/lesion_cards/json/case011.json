@@ -1,0 +1,45 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "case011",
+  "card_count": 1,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "case011",
+      "lesion_id": "L1",
+      "tooth_fdi": "46",
+      "tooth_name": "右下第一磨牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.607,
+      "center_rel_x": 0.657,
+      "size_px": [
+        93,
+        82
+      ],
+      "size_ratio": [
+        0.337,
+        0.197
+      ],
+      "size_level": "medium",
+      "size_level_cn": "中等",
+      "size_desc": "约 93×82 像素，占牙位框宽 34%、高 20%（中等）",
+      "tooth_bbox": [
+        489.5,
+        130.1,
+        765.5,
+        546.1
+      ],
+      "lesion_bbox": [
+        624.2,
+        341.8,
+        717.3,
+        423.8
+      ]
+    }
+  ]
+}

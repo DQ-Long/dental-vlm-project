@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_679",
+  "lesion_id": "L1",
+  "tooth_fdi": "37",
+  "tooth_name": "左下第二磨牙",
+  "lesion_category": "periapical_lesion",
+  "lesion_category_cn": "periapical_lesion",
+  "confidence": 0.11,
+  "confidence_str": "0.11",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.508,
+  "center_rel_x": 0.498,
+  "size_px": [
+    296,
+    288
+  ],
+  "size_ratio": [
+    1.009,
+    1.016
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 296×288 像素，占牙位框宽 101%、高 102%（大）",
+  "tooth_bbox": [
+    2022.3,
+    763.3,
+    2316.3,
+    1046.3
+  ],
+  "lesion_bbox": [
+    2020.4,
+    763.1,
+    2316.9,
+    1050.8
+  ]
+}

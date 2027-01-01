@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_94",
+  "lesion_id": "L3",
+  "tooth_fdi": "37",
+  "tooth_name": "左下第二磨牙",
+  "lesion_category": "caries",
+  "lesion_category_cn": "龋",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "coronal",
+  "position_relative_cn": "冠部",
+  "position_source": "category_prior",
+  "center_rel_y": 0.463,
+  "center_rel_x": 0.466,
+  "size_px": [
+    242,
+    277
+  ],
+  "size_ratio": [
+    0.957,
+    0.894
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 242×277 像素，占牙位框宽 96%、高 89%（大）",
+  "tooth_bbox": [
+    1983.0,
+    878.0,
+    2236.0,
+    1188.0
+  ],
+  "lesion_bbox": [
+    1980.0,
+    883.0,
+    2222.0,
+    1160.0
+  ]
+}

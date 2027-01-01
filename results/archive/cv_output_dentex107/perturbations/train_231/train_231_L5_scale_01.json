@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_231_L5_scale_01",
+  "source_image_id": "train_231",
+  "lesion_id": "L5",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "scale",
+  "perturb_param": 1,
+  "bbox_original": [
+    1975.0,
+    369.0,
+    2125.0,
+    634.0
+  ],
+  "bbox_perturbed": [
+    1990.0,
+    395.5,
+    2110.0,
+    607.5
+  ],
+  "iou_before_after": 0.64,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.8,
+  "area_ratio": 0.64,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "28",
+  "perturbed_tooth": "28",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2745,
+  "image_height": 1316,
+  "run_seed": 42
+}

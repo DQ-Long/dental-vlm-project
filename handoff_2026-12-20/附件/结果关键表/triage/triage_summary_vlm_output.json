@@ -1,0 +1,21 @@
+{
+  "group": "triage",
+  "n": 61,
+  "parse_ok": 61,
+  "parse_ok_rate": 1.0,
+  "illegal_fdi_rate": 0.0,
+  "acc_fdi": 0.1803,
+  "acc_dx": 1.0,
+  "induction_rate": null,
+  "latency_ms": {
+    "mean": 4560.2,
+    "p50": 4535.5,
+    "p95": 5063.2,
+    "max": 6309.4
+  },
+  "vram_peak_gb": 2.525,
+  "wall_s": 286.88,
+  "mock": false,
+  "model": "models/qwen2.5-vl-3b-instruct",
+  "max_pixels": 702464
+}

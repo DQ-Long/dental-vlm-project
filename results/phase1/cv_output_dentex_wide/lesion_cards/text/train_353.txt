@@ -1,0 +1,27 @@
+[病灶卡] image_id=train_353 lesion_id=L1
+牙位: 48 (右下第三磨牙)
+类别: impacted_tooth (impacted_tooth)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 194×323 像素，占牙位框宽 100%、高 100%（大）
+
+[病灶卡] image_id=train_353 lesion_id=L2
+牙位: 38 (左下第三磨牙)
+类别: impacted_tooth (impacted_tooth)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 206×347 像素，占牙位框宽 100%、高 100%（大）
+
+[病灶卡] image_id=train_353 lesion_id=L3
+牙位: 18 (右上第三磨牙)
+类别: impacted_tooth (impacted_tooth)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 194×255 像素，占牙位框宽 100%、高 100%（大）
+
+[病灶卡] image_id=train_353 lesion_id=L4
+牙位: 28 (左上第三磨牙)
+类别: impacted_tooth (impacted_tooth)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 198×264 像素，占牙位框宽 100%、高 100%（大）

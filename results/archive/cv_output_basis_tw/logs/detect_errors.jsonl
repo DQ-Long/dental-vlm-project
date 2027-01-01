@@ -1,0 +1,7 @@
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.369832, margin=0.074081）", "image_id": "case003", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.375009, margin=0.029032）", "image_id": "case008", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.408239, margin=0.119228）", "image_id": "case016", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.42818, margin=0.142117）", "image_id": "case021", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.410995, margin=0.033475）", "image_id": "case023", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.380438, margin=0.088665）", "image_id": "case026", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.318073, margin=0.01297）", "image_id": "case036", "lesion_id": "L1", "level": "warn"}

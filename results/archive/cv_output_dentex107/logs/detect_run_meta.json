@@ -1,0 +1,29 @@
+{
+  "backend": "gt",
+  "weights": "n/a",
+  "imgsz": 1024,
+  "conf": 0.25,
+  "iou": 0.7,
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_capability": "12.0",
+  "gpu_total_gb": 7.96,
+  "gpu_peak_alloc_gb": null,
+  "python": "3.13.15",
+  "seed": 42,
+  "data_root": "data/dentex",
+  "annotation_format": "coco",
+  "stats": {
+    "images": 103,
+    "teeth": 528,
+    "lesions": 686,
+    "assigned": 683,
+    "uncertain": 3,
+    "schema_invalid_images": 0,
+    "mean_total_ms": 0.01,
+    "max_total_ms": 0.03,
+    "p95_total_ms": 0.01
+  },
+  "unknown_yolo_classes": {},
+  "note": "backend=gt 为 oracle（直接用标注框当检测结果），仅用于验证流水线正确性与扰动可行性，不可作为检测精度证据；牙科检测精度需在 DENTEX/PanoraDent 上以 backend=yolo 复测。"
+}

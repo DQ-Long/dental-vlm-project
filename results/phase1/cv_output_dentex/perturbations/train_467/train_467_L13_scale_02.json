@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_467_L13_scale_02",
+  "source_image_id": "train_467",
+  "lesion_id": "L13",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 2,
+  "bbox_original": [
+    804.0,
+    844.0,
+    923.0,
+    1187.0
+  ],
+  "bbox_perturbed": [
+    809.95,
+    861.15,
+    917.05,
+    1169.85
+  ],
+  "iou_before_after": 0.81,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.9,
+  "area_ratio": 0.81,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "44",
+  "perturbed_tooth": "44",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2540,
+  "image_height": 1504,
+  "run_seed": 42
+}

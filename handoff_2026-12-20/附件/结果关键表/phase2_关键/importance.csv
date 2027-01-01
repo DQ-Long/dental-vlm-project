@@ -1,0 +1,10 @@
+﻿feature,delta_auroc
+dist_sep_pct,0.0144
+img_contrast,0.0036
+neighbor_overlap,0.0001
+cls_conf,0.0
+iou_box,-0.0001
+img_std,-0.0008
+les_area,-0.0025
+img_mean,-0.0045
+les_aspect,-0.008

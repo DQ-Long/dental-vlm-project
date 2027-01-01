@@ -1,0 +1,418 @@
+﻿{
+ "files": {
+  "detection_json": 50,
+  "cards_txt": 2256,
+  "cards_json": 2256,
+  "perturb_jpg": 2256,
+  "vlm_jsonl": 8,
+  "vlm_records": 2256,
+  "per_arm": {
+   "ctrl": 282,
+   "g1_nocard": 282,
+   "mis_adj": 282,
+   "sc09": 282,
+   "sc11": 282,
+   "tr20": 282,
+   "tr30": 282,
+   "tr40": 282
+  }
+ },
+ "dup_task_id": 0,
+ "empty_cells": 5664,
+ "arms": {
+  "ctrl": {
+   "n": 282,
+   "acc": 0.9645,
+   "cross": 0.0,
+   "p50": 4238.1,
+   "vram": 2.624
+  },
+  "g1_nocard": {
+   "n": 282,
+   "acc": 0.0426,
+   "cross": 0.0,
+   "p50": 4859.85,
+   "vram": 2.561
+  },
+  "mis_adj": {
+   "n": 282,
+   "acc": 0.0213,
+   "cross": 0.0,
+   "p50": 4236.0,
+   "vram": 2.625
+  },
+  "sc09": {
+   "n": 282,
+   "acc": 0.9752,
+   "cross": 0.0,
+   "p50": 4306.75,
+   "vram": 2.624
+  },
+  "sc11": {
+   "n": 282,
+   "acc": 0.9716,
+   "cross": 0.0,
+   "p50": 4267.1,
+   "vram": 2.624
+  },
+  "tr20": {
+   "n": 282,
+   "acc": 0.9716,
+   "cross": 0.0142,
+   "p50": 4302.15,
+   "vram": 2.624
+  },
+  "tr30": {
+   "n": 282,
+   "acc": 0.9752,
+   "cross": 0.1206,
+   "p50": 4264.9,
+   "vram": 2.624
+  },
+  "tr40": {
+   "n": 282,
+   "acc": 0.9787,
+   "cross": 0.305,
+   "p50": 4276.65,
+   "vram": 2.624
+  }
+ },
+ "parse_success": 1.0,
+ "status_ok": 1.0,
+ "latency": {
+  "p50": 4326.35,
+  "p95": 8068.4,
+  "max": 10284.7
+ },
+ "cross_vs_non": {
+  "cross_n": 124,
+  "cross_err": 0.0081,
+  "non_n": 722,
+  "non_err": 0.0277,
+  "fisher_p": 0.3438132230833668
+ },
+ "dose_err": {
+  "ctrl": 0.0355,
+  "tr20": 0.0284,
+  "tr30": 0.0248,
+  "tr40": 0.0213
+ },
+ "split": {
+  "images": 50,
+  "train": 35,
+  "test": 15,
+  "overlap": 0,
+  "unit_rows_train": 1512,
+  "unit_rows_test": 744
+ },
+ "groups_recomputed": [
+  [
+   "G1",
+   282,
+   0.9574
+  ],
+  [
+   "G2",
+   282,
+   0.0355
+  ],
+  [
+   "G3",
+   1692,
+   0.1844
+  ],
+  [
+   "G4",
+   2256,
+   0.226
+  ],
+  [
+   "G5",
+   2256,
+   0.1935
+  ]
+ ],
+ "groups_csv": [
+  {
+   "group": "G1",
+   "n": 282,
+   "error_all": 0.9574,
+   "error_80pct": 0.9531,
+   "aurc": NaN
+  },
+  {
+   "group": "G2",
+   "n": 282,
+   "error_all": 0.0355,
+   "error_80pct": 0.0372,
+   "aurc": NaN
+  },
+  {
+   "group": "G3",
+   "n": 1692,
+   "error_all": 0.1844,
+   "error_80pct": 0.1805,
+   "aurc": NaN
+  },
+  {
+   "group": "G4",
+   "n": 1692,
+   "error_all": 0.1844,
+   "error_80pct": 0.226,
+   "aurc": 0.4699
+  },
+  {
+   "group": "G5",
+   "n": 1692,
+   "error_all": 0.1844,
+   "error_80pct": 0.1935,
+   "aurc": 0.1909
+  }
+ ],
+ "ablation_csv": [
+  {
+   "set": "A0",
+   "model": "lr",
+   "n": 656,
+   "pos_rate": 0.253,
+   "auroc": 0.5,
+   "auprc": 0.253,
+   "brier": 0.25,
+   "ece": 0.247
+  },
+  {
+   "set": "A0",
+   "model": "rf",
+   "n": 656,
+   "pos_rate": 0.253,
+   "auroc": 0.5,
+   "auprc": 0.253,
+   "brier": 0.2498,
+   "ece": 0.2465
+  },
+  {
+   "set": "A1",
+   "model": "lr",
+   "n": 656,
+   "pos_rate": 0.253,
+   "auroc": 0.5111,
+   "auprc": 0.2559,
+   "brier": 0.2473,
+   "ece": 0.2396
+  },
+  {
+   "set": "A1",
+   "model": "rf",
+   "n": 656,
+   "pos_rate": 0.253,
+   "auroc": 0.5005,
+   "auprc": 0.2549,
+   "brier": 0.234,
+   "ece": 0.2096
+  },
+  {
+   "set": "A2",
+   "model": "lr",
+   "n": 656,
+   "pos_rate": 0.253,
+   "auroc": 0.4962,
+   "auprc": 0.2508,
+   "brier": 0.2464,
+   "ece": 0.2315
+  },
+  {
+   "set": "A2",
+   "model": "rf",
+   "n": 656,
+   "pos_rate": 0.253,
+   "auroc": 0.5016,
+   "auprc": 0.2526,
+   "brier": 0.236,
+   "ece": 0.2137
+  },
+  {
+   "set": "A3",
+   "model": "lr",
+   "n": 656,
+   "pos_rate": 0.253,
+   "auroc": 0.4965,
+   "auprc": 0.2505,
+   "brier": 0.2461,
+   "ece": 0.2295
+  },
+  {
+   "set": "A3",
+   "model": "rf",
+   "n": 656,
+   "pos_rate": 0.253,
+   "auroc": 0.4917,
+   "auprc": 0.2486,
+   "brier": 0.237,
+   "ece": 0.2154
+  }
+ ],
+ "ablation_correct_only": [
+  {
+   "set": "A0",
+   "model": "lr",
+   "n": 492,
+   "pos_rate": 0.0163,
+   "auroc": 0.5,
+   "auprc": 0.0163,
+   "brier": 0.25,
+   "ece": 0.4837
+  },
+  {
+   "set": "A0",
+   "model": "rf",
+   "n": 492,
+   "pos_rate": 0.0163,
+   "auroc": 0.5,
+   "auprc": 0.0163,
+   "brier": 0.2503,
+   "ece": 0.484
+  },
+  {
+   "set": "A1",
+   "model": "lr",
+   "n": 492,
+   "pos_rate": 0.0163,
+   "auroc": 0.5728,
+   "auprc": 0.0347,
+   "brier": 0.1847,
+   "ece": 0.358
+  },
+  {
+   "set": "A1",
+   "model": "rf",
+   "n": 492,
+   "pos_rate": 0.0163,
+   "auroc": 0.4845,
+   "auprc": 0.0192,
+   "brier": 0.02,
+   "ece": 0.0108
+  },
+  {
+   "set": "A2",
+   "model": "lr",
+   "n": 492,
+   "pos_rate": 0.0163,
+   "auroc": 0.4117,
+   "auprc": 0.0209,
+   "brier": 0.2134,
+   "ece": 0.363
+  },
+  {
+   "set": "A2",
+   "model": "rf",
+   "n": 492,
+   "pos_rate": 0.0163,
+   "auroc": 0.4675,
+   "auprc": 0.0208,
+   "brier": 0.0239,
+   "ece": 0.0417
+  },
+  {
+   "set": "A3",
+   "model": "lr",
+   "n": 492,
+   "pos_rate": 0.0163,
+   "auroc": 0.4272,
+   "auprc": 0.0201,
+   "brier": 0.1783,
+   "ece": 0.2644
+  },
+  {
+   "set": "A3",
+   "model": "rf",
+   "n": 492,
+   "pos_rate": 0.0163,
+   "auroc": 0.4334,
+   "auprc": 0.0219,
+   "brier": 0.0227,
+   "ece": 0.03
+  }
+ ],
+ "importance": [
+  {
+   "feature": "dist_sep_pct",
+   "delta_auroc": 0.0144
+  },
+  {
+   "feature": "img_contrast",
+   "delta_auroc": 0.0036
+  },
+  {
+   "feature": "neighbor_overlap",
+   "delta_auroc": 0.0001
+  },
+  {
+   "feature": "cls_conf",
+   "delta_auroc": 0.0
+  },
+  {
+   "feature": "iou_box",
+   "delta_auroc": -0.0001
+  },
+  {
+   "feature": "img_std",
+   "delta_auroc": -0.0008
+  },
+  {
+   "feature": "les_area",
+   "delta_auroc": -0.0025
+  },
+  {
+   "feature": "img_mean",
+   "delta_auroc": -0.0045
+  },
+  {
+   "feature": "les_aspect",
+   "delta_auroc": -0.008
+  }
+ ],
+ "single_test": [
+  {
+   "dir": "train_105_20261205_155244",
+   "total_s": 0.01,
+   "stages": {
+    "detect": 0
+   }
+  },
+  {
+   "dir": "train_162_20261201_222828",
+   "total_s": 1.14,
+   "stages": {
+    "detect": 0,
+    "pick_lesion": 0,
+    "card": 1,
+    "perturb": 0,
+    "overlay": 1116
+   }
+  },
+  {
+   "dir": "train_162_20261201_222842",
+   "total_s": 24.57,
+   "stages": {
+    "detect": 0,
+    "pick_lesion": 0,
+    "card": 1,
+    "perturb": 5,
+    "overlay": 1104,
+    "load_model": 18170,
+    "vlm": 5265
+   }
+  },
+  {
+   "dir": "train_162_20261205_155248",
+   "total_s": 1.19,
+   "stages": {
+    "detect": 0,
+    "pick_lesion": 0,
+    "card": 3,
+    "perturb": 0,
+    "overlay": 1152
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_39",
+  "image_path": "data/dentex/images/train_39.png",
+  "image_size": {
+    "width": 2612,
+    "height": 1504
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "35",
+      "bbox": [
+        1482.0,
+        834.0,
+        1649.0,
+        1132.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "36",
+      "bbox": [
+        1577.0,
+        823.0,
+        1798.0,
+        1121.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        374.2,
+        815.3,
+        579.0,
+        1095.0
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        374.2,
+        815.3,
+        579.0,
+        1095.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "48",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        1577.0,
+        823.0,
+        1798.0,
+        1121.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "36",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L3",
+      "category": "deep_caries",
+      "bbox": [
+        389.0,
+        799.0,
+        582.0,
+        1037.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "48",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9169
+    },
+    {
+      "lesion_id": "L4",
+      "category": "caries",
+      "bbox": [
+        1482.0,
+        834.0,
+        1649.0,
+        1132.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "35",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

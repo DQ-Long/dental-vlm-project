@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_395_L1_translate_12",
+  "source_image_id": "train_395",
+  "lesion_id": "L1",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "translate",
+  "perturb_param": 12,
+  "bbox_original": [
+    1018.0,
+    771.0,
+    1218.0,
+    1093.0
+  ],
+  "bbox_perturbed": [
+    1029.31,
+    782.31,
+    1229.31,
+    1104.31
+  ],
+  "iou_before_after": 0.835339,
+  "center_offset_px": 16.0,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "46",
+  "perturbed_tooth": "46",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 8.0,
+    "dx": 11.3137
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42
+}

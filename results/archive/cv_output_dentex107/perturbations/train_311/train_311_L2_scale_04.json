@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_311_L2_scale_04",
+  "source_image_id": "train_311",
+  "lesion_id": "L2",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 4,
+  "bbox_original": [
+    1599.0,
+    745.6,
+    1738.6,
+    1080.1
+  ],
+  "bbox_perturbed": [
+    1592.02,
+    728.88,
+    1745.58,
+    1096.82
+  ],
+  "iou_before_after": 0.826446,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.1,
+  "area_ratio": 1.21,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "35",
+  "perturbed_tooth": "35",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2714,
+  "image_height": 1316,
+  "run_seed": 42
+}

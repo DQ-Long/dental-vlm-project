@@ -1,0 +1,236 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_576",
+  "image_path": "data/dentex/images/train_576.png",
+  "image_size": {
+    "width": 2758,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.05,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "16",
+      "bbox": [
+        896.2,
+        427.6,
+        1029.5,
+        755.5
+      ],
+      "confidence": 0.1766
+    },
+    {
+      "tooth_id": "17",
+      "bbox": [
+        1768.2,
+        449.8,
+        1924.4,
+        789.2
+      ],
+      "confidence": 0.1294
+    },
+    {
+      "tooth_id": "18",
+      "bbox": [
+        769.0,
+        440.4,
+        909.0,
+        749.4
+      ],
+      "confidence": 0.0651
+    },
+    {
+      "tooth_id": "25",
+      "bbox": [
+        1686.0,
+        394.6,
+        1809.9,
+        771.6
+      ],
+      "confidence": 0.056
+    },
+    {
+      "tooth_id": "26",
+      "bbox": [
+        898.2,
+        432.3,
+        1035.6,
+        755.5
+      ],
+      "confidence": 0.1943
+    },
+    {
+      "tooth_id": "27",
+      "bbox": [
+        1769.5,
+        452.5,
+        1925.8,
+        789.8
+      ],
+      "confidence": 0.0792
+    },
+    {
+      "tooth_id": "28",
+      "bbox": [
+        769.0,
+        439.7,
+        909.0,
+        756.2
+      ],
+      "confidence": 0.0573
+    },
+    {
+      "tooth_id": "35",
+      "bbox": [
+        1626.8,
+        800.6,
+        1764.2,
+        1079.4
+      ],
+      "confidence": 0.0833
+    },
+    {
+      "tooth_id": "45",
+      "bbox": [
+        1624.1,
+        801.3,
+        1761.5,
+        1081.4
+      ],
+      "confidence": 0.1376
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        894.2,
+        424.9,
+        1036.9,
+        754.1
+      ],
+      "confidence": 0.4341,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9406
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        1768.2,
+        434.3,
+        1927.1,
+        783.8
+      ],
+      "confidence": 0.3276,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9395
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        767.6,
+        437.7,
+        907.7,
+        754.1
+      ],
+      "confidence": 0.2095,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9841
+    },
+    {
+      "lesion_id": "L4",
+      "category": "caries",
+      "bbox": [
+        1613.3,
+        799.9,
+        1780.3,
+        1080.0
+      ],
+      "confidence": 0.1294,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.8186
+    },
+    {
+      "lesion_id": "L5",
+      "category": "caries",
+      "bbox": [
+        1006.6,
+        773.0,
+        1135.9,
+        1094.9
+      ],
+      "confidence": 0.0967,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 181.97,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L6",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1593.1,
+        800.6,
+        1773.6,
+        1083.4
+      ],
+      "confidence": 0.0927,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.7539
+    },
+    {
+      "lesion_id": "L7",
+      "category": "caries",
+      "bbox": [
+        1092.2,
+        782.4,
+        1218.7,
+        1086.8
+      ],
+      "confidence": 0.092,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": null,
+      "overlap_ratio": null
+    },
+    {
+      "lesion_id": "L8",
+      "category": "caries",
+      "bbox": [
+        1686.0,
+        398.6,
+        1804.6,
+        764.2
+      ],
+      "confidence": 0.0753,
+      "tooth_id": "25",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 49.28,
+    "inference": 32.85,
+    "postprocess": 1.69,
+    "total": 0.0
+  }
+}

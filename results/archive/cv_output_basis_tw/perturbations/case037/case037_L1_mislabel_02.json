@@ -1,0 +1,77 @@
+{
+  "perturb_id": "case037_L1_mislabel_02",
+  "source_image_id": "case037",
+  "lesion_id": "L1",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "mislabel",
+  "perturb_param": 2,
+  "bbox_original": [
+    211.3,
+    422.7,
+    249.9,
+    460.3
+  ],
+  "bbox_perturbed": [
+    211.3,
+    422.7,
+    249.9,
+    460.3
+  ],
+  "iou_before_after": 1.0,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "36",
+  "perturbed_tooth": "46",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": "severe",
+  "image_width": 1600,
+  "image_height": 800,
+  "run_seed": 42,
+  "card_json": {
+    "schema_version": "card_v1",
+    "image_id": "case037",
+    "lesion_id": "L1",
+    "tooth_fdi": "46",
+    "tooth_name": "右下第一磨牙",
+    "lesion_category": "periapical_radiolucency",
+    "lesion_category_cn": "根尖周透射影",
+    "confidence": 1.0,
+    "confidence_str": "1.00",
+    "position_relative": "furcation",
+    "position_relative_cn": "根分叉区",
+    "center_rel_y": 0.661,
+    "center_rel_x": 0.53,
+    "size_px": [
+      39,
+      38
+    ],
+    "size_ratio": [
+      0.21,
+      0.09
+    ],
+    "size_level": "medium",
+    "size_level_cn": "中等",
+    "size_desc": "约 39×38 像素，占牙位框宽 21%、高 9%（中等）",
+    "tooth_bbox": [
+      133.0,
+      166.6,
+      317.0,
+      582.6
+    ],
+    "lesion_bbox": [
+      211.3,
+      422.7,
+      249.9,
+      460.3
+    ]
+  },
+  "card_text": "[病灶卡] image_id=case037 lesion_id=L1\n牙位: 46 (右下第一磨牙)\n类别: 根尖周透射影 (periapical_radiolucency)\n置信度: 1.00\n位置: 根分叉区 (furcation，中心相对牙位框 y=0.66)\n尺寸: 约 39×38 像素，占牙位框宽 21%、高 9%（中等）"
+}

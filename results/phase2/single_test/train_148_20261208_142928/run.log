@@ -1,0 +1,5 @@
+[2026-12-08 14:29:28] == train_148 | perturb=translate | backend=gt
+[2026-12-08 14:29:28] 检测完成：牙位 10 个、病灶 10 个（2872x1504）
+[2026-12-08 14:29:28] 病灶卡：L1 → 48 / impacted_tooth
+[2026-12-08 14:29:28] 扰动：translate #10 iou=0.8182 cross=false clip=False
+[2026-12-08 14:29:37] VLM：6770.6ms tokens_in=1299 out=62 vram=2.61GB parse=ok

@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_39_L3_scale_05",
+  "source_image_id": "train_39",
+  "lesion_id": "L3",
+  "lesion_category": "deep_caries",
+  "perturb_type": "scale",
+  "perturb_param": 5,
+  "bbox_original": [
+    389.0,
+    799.0,
+    582.0,
+    1037.0
+  ],
+  "bbox_perturbed": [
+    369.7,
+    775.2,
+    601.3,
+    1060.8
+  ],
+  "iou_before_after": 0.694444,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.2,
+  "area_ratio": 1.44,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "48",
+  "perturbed_tooth": "48",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2612,
+  "image_height": 1504,
+  "run_seed": 42
+}

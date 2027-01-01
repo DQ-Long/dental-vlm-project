@@ -1,0 +1,4 @@
+﻿group,n,parse_ok,parse_rate,acc_fdi,acc_ci95_low,acc_ci95_high,acc_dx,induction_rate,illegal_fdi_rate,lat_p50_ms,lat_p95_ms,vram_peak_gb
+B1,68,68,1.0,0.0441,0.0151,0.1219,0.0882,,0.0,7802.1,8531.2,2.561
+B2,68,68,1.0,0.9853,0.9213,0.9974,1.0,,0.0,4477.5,4647.4,2.62
+B3,64,64,1.0,0.0,0.0,0.0566,1.0,1.0,0.0,4549.5,6960.5,2.62

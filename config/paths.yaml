@@ -1,0 +1,32 @@
+# 全局路径与运行参数（F 盘，禁止系统盘临时目录）
+root: F:/dental-vlm-project
+
+data:
+  root: data
+  images: data/images
+  annotations: data/annotations          # COCO JSON 所在目录
+  labels: data/labels                    # YOLO TXT 所在目录
+  demo_root: data/demo                   # 合成数据（仅方法学验证）
+
+out:
+  base: results/phase1/cv_output
+  detection: results/phase1/cv_output/detection
+  perturbations: results/phase1/cv_output/perturbations
+  lesion_cards: results/phase1/cv_output/lesion_cards
+  logs: results/phase1/cv_output/logs
+
+runtime:
+  device: cuda:0
+  batch_size: 1
+  imgsz: 1024
+  half: true
+  conf: 0.25
+  iou: 0.7
+  seed: 42
+  max_det: 300
+  # 提示词要求"空闲显存 >= 8GB"，但本机整卡仅 8GB，物理不可满足。
+  # 依据 docs/PLAN.md 冲突 C2，阈值降为 5GB 放行；如换卡请调回 8。
+  min_free_vram_gb: 5.0
+  imgsz_fallback: [1024, 896, 768]
+
+weights_dir: weights

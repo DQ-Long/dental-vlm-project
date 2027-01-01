@@ -1,0 +1,111 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_684",
+  "image_path": "data/dentex/images/train_684.png",
+  "image_size": {
+    "width": 2694,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "16",
+      "bbox": [
+        819.5,
+        436.7,
+        987.9,
+        761.6
+      ],
+      "confidence": 0.3191
+    },
+    {
+      "tooth_id": "46",
+      "bbox": [
+        1657.4,
+        709.7,
+        1867.9,
+        1051.7
+      ],
+      "confidence": 0.2886
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        656.4,
+        714.3,
+        889.2,
+        1019.5
+      ],
+      "confidence": 0.4668
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        1960.0,
+        718.2,
+        2238.9,
+        957.6
+      ],
+      "confidence": 0.4426
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        660.7,
+        716.9,
+        889.2,
+        1011.6
+      ],
+      "confidence": 0.5391,
+      "tooth_id": "47",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        1725.8,
+        432.8,
+        1904.7,
+        747.2
+      ],
+      "confidence": 0.5,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 119.7,
+      "overlap_ratio": 0.0947
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        822.1,
+        443.3,
+        987.9,
+        760.3
+      ],
+      "confidence": 0.4668,
+      "tooth_id": "16",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 62.95,
+    "inference": 41.97,
+    "postprocess": 0.36,
+    "total": 0.0
+  }
+}

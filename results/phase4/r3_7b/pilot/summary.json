@@ -1,0 +1,53 @@
+{
+  "n": 20,
+  "quant": [
+    "bnb_nf4"
+  ],
+  "parse_rate": 1.0,
+  "fdi_acc": 0.75,
+  "fdi_acc_3b_matched": 0.7,
+  "latency_ms": {
+    "mean": 6272.88,
+    "median": 6238.4,
+    "min": 5964.8,
+    "max": 7091.6
+  },
+  "vram_peak_gb": {
+    "mean": 6.17155,
+    "max": 6.186
+  },
+  "groups": {
+    "correct_card": {
+      "n": 5,
+      "parse_rate_7b": 1.0,
+      "fdi_acc_7b": 1.0,
+      "fdi_acc_3b": 1.0,
+      "matched_3b": 5,
+      "fdi_acc_diff_7b_minus_3b": 0.0
+    },
+    "h1_cross": {
+      "n": 5,
+      "parse_rate_7b": 1.0,
+      "fdi_acc_7b": 1.0,
+      "fdi_acc_3b": 1.0,
+      "matched_3b": 5,
+      "fdi_acc_diff_7b_minus_3b": 0.0
+    },
+    "h1_nocross": {
+      "n": 5,
+      "parse_rate_7b": 1.0,
+      "fdi_acc_7b": 1.0,
+      "fdi_acc_3b": 0.8,
+      "matched_3b": 5,
+      "fdi_acc_diff_7b_minus_3b": 0.2
+    },
+    "wrong_card": {
+      "n": 5,
+      "parse_rate_7b": 1.0,
+      "fdi_acc_7b": 0.0,
+      "fdi_acc_3b": 0.0,
+      "matched_3b": 5,
+      "fdi_acc_diff_7b_minus_3b": 0.0
+    }
+  }
+}

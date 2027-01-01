@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_171_L7_scale_04",
+  "source_image_id": "train_171",
+  "lesion_id": "L7",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 4,
+  "bbox_original": [
+    1634.0,
+    765.0,
+    1738.8,
+    1101.0
+  ],
+  "bbox_perturbed": [
+    1628.76,
+    748.2,
+    1744.04,
+    1117.8
+  ],
+  "iou_before_after": 0.826446,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.1,
+  "area_ratio": 1.21,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "34",
+  "perturbed_tooth": "34",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2882,
+  "image_height": 1316,
+  "run_seed": 42
+}

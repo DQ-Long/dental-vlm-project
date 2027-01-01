@@ -1,0 +1,80 @@
+{
+  "image_id": "train_162",
+  "image_path": "data/dentex/images/train_162.png",
+  "width": 2952,
+  "height": 1316,
+  "teeth": [
+    {
+      "tooth_id": "36",
+      "bbox": [
+        1826.0,
+        719.0,
+        2025.0,
+        1012.0
+      ]
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        2084.0,
+        669.0,
+        2279.0,
+        939.0
+      ]
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "deep_caries",
+      "bbox": [
+        1826.0,
+        719.0,
+        2025.0,
+        1012.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "36",
+      "pairing_status": "assigned"
+    },
+    {
+      "lesion_id": "L2",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        2084.0,
+        669.0,
+        2279.0,
+        939.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "38",
+      "pairing_status": "assigned"
+    },
+    {
+      "lesion_id": "L3",
+      "category": "deep_caries",
+      "bbox": [
+        1826.0,
+        719.0,
+        2025.0,
+        1012.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "36",
+      "pairing_status": "assigned"
+    },
+    {
+      "lesion_id": "L4",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        2084.0,
+        669.0,
+        2279.0,
+        939.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "38",
+      "pairing_status": "assigned"
+    }
+  ]
+}

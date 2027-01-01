@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_467_L9_translate_15",
+  "source_image_id": "train_467",
+  "lesion_id": "L9",
+  "lesion_category": "caries",
+  "perturb_type": "translate",
+  "perturb_param": 15,
+  "bbox_original": [
+    576.0,
+    848.0,
+    765.0,
+    1154.0
+  ],
+  "bbox_perturbed": [
+    600.06,
+    872.06,
+    789.06,
+    1178.06
+  ],
+  "iou_before_after": 0.672399,
+  "center_offset_px": 34.02,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "46",
+  "perturbed_tooth": "46",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 18.0,
+    "dx": 24.0558
+  },
+  "boundary": {
+    "x": 719.25,
+    "neighbor_tooth": "45"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2540,
+  "image_height": 1504,
+  "run_seed": 42
+}

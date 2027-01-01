@@ -1,0 +1,51 @@
+{
+  "config": "code/pipeline/config_h1.json",
+  "out": "results/phase3/perturbations_full",
+  "images": 116,
+  "units": 143,
+  "arms": [
+    "ctrl",
+    "tr20",
+    "tr30",
+    "tr40",
+    "tr50",
+    "sc09",
+    "sc11",
+    "mis_adj",
+    "mis_gap",
+    "g1_nocard"
+  ],
+  "rows": 1378,
+  "edge_clip_rows": 0,
+  "cross_by_arm": {
+    "tr20:false": 120,
+    "tr20:true": 10,
+    "tr30:false": 86,
+    "tr30:true": 44,
+    "tr40:false": 63,
+    "tr40:true": 67,
+    "tr50:false": 58,
+    "tr50:true": 72
+  },
+  "prompt_hash_card": "bb03f984f09a",
+  "prompt_hash_nocard": "417ed2404ac5",
+  "by_arm": {
+    "ctrl": 143,
+    "tr20": 130,
+    "tr30": 130,
+    "tr40": 130,
+    "tr50": 130,
+    "sc09": 143,
+    "sc11": 143,
+    "mis_adj": 143,
+    "mis_gap": 143,
+    "g1_nocard": 143
+  },
+  "skipped_no_neighbor": 52,
+  "skipped_by_arm": {
+    "tr20": 13,
+    "tr30": 13,
+    "tr40": 13,
+    "tr50": 13
+  }
+}

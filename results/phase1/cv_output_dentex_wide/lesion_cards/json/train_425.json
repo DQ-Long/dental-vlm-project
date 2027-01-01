@@ -1,0 +1,121 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_425",
+  "card_count": 3,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_425",
+      "lesion_id": "L1",
+      "tooth_fdi": "38",
+      "tooth_name": "左下第三磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        175,
+        284
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 175×284 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1990.1,
+        690.1,
+        2165.1,
+        974.0
+      ],
+      "lesion_bbox": [
+        1990.1,
+        690.1,
+        2165.1,
+        974.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_425",
+      "lesion_id": "L2",
+      "tooth_fdi": "47",
+      "tooth_name": "右下第二磨牙",
+      "lesion_category": "deep_caries",
+      "lesion_category_cn": "深龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        244,
+        293
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 244×293 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        741.0,
+        738.3,
+        984.7,
+        1031.2
+      ],
+      "lesion_bbox": [
+        741.0,
+        738.3,
+        984.7,
+        1031.2
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_425",
+      "lesion_id": "L3",
+      "tooth_fdi": "48",
+      "tooth_name": "右下第三磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        195,
+        296
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 195×296 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        624.0,
+        700.8,
+        818.6,
+        997.2
+      ],
+      "lesion_bbox": [
+        624.0,
+        700.8,
+        818.6,
+        997.2
+      ]
+    }
+  ]
+}

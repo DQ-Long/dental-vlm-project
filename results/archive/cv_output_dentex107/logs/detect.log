@@ -1,0 +1,4 @@
+[18:26:24] INFO detect: data_root=data\dentex format=coco backend=gt
+[18:26:24] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output_dentex107\logs\detect_errors.jsonl）
+[18:26:24] INFO detect: 待处理 103 张（数据集共 678 张）
+[18:26:24] INFO detect: 完成 103 张 | 牙位框 528 病灶框 686 (assigned 683 / uncertain 3) | 单图均值 0.01ms | JSON 不合规 0 张

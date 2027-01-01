@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_644",
+  "lesion_id": "L5",
+  "tooth_fdi": "17",
+  "tooth_name": "右上第二磨牙",
+  "lesion_category": "deep_caries",
+  "lesion_category_cn": "深龋",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "furcation",
+  "position_relative_cn": "根分叉区",
+  "position_source": "geometry",
+  "center_rel_y": 0.593,
+  "center_rel_x": 1.06,
+  "size_px": [
+    155,
+    239
+  ],
+  "size_ratio": [
+    0.692,
+    0.842
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 155×239 像素，占牙位框宽 69%、高 84%（大）",
+  "tooth_bbox": [
+    732.0,
+    357.0,
+    956.0,
+    641.0
+  ],
+  "lesion_bbox": [
+    892.0,
+    406.0,
+    1047.0,
+    645.0
+  ]
+}

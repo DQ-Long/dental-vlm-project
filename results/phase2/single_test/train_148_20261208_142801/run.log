@@ -1,0 +1,2 @@
+[2026-12-08 14:28:01] == train_148 | perturb=translate | backend=gt
+[2026-12-08 14:28:01] !! 阶段 detect 失败：FileNotFoundError: 没有检测结果 F:\dental-vlm-project\results\phase1\cv_output_dentex\detection\train_148.json；如果这张图不在数据集里，请把 detect.backend 设为 'none'

@@ -1,0 +1,216 @@
+{
+  "schema_version": "v1",
+  "image_id": "025153",
+  "image_path": "data/perioxrays/eval100/images/025153.jpg",
+  "image_size": {
+    "width": 1991,
+    "height": 1127
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "16",
+      "bbox": [
+        526.4,
+        407.3,
+        663.5,
+        638.7
+      ],
+      "confidence": 0.4226
+    },
+    {
+      "tooth_id": "26",
+      "bbox": [
+        1343.5,
+        406.9,
+        1477.7,
+        647.9
+      ],
+      "confidence": 0.4436
+    },
+    {
+      "tooth_id": "35",
+      "bbox": [
+        1363.0,
+        703.8,
+        1483.5,
+        896.3
+      ],
+      "confidence": 0.5659
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        1559.4,
+        595.0,
+        1713.0,
+        828.3
+      ],
+      "confidence": 0.895
+    },
+    {
+      "tooth_id": "46",
+      "bbox": [
+        493.9,
+        665.0,
+        688.3,
+        898.3
+      ],
+      "confidence": 0.7202
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        379.6,
+        606.6,
+        589.6,
+        849.7
+      ],
+      "confidence": 0.5137
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        280.0,
+        586.2,
+        448.7,
+        813.7
+      ],
+      "confidence": 0.8257
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "impacted_tooth",
+      "bbox": [
+        282.9,
+        585.2,
+        445.3,
+        810.8
+      ],
+      "confidence": 0.8105,
+      "tooth_id": "48",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9957
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        500.7,
+        661.1,
+        687.3,
+        883.7
+      ],
+      "confidence": 0.6226,
+      "tooth_id": "46",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9825
+    },
+    {
+      "lesion_id": "L3",
+      "category": "impacted_tooth",
+      "bbox": [
+        1555.5,
+        593.5,
+        1711.0,
+        822.9
+      ],
+      "confidence": 0.5698,
+      "tooth_id": "38",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9688
+    },
+    {
+      "lesion_id": "L4",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        488.5,
+        650.4,
+        693.6,
+        899.3
+      ],
+      "confidence": 0.4707,
+      "tooth_id": "46",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.8886
+    },
+    {
+      "lesion_id": "L5",
+      "category": "caries",
+      "bbox": [
+        1361.0,
+        704.8,
+        1479.6,
+        897.3
+      ],
+      "confidence": 0.3979,
+      "tooth_id": "35",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9786
+    },
+    {
+      "lesion_id": "L6",
+      "category": "caries",
+      "bbox": [
+        524.0,
+        405.2,
+        664.0,
+        638.7
+      ],
+      "confidence": 0.3433,
+      "tooth_id": "16",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.97
+    },
+    {
+      "lesion_id": "L7",
+      "category": "caries",
+      "bbox": [
+        1425.2,
+        607.6,
+        1639.1,
+        844.8
+      ],
+      "confidence": 0.3057,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 27.22,
+      "overlap_ratio": 0.3468
+    },
+    {
+      "lesion_id": "L8",
+      "category": "caries",
+      "bbox": [
+        1345.5,
+        404.7,
+        1477.7,
+        645.5
+      ],
+      "confidence": 0.3025,
+      "tooth_id": "26",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9909
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 15.69,
+    "inference": 10.46,
+    "postprocess": 0.58,
+    "total": 0.0
+  }
+}

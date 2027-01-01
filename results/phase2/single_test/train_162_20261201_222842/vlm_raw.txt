@@ -1,0 +1,9 @@
+```json
+{
+  "fdi_tooth": "36",
+  "lesion_type": "periapical_lesion",
+  "diagnosis": "positive",
+  "confidence": 1.00,
+  "evidence": "根尖区透射影，边界清晰"
+}
+```

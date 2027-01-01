@@ -1,0 +1,51 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_106",
+  "image_path": "data/dentex/images/train_106.png",
+  "image_size": {
+    "width": 2990,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "36",
+      "bbox": [
+        1793.0,
+        717.0,
+        2027.0,
+        1031.0
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        1793.0,
+        717.0,
+        2027.0,
+        1031.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "36",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

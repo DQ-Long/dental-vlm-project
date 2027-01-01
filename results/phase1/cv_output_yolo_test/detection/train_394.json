@@ -1,0 +1,24 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_394",
+  "image_path": "data/dentex/images/train_394.png",
+  "image_size": {
+    "width": 2884,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [],
+  "lesions": [],
+  "timing_ms": {
+    "preprocess": 66.58,
+    "inference": 44.39,
+    "postprocess": 0.13,
+    "total": 0.0
+  }
+}

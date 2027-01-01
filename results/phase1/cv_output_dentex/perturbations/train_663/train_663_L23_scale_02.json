@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_663_L23_scale_02",
+  "source_image_id": "train_663",
+  "lesion_id": "L23",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 2,
+  "bbox_original": [
+    985.9,
+    555.8,
+    1031.9,
+    737.4
+  ],
+  "bbox_perturbed": [
+    988.2,
+    564.88,
+    1029.6,
+    728.32
+  ],
+  "iou_before_after": 0.81,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.9,
+  "area_ratio": 0.81,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "31",
+  "perturbed_tooth": "31",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 1976,
+  "image_height": 976,
+  "run_seed": 42
+}

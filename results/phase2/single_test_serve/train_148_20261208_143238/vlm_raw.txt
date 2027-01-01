@@ -1,0 +1,9 @@
+```json
+{
+  "fdi_tooth": "48",
+  "lesion_type": "impacted_tooth",
+  "diagnosis": "positive",
+  "confidence": 1.0,
+  "evidence": "冠部有明显的阻生牙特征"
+}
+```

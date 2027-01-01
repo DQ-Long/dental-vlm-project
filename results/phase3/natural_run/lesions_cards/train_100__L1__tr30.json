@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_100",
+  "lesion_id": "L1",
+  "tooth_fdi": "36",
+  "tooth_name": "左下第一磨牙",
+  "lesion_category": "periapical_lesion",
+  "lesion_category_cn": "periapical_lesion",
+  "confidence": 0.17,
+  "confidence_str": "0.17",
+  "position_relative": "furcation",
+  "position_relative_cn": "根分叉区",
+  "position_source": "geometry",
+  "center_rel_y": 0.504,
+  "center_rel_x": 3.498,
+  "size_px": [
+    267,
+    317
+  ],
+  "size_ratio": [
+    1.06,
+    0.992
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 267×317 像素，占牙位框宽 106%、高 99%（大）",
+  "tooth_bbox": [
+    1001.0,
+    838.5,
+    1253.0,
+    1157.6
+  ],
+  "lesion_bbox": [
+    1748.9,
+    841.2,
+    2015.9,
+    1157.8
+  ]
+}

@@ -1,0 +1,6 @@
+[病灶卡] image_id=train_265 lesion_id=L1
+牙位: 36 (左下第一磨牙)
+类别: periapical_lesion (periapical_lesion)
+置信度: 0.10
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.49)
+尺寸: 约 198×291 像素，占牙位框宽 89%、高 96%（大）

@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_233_L2_translate_04",
+  "source_image_id": "train_233",
+  "lesion_id": "L2",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "translate",
+  "perturb_param": 4,
+  "bbox_original": [
+    942.8,
+    683.7,
+    1203.5,
+    1023.0
+  ],
+  "bbox_perturbed": [
+    979.3,
+    683.7,
+    1240.0,
+    1023.0
+  ],
+  "iou_before_after": 0.754386,
+  "center_offset_px": 36.498,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "46",
+  "perturbed_tooth": "46",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "horizontal",
+    "offset_pct": 14.0,
+    "dx": 36.498
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2904,
+  "image_height": 1316,
+  "run_seed": 42
+}

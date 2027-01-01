@@ -1,0 +1,142 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+[batch] 图 116 / 臂 10 / 已完成 0 条
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:04<00:19,  4.90s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:09<00:13,  4.60s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:13<00:08,  4.40s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:17<00:04,  4.38s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:18<00:00,  3.12s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:18<00:00,  3.74s/it]
+[vlm] model=F:\dental-vlm-project\models\qwen2.5-vl-7b-instruct quant=bnb_nf4
+[batch] train_100 单元 2 × 臂 10 -> 193.4s
+[batch] train_11 单元 1 × 臂 10 -> 99.7s
+[batch] train_117 单元 1 × 臂 10 -> 234.6s
+[batch] train_14 单元 1 × 臂 10 -> 96.5s
+[batch] train_141 单元 1 × 臂 10 -> 95.1s
+[batch] train_145 单元 2 × 臂 10 -> 190.0s
+[batch] train_159 单元 1 × 臂 10 -> 95.1s
+[batch] train_162 单元 1 × 臂 10 -> 96.2s
+[batch] train_168 单元 2 × 臂 10 -> 191.3s
+[batch] train_177 单元 1 × 臂 10 -> 93.7s
+[backup] -> backup_10_050516.zip
+[batch] train_187 单元 1 × 臂 10 -> 100.9s
+[batch] train_191 单元 2 × 臂 10 -> 196.6s
+[batch] train_197 单元 1 × 臂 10 -> 95.8s
+[batch] train_213 单元 1 × 臂 10 -> 101.8s
+[batch] train_223 单元 0 × 臂 10 -> 0.0s
+[batch] train_228 单元 1 × 臂 10 -> 53.9s
+[batch] train_233 单元 1 × 臂 10 -> 98.6s
+[batch] train_238 单元 1 × 臂 10 -> 57.3s
+[batch] train_240 单元 1 × 臂 10 -> 97.7s
+[batch] train_241 单元 1 × 臂 10 -> 96.0s
+[backup] -> backup_20_052014.zip
+[batch] train_243 单元 1 × 臂 10 -> 115.8s
+[batch] train_255 单元 2 × 臂 10 -> 123.9s
+[batch] train_258 单元 1 × 臂 10 -> 62.2s
+[batch] train_261 单元 1 × 臂 10 -> 63.1s
+[batch] train_265 单元 1 × 臂 10 -> 62.6s
+[batch] train_267 单元 1 × 臂 10 -> 62.3s
+[batch] train_27 单元 1 × 臂 10 -> 62.3s
+[batch] train_272 单元 1 × 臂 10 -> 62.4s
+[batch] train_273 单元 2 × 臂 10 -> 124.4s
+[batch] train_275 单元 2 × 臂 10 -> 123.6s
+[backup] -> backup_30_053437.zip
+[batch] train_280 单元 2 × 臂 10 -> 128.8s
+[batch] train_281 单元 2 × 臂 10 -> 124.7s
+[batch] train_293 单元 1 × 臂 10 -> 66.6s
+[batch] train_294 单元 2 × 臂 10 -> 126.9s
+[batch] train_301 单元 2 × 臂 10 -> 125.1s
+[batch] train_303 单元 1 × 臂 10 -> 62.3s
+[batch] train_306 单元 1 × 臂 10 -> 36.7s
+[batch] train_323 单元 1 × 臂 10 -> 37.7s
+[batch] train_324 单元 1 × 臂 10 -> 37.1s
+[batch] train_339 单元 1 × 臂 10 -> 62.9s
+[backup] -> backup_40_054806.zip
+[batch] train_34 单元 1 × 臂 10 -> 62.2s
+[batch] train_349 单元 1 × 臂 10 -> 64.7s
+[batch] train_363 单元 1 × 臂 10 -> 37.1s
+[batch] train_365 单元 1 × 臂 10 -> 62.5s
+[batch] train_366 单元 2 × 臂 10 -> 123.9s
+[batch] train_387 单元 1 × 臂 10 -> 62.4s
+[batch] train_39 单元 1 × 臂 10 -> 63.2s
+[batch] train_391 单元 2 × 臂 10 -> 124.0s
+[batch] train_392 单元 1 × 臂 10 -> 37.8s
+[batch] train_395 单元 1 × 臂 10 -> 37.2s
+[backup] -> backup_50_055921.zip
+[batch] train_405 单元 1 × 臂 10 -> 62.0s
+[batch] train_406 单元 1 × 臂 10 -> 62.2s
+[batch] train_41 单元 1 × 臂 10 -> 63.4s
+[batch] train_412 单元 1 × 臂 10 -> 62.4s
+[batch] train_420 单元 2 × 臂 10 -> 124.1s
+[batch] train_428 单元 1 × 臂 10 -> 64.5s
+[batch] train_433 单元 1 × 臂 10 -> 62.6s
+[batch] train_452 单元 1 × 臂 10 -> 62.6s
+[batch] train_455 单元 1 × 臂 10 -> 38.8s
+[batch] train_459 单元 1 × 臂 10 -> 63.8s
+[backup] -> backup_60_061027.zip
+[batch] train_462 单元 2 × 臂 10 -> 125.1s
+[batch] train_467 单元 1 × 臂 10 -> 62.9s
+[batch] train_469 单元 1 × 臂 10 -> 36.4s
+[batch] train_472 单元 1 × 臂 10 -> 62.0s
+[batch] train_474 单元 1 × 臂 10 -> 63.7s
+[batch] train_475 单元 1 × 臂 10 -> 62.9s
+[batch] train_476 单元 1 × 臂 10 -> 62.8s
+[batch] train_479 单元 2 × 臂 10 -> 125.4s
+[batch] train_496 单元 1 × 臂 10 -> 37.3s
+[batch] train_503 单元 1 × 臂 10 -> 63.2s
+[backup] -> backup_70_062209.zip
+[batch] train_509 单元 1 × 臂 10 -> 63.6s
+[batch] train_510 单元 2 × 臂 10 -> 125.3s
+[batch] train_523 单元 2 × 臂 10 -> 125.1s
+[batch] train_524 单元 1 × 臂 10 -> 62.0s
+[batch] train_529 单元 1 × 臂 10 -> 62.8s
+[batch] train_534 单元 1 × 臂 10 -> 62.2s
+[batch] train_541 单元 1 × 臂 10 -> 61.7s
+[batch] train_55 单元 2 × 臂 10 -> 124.9s
+[batch] train_550 单元 1 × 臂 10 -> 61.7s
+[batch] train_553 单元 1 × 臂 10 -> 63.2s
+[backup] -> backup_80_063542.zip
+[batch] train_557 单元 1 × 臂 10 -> 62.7s
+[batch] train_56 单元 1 × 臂 10 -> 62.4s
+[batch] train_562 单元 2 × 臂 10 -> 124.8s
+[batch] train_572 单元 1 × 臂 10 -> 37.5s
+[batch] train_576 单元 1 × 臂 10 -> 37.0s
+[batch] train_581 单元 1 × 臂 10 -> 61.2s
+[batch] train_583 单元 1 × 臂 10 -> 62.0s
+[batch] train_59 单元 1 × 臂 10 -> 62.5s
+[batch] train_592 单元 1 × 臂 10 -> 62.0s
+[batch] train_599 单元 2 × 臂 10 -> 126.2s
+[backup] -> backup_90_064720.zip
+[batch] train_600 单元 1 × 臂 10 -> 61.3s
+[batch] train_605 单元 1 × 臂 10 -> 62.7s
+[batch] train_607 单元 1 × 臂 10 -> 62.6s
+[batch] train_621 单元 1 × 臂 10 -> 64.0s
+[batch] train_625 单元 1 × 臂 10 -> 62.5s
+[batch] train_639 单元 1 × 臂 10 -> 62.5s
+[batch] train_640 单元 1 × 臂 10 -> 63.3s
+[batch] train_66 单元 1 × 臂 10 -> 59.9s
+[batch] train_663 单元 1 × 臂 10 -> 62.6s
+[batch] train_67 单元 2 × 臂 10 -> 125.7s
+[backup] -> backup_100_065847.zip
+[batch] train_673 单元 2 × 臂 10 -> 126.5s
+[batch] train_679 单元 1 × 臂 10 -> 63.9s
+[batch] train_686 单元 2 × 臂 10 -> 125.4s
+[batch] train_689 单元 1 × 臂 10 -> 63.1s
+[batch] train_691 单元 1 × 臂 10 -> 61.3s
+[batch] train_693 单元 2 × 臂 10 -> 122.6s
+[batch] train_696 单元 1 × 臂 10 -> 62.0s
+[batch] train_75 单元 1 × 臂 10 -> 62.9s
+[batch] train_76 单元 1 × 臂 10 -> 62.7s
+[batch] train_77 单元 2 × 臂 10 -> 124.4s
+[backup] -> backup_110_071322.zip
+[batch] train_82 单元 1 × 臂 10 -> 62.3s
+[batch] train_92 单元 2 × 臂 10 -> 123.8s
+[batch] train_94 单元 1 × 臂 10 -> 62.3s
+[batch] train_95 单元 2 × 臂 10 -> 127.8s
+[batch] train_97 单元 1 × 臂 10 -> 62.4s
+[batch] train_98 单元 1 × 臂 10 -> 62.6s
+[batch] 完成 116 图，耗时 159.6 分钟
+  ctrl       n=143  parse=1.000 acc=0.972 cross=0/0 p50=6215ms
+  tr20       n=130  parse=1.000 acc=1.000 cross=10/130 p50=6214ms
+  tr30       n=130  parse=1.000 acc=0.992 cross=44/130 p50=6204ms
+  tr40       n=130  parse=1.000 acc=0.992 cross=67/130 p50=6200ms
+  tr50       n=130  parse=1.000 acc=0.992 cross=72/130 p50=6210ms
+  sc09       n=143  parse=1.000 acc=0.979 cross=0/143 p50=6192ms
+  sc11       n=143  parse=1.000 acc=0.993 cross=0/143 p50=6222ms
+  mis_adj    n=143  parse=1.000 acc=0.091 cross=0/0 p50=6226ms
+  mis_gap    n=143  parse=1.000 acc=0.098 cross=0/0 p50=6173ms
+  g1_nocard  n=143  parse=1.000 acc=0.091 cross=0/0 p50=5438ms

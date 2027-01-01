@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_345_L1_translate_13",
+  "source_image_id": "train_345",
+  "lesion_id": "L1",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "translate",
+  "perturb_param": 13,
+  "bbox_original": [
+    610.0,
+    747.0,
+    785.0,
+    915.0
+  ],
+  "bbox_perturbed": [
+    623.61,
+    760.61,
+    798.61,
+    928.61
+  ],
+  "iou_before_after": 0.735354,
+  "center_offset_px": 19.25,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "48",
+  "perturbed_tooth": "48",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 11.0,
+    "dx": 13.6118
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2846,
+  "image_height": 1316,
+  "run_seed": 42
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_446",
+  "lesion_id": "L2",
+  "tooth_fdi": "38",
+  "tooth_name": "左下第三磨牙",
+  "lesion_category": "impacted_tooth",
+  "lesion_category_cn": "impacted_tooth",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "coronal",
+  "position_relative_cn": "冠部",
+  "position_source": "category_prior",
+  "center_rel_y": 0.5,
+  "center_rel_x": 0.5,
+  "size_px": [
+    217,
+    218
+  ],
+  "size_ratio": [
+    1.0,
+    1.0
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 217×218 像素，占牙位框宽 100%、高 100%（大）",
+  "tooth_bbox": [
+    2205.0,
+    859.0,
+    2422.0,
+    1077.0
+  ],
+  "lesion_bbox": [
+    2205.0,
+    859.0,
+    2422.0,
+    1077.0
+  ]
+}

@@ -1,0 +1,6 @@
+[病灶卡] image_id=train_173 lesion_id=L1
+牙位: 38 (左下第三磨牙)
+类别: impacted_tooth (impacted_tooth)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 203×256 像素，占牙位框宽 100%、高 100%（大）

@@ -1,0 +1,6 @@
+﻿run_id,image_id,perturb_type,perturb_param,parsed_ok,pred_fdi,pred_class,pred_diag,total_ms,vlm_ms,failures
+train_105_20261208_143150,train_105,translate,10,True,18,impacted_tooth,positive,29650.1,8226.0,0
+train_137_20261208_143220,train_137,translate,10,True,45,caries,positive,8944.4,7126.4,0
+train_147_20261208_143229,train_147,translate,10,True,38,caries,positive,9072.1,6785.3,0
+train_148_20261208_143238,train_148,translate,10,True,48,impacted_tooth,positive,9124.8,7022.7,0
+train_150_20261208_143247,train_150,translate,10,True,46,caries,positive,8675.5,7276.5,0

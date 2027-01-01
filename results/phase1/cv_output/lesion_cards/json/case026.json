@@ -1,0 +1,45 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "case026",
+  "card_count": 1,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "case026",
+      "lesion_id": "L2",
+      "tooth_fdi": "41",
+      "tooth_name": "右下中切牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.754,
+      "center_rel_x": 0.938,
+      "size_px": [
+        46,
+        43
+      ],
+      "size_ratio": [
+        0.253,
+        0.102
+      ],
+      "size_level": "medium",
+      "size_level_cn": "中等",
+      "size_desc": "约 46×43 像素，占牙位框宽 25%、高 10%（中等）",
+      "tooth_bbox": [
+        823.0,
+        130.3,
+        1007.0,
+        546.4
+      ],
+      "lesion_bbox": [
+        972.4,
+        422.8,
+        1018.9,
+        465.4
+      ]
+    }
+  ]
+}

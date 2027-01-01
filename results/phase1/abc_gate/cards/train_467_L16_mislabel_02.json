@@ -1,0 +1,105 @@
+{
+  "image_id": "train_467",
+  "perturb_id": "train_467_L16_mislabel_02",
+  "perturb_type": "text_mismatch",
+  "tooth_boxes": [
+    {
+      "box_id": "25",
+      "fdi": "25",
+      "bbox": [
+        1526.0,
+        567.0,
+        123.0,
+        319.0
+      ],
+      "score": 1.0
+    },
+    {
+      "box_id": "26",
+      "fdi": "26",
+      "bbox": [
+        1616.7,
+        598.8,
+        165.5,
+        286.9
+      ],
+      "score": 1.0
+    },
+    {
+      "box_id": "34",
+      "fdi": "34",
+      "bbox": [
+        1396.0,
+        861.0,
+        111.0,
+        342.0
+      ],
+      "score": 1.0
+    },
+    {
+      "box_id": "44",
+      "fdi": "44",
+      "bbox": [
+        804.0,
+        844.0,
+        119.0,
+        343.0
+      ],
+      "score": 1.0
+    },
+    {
+      "box_id": "45",
+      "fdi": "45",
+      "bbox": [
+        700.0,
+        842.0,
+        136.0,
+        357.0
+      ],
+      "score": 1.0
+    },
+    {
+      "box_id": "46",
+      "fdi": "46",
+      "bbox": [
+        576.0,
+        848.0,
+        189.0,
+        306.0
+      ],
+      "score": 1.0
+    },
+    {
+      "box_id": "47",
+      "fdi": "47",
+      "bbox": [
+        426.0,
+        843.0,
+        206.0,
+        322.0
+      ],
+      "score": 1.0
+    }
+  ],
+  "lesion_boxes": [
+    {
+      "box_id": "L16",
+      "bbox": [
+        1616.7,
+        598.8,
+        165.5,
+        286.9
+      ],
+      "class": "periapical_lesion",
+      "score": 1.0,
+      "tooth_lesion_pair": {
+        "tooth_fdi": "34",
+        "iou": 1.0,
+        "paired": true
+      },
+      "offset_px": 0.0,
+      "scale_ratio": 1.0,
+      "cross_boundary": null
+    }
+  ]
+}

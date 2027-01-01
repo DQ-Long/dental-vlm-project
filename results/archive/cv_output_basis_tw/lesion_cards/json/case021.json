@@ -1,0 +1,45 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "case021",
+  "card_count": 1,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "case021",
+      "lesion_id": "L1",
+      "tooth_fdi": "45",
+      "tooth_name": "右下第二前磨牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.753,
+      "center_rel_x": 0.677,
+      "size_px": [
+        71,
+        86
+      ],
+      "size_ratio": [
+        0.256,
+        0.208
+      ],
+      "size_level": "medium",
+      "size_level_cn": "中等",
+      "size_desc": "约 71×86 像素，占牙位框宽 26%、高 21%（中等）",
+      "tooth_bbox": [
+        144.5,
+        162.3,
+        420.5,
+        578.3
+      ],
+      "lesion_bbox": [
+        296.1,
+        432.1,
+        366.7,
+        518.6
+      ]
+    }
+  ]
+}

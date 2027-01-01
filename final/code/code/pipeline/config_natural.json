@@ -1,0 +1,21 @@
+{
+  "seed": 2026,
+  "detect_backend": "gt",
+  "detection_dir": "results/phase3/natural_detect/deploy/detection",
+  "translate_basis": "tooth_width",
+  "vlm": {
+    "model": "models/qwen2.5-vl-3b-instruct",
+    "load_4bit": true,
+    "max_pixels": 702464,
+    "max_new_tokens": 96,
+    "do_sample": false
+  },
+  "review_rate": 0.2,
+  "name": "H2-natural：卡片全部由部署侧检测器生成（无构造错卡）",
+  "sample_csv": "data/final/list_natural.csv",
+  "lesion_classes": ["periapical_lesion"],
+  "cap_per_image": 2,
+  "arms": ["ctrl", "tr30"],
+  "out": "results/phase3/natural_run",
+  "note": "自然错卡实验：病灶/牙位/配对全部来自 YOLOv8 部署输出；GT 仅用于事后评分"
+}

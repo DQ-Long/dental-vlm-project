@@ -1,0 +1,77 @@
+{
+  "perturb_id": "train_57_L2_mislabel_02",
+  "source_image_id": "train_57",
+  "lesion_id": "L2",
+  "lesion_category": "caries",
+  "perturb_type": "mislabel",
+  "perturb_param": 2,
+  "bbox_original": [
+    1822.0,
+    431.0,
+    1995.0,
+    741.0
+  ],
+  "bbox_perturbed": [
+    1822.0,
+    431.0,
+    1995.0,
+    741.0
+  ],
+  "iou_before_after": 1.0,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "26",
+  "perturbed_tooth": "37",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": "severe",
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42,
+  "card_json": {
+    "schema_version": "card_v1",
+    "image_id": "train_57",
+    "lesion_id": "L2",
+    "tooth_fdi": "37",
+    "tooth_name": "左下第二磨牙",
+    "lesion_category": "caries",
+    "lesion_category_cn": "龋",
+    "confidence": 1.0,
+    "confidence_str": "1.00",
+    "position_relative": "furcation",
+    "position_relative_cn": "根分叉区",
+    "center_rel_y": 0.5,
+    "center_rel_x": 0.5,
+    "size_px": [
+      173,
+      310
+    ],
+    "size_ratio": [
+      1.0,
+      1.0
+    ],
+    "size_level": "large",
+    "size_level_cn": "大",
+    "size_desc": "约 173×310 像素，占牙位框宽 100%、高 100%（大）",
+    "tooth_bbox": [
+      1822.0,
+      431.0,
+      1995.0,
+      741.0
+    ],
+    "lesion_bbox": [
+      1822.0,
+      431.0,
+      1995.0,
+      741.0
+    ]
+  },
+  "card_text": "[病灶卡] image_id=train_57 lesion_id=L2\n牙位: 37 (左下第二磨牙)\n类别: 龋 (caries)\n置信度: 1.00\n位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)\n尺寸: 约 173×310 像素，占牙位框宽 100%、高 100%（大）"
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_281",
+  "lesion_id": "L16",
+  "tooth_fdi": "46",
+  "tooth_name": "右下第一磨牙",
+  "lesion_category": "caries",
+  "lesion_category_cn": "龋",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "coronal",
+  "position_relative_cn": "冠部",
+  "position_source": "category_prior",
+  "center_rel_y": 0.402,
+  "center_rel_x": 0.551,
+  "size_px": [
+    202,
+    300
+  ],
+  "size_ratio": [
+    0.951,
+    0.92
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 202×300 像素，占牙位框宽 95%、高 92%（大）",
+  "tooth_bbox": [
+    854.0,
+    782.9,
+    1066.4,
+    1109.0
+  ],
+  "lesion_bbox": [
+    870.0,
+    764.0,
+    1072.0,
+    1064.0
+  ]
+}

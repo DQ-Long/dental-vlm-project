@@ -1,0 +1,100 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_254",
+  "image_path": "data/dentex/images/train_254.png",
+  "image_size": {
+    "width": 2876,
+    "height": 1504
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        1006.9,
+        422.0,
+        1136.1,
+        765.3
+      ],
+      "confidence": 0.3721,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": null,
+      "overlap_ratio": null
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        1108.0,
+        390.4,
+        1248.4,
+        764.6
+      ],
+      "confidence": 0.3667,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": null,
+      "overlap_ratio": null
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        761.1,
+        464.1,
+        895.9,
+        742.2
+      ],
+      "confidence": 0.3381,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": null,
+      "overlap_ratio": null
+    },
+    {
+      "lesion_id": "L4",
+      "category": "caries",
+      "bbox": [
+        901.6,
+        789.2,
+        1131.9,
+        1131.9
+      ],
+      "confidence": 0.2751,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": null,
+      "overlap_ratio": null
+    },
+    {
+      "lesion_id": "L5",
+      "category": "caries",
+      "bbox": [
+        1203.5,
+        353.2,
+        1335.5,
+        765.3
+      ],
+      "confidence": 0.2583,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": null,
+      "overlap_ratio": null
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 85.82,
+    "inference": 57.22,
+    "postprocess": 0.5,
+    "total": 0.0
+  }
+}

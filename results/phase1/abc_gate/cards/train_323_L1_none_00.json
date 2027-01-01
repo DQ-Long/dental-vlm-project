@@ -1,0 +1,39 @@
+{
+  "image_id": "train_323",
+  "perturb_id": "train_323_L1_none_00",
+  "perturb_type": "none",
+  "tooth_boxes": [
+    {
+      "box_id": "44",
+      "fdi": "44",
+      "bbox": [
+        1214.0,
+        828.0,
+        135.0,
+        333.0
+      ],
+      "score": 1.0
+    }
+  ],
+  "lesion_boxes": [
+    {
+      "box_id": "L1",
+      "bbox": [
+        1214.0,
+        828.0,
+        135.0,
+        333.0
+      ],
+      "class": "periapical_lesion",
+      "score": 1.0,
+      "tooth_lesion_pair": {
+        "tooth_fdi": "44",
+        "iou": 1.0,
+        "paired": true
+      },
+      "offset_px": 0.0,
+      "scale_ratio": 1.0,
+      "cross_boundary": null
+    }
+  ]
+}

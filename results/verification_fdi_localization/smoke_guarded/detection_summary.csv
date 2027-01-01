@@ -1,0 +1,2 @@
+﻿image_id,teeth,lesions,assigned,uncertain,preprocess_ms,inference_ms,postprocess_ms,total_ms,schema_errors,backend,imgsz,conf,fdi_strategy
+train_105,11,16,13,3,121.56,81.04,1.98,204.57,0,yolo,1024,0.05,guarded

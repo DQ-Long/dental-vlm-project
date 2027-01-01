@@ -1,0 +1,83 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "case037",
+  "card_count": 2,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "case037",
+      "lesion_id": "L1",
+      "tooth_fdi": "36",
+      "tooth_name": "左下第一磨牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.661,
+      "center_rel_x": 0.53,
+      "size_px": [
+        39,
+        38
+      ],
+      "size_ratio": [
+        0.21,
+        0.09
+      ],
+      "size_level": "medium",
+      "size_level_cn": "中等",
+      "size_desc": "约 39×38 像素，占牙位框宽 21%、高 9%（中等）",
+      "tooth_bbox": [
+        133.0,
+        166.6,
+        317.0,
+        582.6
+      ],
+      "lesion_bbox": [
+        211.3,
+        422.7,
+        249.9,
+        460.3
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "case037",
+      "lesion_id": "L2",
+      "tooth_fdi": "48",
+      "tooth_name": "右下第三磨牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.72,
+      "center_rel_x": 0.695,
+      "size_px": [
+        37,
+        42
+      ],
+      "size_ratio": [
+        0.203,
+        0.101
+      ],
+      "size_level": "medium",
+      "size_level_cn": "中等",
+      "size_desc": "约 37×42 像素，占牙位框宽 20%、高 10%（中等）",
+      "tooth_bbox": [
+        1283.0,
+        165.7,
+        1467.0,
+        581.7
+      ],
+      "lesion_bbox": [
+        1392.2,
+        444.3,
+        1429.5,
+        486.2
+      ]
+    }
+  ]
+}

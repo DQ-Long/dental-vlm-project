@@ -1,0 +1,3 @@
+﻿group,n,acc_fdi,agree_with_B2,agree_ci_lo,agree_ci_hi
+black,40,0.975,0.95,0.875,1.0
+mask,40,0.925,0.925,0.85,1.0

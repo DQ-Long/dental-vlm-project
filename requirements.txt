@@ -1,0 +1,48 @@
+# 牙科 CV 流水线依赖（Python 3.13 / Windows 实测）
+# 安装：见 README.md 第 2 节（必须两步：先装 cu128 版 torch，再装其余）
+
+# ---- 1. 深度学习运行时（RTX 50 系必须 cu128 轮子，CPU/旧 CUDA 版会报 no kernel image is available）----
+torch==2.9.0
+torchvision==0.24.0
+
+# ---- 2. 检测框架 ----
+ultralytics==8.3.253
+
+# ---- 3. 图像与数据 ----
+opencv-python==4.10.0.84
+numpy==2.5.5
+pandas==3.1.1
+pyyaml==6.0.4
+pillow==13.0.0
+
+# 说明：
+# * torch/torchvision 必须从 https://download.pytorch.org/whl/cu128 安装（本地版本号 +cu128），
+#   从 PyPI 装到的是 CPU 构建，在 RTX 50 系（sm_120）上报 no kernel image is available。
+# * 规范原定 torch==2.4.0：它没有 cp313 轮子，且不含 Blackwell 内核，经评审改为 2.9.0+cu128
+#   （见 docs/PLAN.md 冲突 C1）。
+# * 规范原定 ultralytics==8.3.0：它硬钉 numpy<2.0.0，而 Python 3.13 没有 numpy 1.x 轮子
+#   （只有 sdist，需 MSVC 编译，实测失败）。故取同一 8.3 线最新补丁 8.3.253，其依赖已放宽为
+#   numpy>=1.23.0，API 与 8.3.0 一致。
+# * 新增依赖须在小组群同步并更新本文件。
+
+# ---- 4. 统计与机器学习（阶段 2.3 可靠性模块）----
+scikit-learn==1.9.1
+scipy==1.18.1
+statsmodels==0.15.0
+
+# ---- 5. 多模态推理（阶段 1 门禁 / C 侧）----
+transformers==4.57.6
+accelerate==1.16.0
+bitsandbytes==0.50.2          # 4bit NF4 量化，sm_120 可用（量化往返误差 0.0967）
+qwen-vl-utils==0.0.14
+modelscope==1.40.3            # 只用于下权重；hf-mirror 实测 0.03 MB/s 不可用
+hf_xet==1.8.2                 # HF 镜像 xet 分块下载（R3 备用；仍不稳定）
+
+# ---- 6. 出图 ----
+matplotlib==3.11.2
+
+# ---- 7. 课堂演示 UI ----
+streamlit==1.69.0
+
+# ---- 8. R3 外部验证/标注 ----
+openpyxl==3.1.5              # 人工 FDI 标注模板（xlsx）

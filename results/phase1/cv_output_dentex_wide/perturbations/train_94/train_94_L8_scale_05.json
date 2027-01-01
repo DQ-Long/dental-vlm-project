@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_94_L8_scale_05",
+  "source_image_id": "train_94",
+  "lesion_id": "L8",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "scale",
+  "perturb_param": 5,
+  "bbox_original": [
+    1983.0,
+    878.0,
+    2236.0,
+    1188.0
+  ],
+  "bbox_perturbed": [
+    1957.7,
+    847.0,
+    2261.3,
+    1219.0
+  ],
+  "iou_before_after": 0.694444,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.2,
+  "area_ratio": 1.44,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "37",
+  "perturbed_tooth": "37",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42
+}

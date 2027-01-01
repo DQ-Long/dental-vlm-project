@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_420_L16_translate_13",
+  "source_image_id": "train_420",
+  "lesion_id": "L16",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "translate",
+  "perturb_param": 13,
+  "bbox_original": [
+    1251.0,
+    531.0,
+    1357.0,
+    860.0
+  ],
+  "bbox_perturbed": [
+    1273.49,
+    553.49,
+    1379.49,
+    882.49
+  ],
+  "iou_before_after": 0.579804,
+  "center_offset_px": 31.8,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "12",
+  "perturbed_tooth": "12",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 30.0,
+    "dx": 22.486
+  },
+  "boundary": {
+    "x": 1345.5,
+    "neighbor_tooth": "11"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2884,
+  "image_height": 1504,
+  "run_seed": 42
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_91",
+  "image_path": "data/dentex/images/train_91.png",
+  "image_size": {
+    "width": 2985,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "16",
+      "bbox": [
+        1202.3,
+        370.9,
+        1288.4,
+        608.1
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        1896.0,
+        632.0,
+        2153.0,
+        891.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "44",
+      "bbox": [
+        1254.8,
+        732.3,
+        1326.9,
+        885.0
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        1896.0,
+        632.0,
+        2153.0,
+        891.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "37",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L2",
+      "category": "deep_caries",
+      "bbox": [
+        1202.3,
+        370.9,
+        1288.4,
+        608.1
+      ],
+      "confidence": 1.0,
+      "tooth_id": "16",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L3",
+      "category": "deep_caries",
+      "bbox": [
+        1254.8,
+        732.3,
+        1326.9,
+        885.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "44",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.0,
+    "total": 0.0
+  }
+}

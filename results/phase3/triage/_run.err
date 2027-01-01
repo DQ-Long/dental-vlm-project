@@ -1,0 +1,9 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.23s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.64s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.73s/it]
+[vlm] triage 10/61 最近 4818.8ms
+[vlm] triage 20/61 最近 4554.9ms
+[vlm] triage 30/61 最近 4792.0ms
+[vlm] triage 40/61 最近 4651.9ms
+[vlm] triage 50/61 最近 4428.1ms
+[vlm] triage 60/61 最近 5275.9ms
+[vlm] triage 61/61 最近 4272.7ms

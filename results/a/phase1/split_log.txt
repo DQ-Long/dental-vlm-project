@@ -1,0 +1,55 @@
+============================================================
+DENTEX 数据划分日志（按原图ID，无泄露）
+随机种子: 2024  目标比例: {'train': 0.7, 'val': 0.15, 'test': 0.15}
+总图数(病灶子集): 705
+------------------------------------------------------------
+[train] n=493  占比=0.699
+       caries: 126
+       caries|deep_caries: 111
+       caries|impacted_tooth: 85
+       caries|deep_caries|impacted_tooth: 48
+       caries|deep_caries|periapical_lesion: 29
+       none: 19
+       caries|deep_caries|impacted_tooth|periapical_lesion: 19
+       impacted_tooth: 11
+       caries|periapical_lesion: 10
+       deep_caries: 10
+       caries|impacted_tooth|periapical_lesion: 8
+       periapical_lesion: 7
+       deep_caries|periapical_lesion: 4
+       deep_caries|impacted_tooth: 3
+       deep_caries|impacted_tooth|periapical_lesion: 2
+       impacted_tooth|periapical_lesion: 1
+[val] n=105  占比=0.149
+       caries: 27
+       caries|deep_caries: 24
+       caries|impacted_tooth: 18
+       caries|deep_caries|impacted_tooth: 10
+       caries|deep_caries|periapical_lesion: 6
+       none: 4
+       caries|deep_caries|impacted_tooth|periapical_lesion: 4
+       caries|periapical_lesion: 2
+       deep_caries: 2
+       caries|impacted_tooth|periapical_lesion: 2
+       impacted_tooth: 2
+       periapical_lesion: 2
+       deep_caries|periapical_lesion: 1
+       deep_caries|impacted_tooth: 1
+[test] n=107  占比=0.152
+       caries: 27
+       caries|deep_caries: 23
+       caries|impacted_tooth: 19
+       caries|deep_caries|impacted_tooth: 10
+       caries|deep_caries|periapical_lesion: 6
+       caries|deep_caries|impacted_tooth|periapical_lesion: 4
+       none: 4
+       caries|periapical_lesion: 3
+       impacted_tooth: 3
+       caries|impacted_tooth|periapical_lesion: 2
+       deep_caries: 2
+       periapical_lesion: 1
+       impacted_tooth|periapical_lesion: 1
+       deep_caries|periapical_lesion: 1
+       deep_caries|impacted_tooth|periapical_lesion: 1
+------------------------------------------------------------
+泄露自检：待运行 validate_leakage.py 确认（应输出 0 交集）。

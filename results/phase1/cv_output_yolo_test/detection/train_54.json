@@ -1,0 +1,116 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_54",
+  "image_path": "data/dentex/images/train_54.png",
+  "image_size": {
+    "width": 2904,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "18",
+      "bbox": [
+        737.3,
+        389.2,
+        910.3,
+        599.8
+      ],
+      "confidence": 0.4417
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        646.9,
+        611.1,
+        830.9,
+        855.0
+      ],
+      "confidence": 0.3276
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        648.0,
+        611.1,
+        830.9,
+        862.1
+      ],
+      "confidence": 0.6206
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "impacted_tooth",
+      "bbox": [
+        647.3,
+        611.1,
+        831.6,
+        859.3
+      ],
+      "confidence": 0.5156,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9923
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        1826.3,
+        709.0,
+        2067.4,
+        989.7
+      ],
+      "confidence": 0.4436,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": null,
+      "overlap_ratio": null
+    },
+    {
+      "lesion_id": "L3",
+      "category": "impacted_tooth",
+      "bbox": [
+        739.5,
+        387.5,
+        904.0,
+        600.2
+      ],
+      "confidence": 0.3311,
+      "tooth_id": "18",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.99
+    },
+    {
+      "lesion_id": "L4",
+      "category": "caries",
+      "bbox": [
+        1891.6,
+        404.1,
+        2050.4,
+        713.2
+      ],
+      "confidence": 0.3225,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": null,
+      "overlap_ratio": null
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 65.62,
+    "inference": 43.74,
+    "postprocess": 0.45,
+    "total": 0.0
+  }
+}

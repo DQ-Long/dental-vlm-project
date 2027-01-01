@@ -1,0 +1,2 @@
+n_samples,n_images,tooth_attr_acc,diag_flip_rate,misled_rate,abs
+314,80,0.6560509554140127,0.13694267515923567,0.40625,0.16842532467532467

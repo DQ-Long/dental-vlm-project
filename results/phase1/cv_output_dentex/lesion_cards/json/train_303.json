@@ -1,0 +1,319 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_303",
+  "card_count": 8,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_303",
+      "lesion_id": "L1",
+      "tooth_fdi": "41",
+      "tooth_name": "右下中切牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "position_source": "category_prior",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        102,
+        338
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 102×338 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1413.0,
+        803.0,
+        1515.0,
+        1141.0
+      ],
+      "lesion_bbox": [
+        1413.0,
+        803.0,
+        1515.0,
+        1141.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_303",
+      "lesion_id": "L2",
+      "tooth_fdi": "44",
+      "tooth_name": "右下第一前磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "coronal",
+      "position_relative_cn": "冠部",
+      "position_source": "category_prior",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        70,
+        301
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 70×301 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1270.0,
+        810.0,
+        1340.0,
+        1111.0
+      ],
+      "lesion_bbox": [
+        1270.0,
+        810.0,
+        1340.0,
+        1111.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_303",
+      "lesion_id": "L3",
+      "tooth_fdi": "16",
+      "tooth_name": "右上第一磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "coronal",
+      "position_relative_cn": "冠部",
+      "position_source": "category_prior",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        162,
+        310
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 162×310 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1041.0,
+        520.0,
+        1203.0,
+        830.0
+      ],
+      "lesion_bbox": [
+        1041.0,
+        520.0,
+        1203.0,
+        830.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_303",
+      "lesion_id": "L4",
+      "tooth_fdi": "18",
+      "tooth_name": "右上第三磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "coronal",
+      "position_relative_cn": "冠部",
+      "position_source": "category_prior",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        177,
+        328
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 177×328 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        825.0,
+        475.0,
+        1002.0,
+        803.0
+      ],
+      "lesion_bbox": [
+        825.0,
+        475.0,
+        1002.0,
+        803.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_303",
+      "lesion_id": "L5",
+      "tooth_fdi": "26",
+      "tooth_name": "左上第一磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "coronal",
+      "position_relative_cn": "冠部",
+      "position_source": "category_prior",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        186,
+        327
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 186×327 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1792.0,
+        491.0,
+        1978.0,
+        818.0
+      ],
+      "lesion_bbox": [
+        1792.0,
+        491.0,
+        1978.0,
+        818.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_303",
+      "lesion_id": "L6",
+      "tooth_fdi": "36",
+      "tooth_name": "左下第一磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "coronal",
+      "position_relative_cn": "冠部",
+      "position_source": "category_prior",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        214,
+        307
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 214×307 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1721.0,
+        827.0,
+        1935.0,
+        1134.0
+      ],
+      "lesion_bbox": [
+        1721.0,
+        827.0,
+        1935.0,
+        1134.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_303",
+      "lesion_id": "L7",
+      "tooth_fdi": "48",
+      "tooth_name": "右下第三磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "coronal",
+      "position_relative_cn": "冠部",
+      "position_source": "category_prior",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        270,
+        234
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 270×234 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1912.0,
+        808.0,
+        2182.0,
+        1042.0
+      ],
+      "lesion_bbox": [
+        1912.0,
+        808.0,
+        2182.0,
+        1042.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_303",
+      "lesion_id": "L8",
+      "tooth_fdi": "34",
+      "tooth_name": "左下第一前磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "coronal",
+      "position_relative_cn": "冠部",
+      "position_source": "category_prior",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        86,
+        292
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 86×292 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1611.0,
+        818.0,
+        1697.0,
+        1110.0
+      ],
+      "lesion_bbox": [
+        1611.0,
+        818.0,
+        1697.0,
+        1110.0
+      ]
+    }
+  ]
+}

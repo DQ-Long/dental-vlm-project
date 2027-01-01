@@ -1,0 +1,83 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_324",
+  "card_count": 2,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_324",
+      "lesion_id": "L1",
+      "tooth_fdi": "44",
+      "tooth_name": "右下第一前磨牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        121,
+        296
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 121×296 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1148.0,
+        605.0,
+        1269.0,
+        901.0
+      ],
+      "lesion_bbox": [
+        1148.0,
+        605.0,
+        1269.0,
+        901.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_324",
+      "lesion_id": "L2",
+      "tooth_fdi": "44",
+      "tooth_name": "右下第一前磨牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        121,
+        296
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 121×296 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1148.0,
+        605.0,
+        1269.0,
+        901.0
+      ],
+      "lesion_bbox": [
+        1148.0,
+        605.0,
+        1269.0,
+        901.0
+      ]
+    }
+  ]
+}

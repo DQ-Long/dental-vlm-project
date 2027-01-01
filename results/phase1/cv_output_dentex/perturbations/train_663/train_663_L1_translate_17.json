@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_663_L1_translate_17",
+  "source_image_id": "train_663",
+  "lesion_id": "L1",
+  "lesion_category": "caries",
+  "perturb_type": "translate",
+  "perturb_param": 17,
+  "bbox_original": [
+    577.3,
+    310.0,
+    675.5,
+    508.6
+  ],
+  "bbox_perturbed": [
+    569.44,
+    310.0,
+    667.64,
+    508.6
+  ],
+  "iou_before_after": 0.851852,
+  "center_offset_px": 7.856,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "16",
+  "perturbed_tooth": "16",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "horizontal",
+    "offset_pct": 8.0,
+    "dx": -7.856
+  },
+  "boundary": {
+    "x": 583.275,
+    "neighbor_tooth": "17"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": -1,
+  "mislabel_type": null,
+  "image_width": 1976,
+  "image_height": 976,
+  "run_seed": 42
+}

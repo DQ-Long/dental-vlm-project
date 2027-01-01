@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_689",
+  "lesion_id": "L8",
+  "tooth_fdi": "37",
+  "tooth_name": "左下第二磨牙",
+  "lesion_category": "deep_caries",
+  "lesion_category_cn": "深龋",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "coronal",
+  "position_relative_cn": "冠部",
+  "position_source": "category_prior",
+  "center_rel_y": 0.436,
+  "center_rel_x": 0.426,
+  "size_px": [
+    189,
+    293
+  ],
+  "size_ratio": [
+    0.913,
+    0.918
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 189×293 像素，占牙位框宽 91%、高 92%（大）",
+  "tooth_bbox": [
+    1816.3,
+    754.3,
+    2023.3,
+    1073.6
+  ],
+  "lesion_bbox": [
+    1810.0,
+    747.0,
+    1999.0,
+    1040.0
+  ]
+}

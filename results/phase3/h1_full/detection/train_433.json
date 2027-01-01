@@ -1,0 +1,71 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_433",
+  "image_path": "data/dentex/images/train_433.png",
+  "image_size": {
+    "width": 2842,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "36",
+      "bbox": [
+        1907.0,
+        660.0,
+        2148.0,
+        938.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        2025.0,
+        585.0,
+        2229.0,
+        848.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "44",
+      "bbox": [
+        1155.0,
+        727.0,
+        1267.0,
+        1074.0
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L3",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1155.0,
+        727.0,
+        1267.0,
+        1074.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "44",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_54_L4_scale_01",
+  "source_image_id": "train_54",
+  "lesion_id": "L4",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 1,
+  "bbox_original": [
+    1731.0,
+    757.0,
+    1903.0,
+    1042.0
+  ],
+  "bbox_perturbed": [
+    1748.2,
+    785.5,
+    1885.8,
+    1013.5
+  ],
+  "iou_before_after": 0.64,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.8,
+  "area_ratio": 0.64,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "35",
+  "perturbed_tooth": "35",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2904,
+  "image_height": 1316,
+  "run_seed": 42
+}

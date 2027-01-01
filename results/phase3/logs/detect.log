@@ -1,0 +1,6 @@
+[09:09:45] INFO detect: data_root=F:\dental-vlm-project\data format=coco backend=yolo
+[09:09:45] WARNING detect: 标注解析异常 1 条（已写入 results\phase3\logs\detect_errors.jsonl）
+[09:09:45] ERROR detect: 没有任何可用样本，退出
+[09:10:12] INFO detect: data_root=data\yolo_dentex format=yolo backend=yolo
+[09:10:12] WARNING detect: 标注解析异常 1 条（已写入 results\phase3\logs\detect_errors.jsonl）
+[09:10:12] ERROR detect: 没有任何可用样本，退出

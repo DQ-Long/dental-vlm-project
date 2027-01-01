@@ -1,0 +1,158 @@
+{
+  "pred": "results/phase1/cv_output_yolo_test/detection",
+  "gt": "results/phase1/cv_output_gt_full/detection",
+  "split": "test",
+  "images": 103,
+  "lesion": {
+    "recall@0.5": 0.4082,
+    "gt": 686,
+    "hit": 280,
+    "pred": 508,
+    "precision_proxy": 0.5512
+  },
+  "tooth": {
+    "recall@0.5": 0.322,
+    "gt": 528,
+    "hit": 170,
+    "pred": 317
+  },
+  "fdi_match_rate": 0.2273,
+  "conf": {
+    "lesion": {
+      "n": 280,
+      "mean": 0.5367,
+      "sd": 0.2257,
+      "min": 0.2539,
+      "max": 0.9717
+    },
+    "tooth": {
+      "n": 170,
+      "mean": 0.4375,
+      "sd": 0.1545,
+      "min": 0.2502,
+      "max": 0.8032
+    }
+  },
+  "missed_gt_sample": [
+    [
+      "train_105",
+      "lesion",
+      "25",
+      "caries"
+    ],
+    [
+      "train_105",
+      "lesion",
+      "35",
+      "caries"
+    ],
+    [
+      "train_105",
+      "lesion",
+      "45",
+      "caries"
+    ],
+    [
+      "train_105",
+      "tooth",
+      "18",
+      ""
+    ],
+    [
+      "train_105",
+      "tooth",
+      "25",
+      ""
+    ],
+    [
+      "train_105",
+      "tooth",
+      "35",
+      ""
+    ],
+    [
+      "train_105",
+      "tooth",
+      "45",
+      ""
+    ],
+    [
+      "train_120",
+      "lesion",
+      "15",
+      "caries"
+    ],
+    [
+      "train_120",
+      "lesion",
+      "16",
+      "caries"
+    ],
+    [
+      "train_120",
+      "lesion",
+      "26",
+      "caries"
+    ],
+    [
+      "train_120",
+      "tooth",
+      "15",
+      ""
+    ],
+    [
+      "train_120",
+      "tooth",
+      "16",
+      ""
+    ],
+    [
+      "train_120",
+      "tooth",
+      "26",
+      ""
+    ],
+    [
+      "train_120",
+      "tooth",
+      "37",
+      ""
+    ],
+    [
+      "train_126",
+      "lesion",
+      "18",
+      "caries"
+    ],
+    [
+      "train_126",
+      "tooth",
+      "16",
+      ""
+    ],
+    [
+      "train_126",
+      "tooth",
+      "18",
+      ""
+    ],
+    [
+      "train_137",
+      "lesion",
+      "44",
+      "caries"
+    ],
+    [
+      "train_137",
+      "lesion",
+      "12",
+      "caries"
+    ],
+    [
+      "train_137",
+      "lesion",
+      "43",
+      "caries"
+    ]
+  ]
+}

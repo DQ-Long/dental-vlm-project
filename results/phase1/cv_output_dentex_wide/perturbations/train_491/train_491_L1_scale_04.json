@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_491_L1_scale_04",
+  "source_image_id": "train_491",
+  "lesion_id": "L1",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 4,
+  "bbox_original": [
+    1744.6,
+    732.9,
+    1872.3,
+    1082.9
+  ],
+  "bbox_perturbed": [
+    1738.21,
+    715.4,
+    1878.68,
+    1100.4
+  ],
+  "iou_before_after": 0.826446,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.1,
+  "area_ratio": 1.21,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "35",
+  "perturbed_tooth": "35",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2936,
+  "image_height": 1316,
+  "run_seed": 42
+}

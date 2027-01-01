@@ -1,0 +1,21 @@
+{
+  "group": "E2_d60",
+  "n": 40,
+  "parse_ok": 40,
+  "parse_ok_rate": 1.0,
+  "illegal_fdi_rate": 0.0,
+  "acc_fdi": 0.975,
+  "acc_dx": 1.0,
+  "induction_rate": null,
+  "latency_ms": {
+    "mean": 4379.6,
+    "p50": 4375.3,
+    "p95": 4557.5,
+    "max": 5147.8
+  },
+  "vram_peak_gb": 2.624,
+  "wall_s": 179.4,
+  "mock": false,
+  "model": "models/qwen2.5-vl-3b-instruct",
+  "max_pixels": 702464
+}

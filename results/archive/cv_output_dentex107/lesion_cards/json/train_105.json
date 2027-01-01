@@ -1,0 +1,311 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_105",
+  "card_count": 8,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_105",
+      "lesion_id": "L1",
+      "tooth_fdi": "18",
+      "tooth_name": "右上第三磨牙",
+      "lesion_category": "impacted_tooth",
+      "lesion_category_cn": "impacted_tooth",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        176,
+        256
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 176×256 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        623.8,
+        423.5,
+        800.0,
+        680.0
+      ],
+      "lesion_bbox": [
+        623.8,
+        423.5,
+        800.0,
+        680.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_105",
+      "lesion_id": "L2",
+      "tooth_fdi": "25",
+      "tooth_name": "左上第二前磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        152,
+        389
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 152×389 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1776.0,
+        380.4,
+        1927.6,
+        769.7
+      ],
+      "lesion_bbox": [
+        1776.0,
+        380.4,
+        1927.6,
+        769.7
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_105",
+      "lesion_id": "L3",
+      "tooth_fdi": "28",
+      "tooth_name": "左上第三磨牙",
+      "lesion_category": "impacted_tooth",
+      "lesion_category_cn": "impacted_tooth",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        162,
+        276
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 162×276 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        2045.4,
+        417.9,
+        2207.9,
+        694.0
+      ],
+      "lesion_bbox": [
+        2045.4,
+        417.9,
+        2207.9,
+        694.0
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_105",
+      "lesion_id": "L4",
+      "tooth_fdi": "35",
+      "tooth_name": "左下第二前磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        145,
+        368
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 145×368 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1741.9,
+        787.0,
+        1886.5,
+        1155.4
+      ],
+      "lesion_bbox": [
+        1741.9,
+        787.0,
+        1886.5,
+        1155.4
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_105",
+      "lesion_id": "L5",
+      "tooth_fdi": "36",
+      "tooth_name": "左下第一磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        177,
+        332
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 177×332 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1820.4,
+        789.3,
+        1997.2,
+        1121.4
+      ],
+      "lesion_bbox": [
+        1820.4,
+        789.3,
+        1997.2,
+        1121.4
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_105",
+      "lesion_id": "L6",
+      "tooth_fdi": "37",
+      "tooth_name": "左下第二磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        212,
+        339
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 212×339 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1941.4,
+        798.0,
+        2153.9,
+        1137.3
+      ],
+      "lesion_bbox": [
+        1941.4,
+        798.0,
+        2153.9,
+        1137.3
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_105",
+      "lesion_id": "L7",
+      "tooth_fdi": "45",
+      "tooth_name": "右下第二前磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        132,
+        376
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 132×376 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        1066.9,
+        762.0,
+        1199.0,
+        1137.5
+      ],
+      "lesion_bbox": [
+        1066.9,
+        762.0,
+        1199.0,
+        1137.5
+      ]
+    },
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_105",
+      "lesion_id": "L8",
+      "tooth_fdi": "48",
+      "tooth_name": "右下第三磨牙",
+      "lesion_category": "impacted_tooth",
+      "lesion_category_cn": "impacted_tooth",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        245,
+        193
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 245×193 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        552.6,
+        819.6,
+        798.0,
+        1012.5
+      ],
+      "lesion_bbox": [
+        552.6,
+        819.6,
+        798.0,
+        1012.5
+      ]
+    }
+  ]
+}

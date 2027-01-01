@@ -1,0 +1,45 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "case024",
+  "card_count": 1,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "case024",
+      "lesion_id": "L1",
+      "tooth_fdi": "43",
+      "tooth_name": "右下尖牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.703,
+      "center_rel_x": 0.929,
+      "size_px": [
+        42,
+        49
+      ],
+      "size_ratio": [
+        0.23,
+        0.118
+      ],
+      "size_level": "medium",
+      "size_level_cn": "中等",
+      "size_desc": "约 42×49 像素，占牙位框宽 23%、高 12%（中等）",
+      "tooth_bbox": [
+        1283.0,
+        164.2,
+        1467.0,
+        580.2
+      ],
+      "lesion_bbox": [
+        1432.7,
+        432.2,
+        1475.0,
+        481.3
+      ]
+    }
+  ]
+}

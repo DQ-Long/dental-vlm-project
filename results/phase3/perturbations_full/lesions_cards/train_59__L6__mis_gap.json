@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_59",
+  "lesion_id": "L6",
+  "tooth_fdi": "28",
+  "tooth_name": "左上第三磨牙",
+  "lesion_category": "periapical_radiolucency",
+  "lesion_category_cn": "根尖周透射影",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.519,
+  "center_rel_x": 0.516,
+  "size_px": [
+    252,
+    332
+  ],
+  "size_ratio": [
+    1.126,
+    1.114
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 252×332 像素，占牙位框宽 113%、高 111%（大）",
+  "tooth_bbox": [
+    1750.5,
+    659.4,
+    1974.3,
+    957.4
+  ],
+  "lesion_bbox": [
+    1740.0,
+    648.0,
+    1992.0,
+    980.0
+  ]
+}

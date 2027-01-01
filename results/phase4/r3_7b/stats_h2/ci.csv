@@ -1,0 +1,8 @@
+﻿group,reviewed_error_ci_lo,reviewed_error_ci_hi,auroc_ci_lo,auroc_ci_hi,reviewed_error_mid
+G5_blind_lr,0.1882,0.2265,0.5946,0.6966,
+G5_tok_lr,0.1642,0.2026,0.6975,0.7976,
+G4_blind_lr,0.2364,0.2935,0.4977,0.5662,
+G5_tok_rf,0.1572,0.2013,0.7016,0.7932,
+G5_tok_lr - G5_blind_lr,-0.0439,-0.0071,,,-0.0237
+G5_tok_lr - G4_blind_lr,-0.1093,-0.0496,,,-0.0783
+G5_tok_rf - G5_blind_rf,-0.053,-0.0134,,,-0.0315

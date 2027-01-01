@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_302_L4_translate_04",
+  "source_image_id": "train_302",
+  "lesion_id": "L4",
+  "lesion_category": "caries",
+  "perturb_type": "translate",
+  "perturb_param": 4,
+  "bbox_original": [
+    1320.0,
+    295.9,
+    1421.0,
+    604.9
+  ],
+  "bbox_perturbed": [
+    1334.14,
+    295.9,
+    1435.14,
+    604.9
+  ],
+  "iou_before_after": 0.754386,
+  "center_offset_px": 14.14,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "11",
+  "perturbed_tooth": "11",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "horizontal",
+    "offset_pct": 14.0,
+    "dx": 14.14
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2828,
+  "image_height": 1316,
+  "run_seed": 42
+}

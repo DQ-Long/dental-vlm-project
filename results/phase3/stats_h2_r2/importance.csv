@@ -1,0 +1,15 @@
+﻿feature,delta_auroc
+fdi_logprob,0.0667
+card_fdi_dup,0.0624
+mean_logprob,0.0139
+les_aspect,0.0131
+yolo_conf,0.0043
+img_mean,0.0019
+les_area,0.0003
+min_logprob,0.0003
+fdi_missing,0.0
+card_pos_match,0.0
+mean_entropy,-0.0003
+pos_apical,-0.0007
+img_std,-0.0008
+img_contrast,-0.0022

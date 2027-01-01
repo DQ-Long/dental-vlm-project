@@ -1,0 +1,29 @@
+{
+  "backend": "yolo",
+  "weights": "models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+  "imgsz": 1024,
+  "conf": 0.25,
+  "iou": 0.7,
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_capability": "12.0",
+  "gpu_total_gb": 7.93,
+  "gpu_peak_alloc_gb": 0.07,
+  "python": "3.13.15",
+  "seed": 42,
+  "data_root": "data/perioxrays/eval100",
+  "annotation_format": "coco",
+  "stats": {
+    "images": 100,
+    "teeth": 418,
+    "lesions": 541,
+    "assigned": 284,
+    "uncertain": 257,
+    "schema_invalid_images": 0,
+    "mean_total_ms": 28.03,
+    "max_total_ms": 115.56,
+    "p95_total_ms": 28.87
+  },
+  "unknown_yolo_classes": {},
+  "note": "backend=yolo 真实推理"
+}

@@ -1,0 +1,151 @@
+{
+  "run": "results/phase3/perturbations_full",
+  "n_rows": 44,
+  "n_units": 7,
+  "n_images": 5,
+  "dose_response": [
+    {
+      "arm": "ctrl",
+      "n": 7,
+      "parse_rate": 1.0,
+      "tooth_acc": 1.0,
+      "err": 0.0,
+      "err_lo": 0.0,
+      "err_hi": 0.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 9021.4
+    },
+    {
+      "arm": "tr20",
+      "n": 5,
+      "parse_rate": 1.0,
+      "tooth_acc": 1.0,
+      "err": 0.0,
+      "err_lo": 0.0,
+      "err_hi": 0.0,
+      "cross_rate": 0.2,
+      "cross_n": 1,
+      "lat_ms_med": 9020.9
+    },
+    {
+      "arm": "tr30",
+      "n": 4,
+      "parse_rate": 1.0,
+      "tooth_acc": 1.0,
+      "err": 0.0,
+      "err_lo": 0.0,
+      "err_hi": 0.0,
+      "cross_rate": 0.5,
+      "cross_n": 2,
+      "lat_ms_med": 9153.5
+    },
+    {
+      "arm": "tr40",
+      "n": 4,
+      "parse_rate": 1.0,
+      "tooth_acc": 1.0,
+      "err": 0.0,
+      "err_lo": 0.0,
+      "err_hi": 0.0,
+      "cross_rate": 0.5,
+      "cross_n": 2,
+      "lat_ms_med": 9366.9
+    },
+    {
+      "arm": "tr50",
+      "n": 4,
+      "parse_rate": 1.0,
+      "tooth_acc": 1.0,
+      "err": 0.0,
+      "err_lo": 0.0,
+      "err_hi": 0.0,
+      "cross_rate": 0.5,
+      "cross_n": 2,
+      "lat_ms_med": 8965.1
+    },
+    {
+      "arm": "sc09",
+      "n": 4,
+      "parse_rate": 1.0,
+      "tooth_acc": 1.0,
+      "err": 0.0,
+      "err_lo": 0.0,
+      "err_hi": 0.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 9054.4
+    },
+    {
+      "arm": "sc11",
+      "n": 4,
+      "parse_rate": 1.0,
+      "tooth_acc": 1.0,
+      "err": 0.0,
+      "err_lo": 0.0,
+      "err_hi": 0.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 9082.5
+    },
+    {
+      "arm": "mis_adj",
+      "n": 4,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0,
+      "err": 1.0,
+      "err_lo": 1.0,
+      "err_hi": 1.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 8956.1
+    },
+    {
+      "arm": "mis_gap",
+      "n": 4,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0,
+      "err": 1.0,
+      "err_lo": 1.0,
+      "err_hi": 1.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 9026.4
+    },
+    {
+      "arm": "g1_nocard",
+      "n": 4,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0,
+      "err": 1.0,
+      "err_lo": 1.0,
+      "err_hi": 1.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 9726.9
+    }
+  ],
+  "cross_compare": [],
+  "cross_overall": {
+    "cross": {
+      "n": 7,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    "non": {
+      "n": 10,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    }
+  },
+  "gee": {
+    "coef_cross": 0.0,
+    "or": 1.0,
+    "ci_lo": 0.514,
+    "ci_hi": 1.944,
+    "p": 0.9999999999998225
+  },
+  "strata": []
+}

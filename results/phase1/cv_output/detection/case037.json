@@ -1,0 +1,116 @@
+{
+  "schema_version": "v1",
+  "image_id": "case037",
+  "image_path": "data/demo/images/case037.png",
+  "image_size": {
+    "width": 1600,
+    "height": 800
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "36",
+      "bbox": [
+        133.0,
+        166.6,
+        317.0,
+        582.6
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        363.0,
+        140.5,
+        547.0,
+        556.5
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        593.0,
+        131.7,
+        777.0,
+        547.7
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "46",
+      "bbox": [
+        823.0,
+        134.5,
+        1007.0,
+        550.5
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        1053.0,
+        144.5,
+        1237.0,
+        560.5
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        1283.0,
+        165.7,
+        1467.0,
+        581.7
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        211.3,
+        422.7,
+        249.9,
+        460.3
+      ],
+      "confidence": 1.0,
+      "tooth_id": "36",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L2",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1392.2,
+        444.3,
+        1429.5,
+        486.2
+      ],
+      "confidence": 1.0,
+      "tooth_id": "48",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

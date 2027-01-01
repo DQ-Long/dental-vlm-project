@@ -1,0 +1,7 @@
+{
+  "raw": "```json\n{\n  \"fdi_tooth\": \"36\",\n  \"lesion_type\": \"periapical_lesion\",\n  \"diagnosis\": \"positive\",\n  \"confidence\": 1.00,\n  \"evidence\": \"根尖区透射影，边界清晰\"\n}\n```",
+  "total_ms": 5111.3,
+  "tokens_in": 1326,
+  "tokens_out": 66,
+  "vram_peak_gb": 2.623
+}

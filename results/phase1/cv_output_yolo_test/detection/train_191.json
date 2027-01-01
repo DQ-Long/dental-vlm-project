@@ -1,0 +1,211 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_191",
+  "image_path": "data/dentex/images/train_191.png",
+  "image_size": {
+    "width": 2880,
+    "height": 1504
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "37",
+      "bbox": [
+        1929.4,
+        736.9,
+        2098.1,
+        1088.4
+      ],
+      "confidence": 0.4766
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        722.8,
+        835.3,
+        933.8,
+        1065.9
+      ],
+      "confidence": 0.3721
+    },
+    {
+      "tooth_id": "46",
+      "bbox": [
+        1791.6,
+        749.5,
+        1954.7,
+        1084.2
+      ],
+      "confidence": 0.6279
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        1929.4,
+        739.7,
+        2098.1,
+        1088.4
+      ],
+      "confidence": 0.4302
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        722.8,
+        831.1,
+        942.2,
+        1089.8
+      ],
+      "confidence": 0.6133
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "impacted_tooth",
+      "bbox": [
+        725.6,
+        831.1,
+        933.8,
+        1092.7
+      ],
+      "confidence": 0.9126,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9892
+    },
+    {
+      "lesion_id": "L2",
+      "category": "impacted_tooth",
+      "bbox": [
+        2078.4,
+        777.7,
+        2334.4,
+        968.9
+      ],
+      "confidence": 0.8809,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 108.28,
+      "overlap_ratio": 0.0769
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        1794.4,
+        750.2,
+        1963.1,
+        1087.7
+      ],
+      "confidence": 0.8008,
+      "tooth_id": "46",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9401
+    },
+    {
+      "lesion_id": "L4",
+      "category": "impacted_tooth",
+      "bbox": [
+        695.4,
+        474.6,
+        949.9,
+        649.0
+      ],
+      "confidence": 0.8008,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 269.3,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L5",
+      "category": "caries",
+      "bbox": [
+        1929.4,
+        739.7,
+        2098.1,
+        1088.4
+      ],
+      "confidence": 0.543,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L6",
+      "category": "caries",
+      "bbox": [
+        885.9,
+        732.7,
+        1096.9,
+        1064.5
+      ],
+      "confidence": 0.5059,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 49.22,
+      "overlap_ratio": 0.1876
+    },
+    {
+      "lesion_id": "L7",
+      "category": "caries",
+      "bbox": [
+        2027.8,
+        470.4,
+        2190.9,
+        788.2
+      ],
+      "confidence": 0.4961,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 108.17,
+      "overlap_ratio": 0.0696
+    },
+    {
+      "lesion_id": "L8",
+      "category": "deep_caries",
+      "bbox": [
+        900.0,
+        525.2,
+        1029.4,
+        705.9
+      ],
+      "confidence": 0.4131,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 216.68,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L9",
+      "category": "caries",
+      "bbox": [
+        1763.4,
+        387.4,
+        1915.3,
+        765.0
+      ],
+      "confidence": 0.3503,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 173.32,
+      "overlap_ratio": 0.0334
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 104.98,
+    "inference": 69.99,
+    "postprocess": 0.54,
+    "total": 0.0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "source_image_id": "train_148",
+    "perturb_id": "train_148_translate_10",
+    "perturb_type": "translate",
+    "perturb_param": 10,
+    "bbox_original": [
+      588.0,
+      868.0,
+      845.0,
+      1069.0
+    ],
+    "bbox_perturbed": [
+      613.7,
+      868.0,
+      870.7,
+      1069.0
+    ],
+    "iou_before_after": 0.8182,
+    "center_offset_px": 25.7,
+    "scale_ratio": 1.0,
+    "cross_boundary": "false",
+    "edge_clip": false,
+    "edge_clip_sides": "",
+    "original_tooth": "48",
+    "perturbed_tooth": "48",
+    "detection_confidence": 1.0
+  },
+  "card_perturbed_text": "[病灶卡] image_id=train_148 lesion_id=L1\n牙位: 48 (右下第三磨牙)\n类别: impacted_tooth (impacted_tooth)\n置信度: 1.00\n位置: 冠部 (coronal，整牙框级标注，按类别先验；中心相对牙位框 y=0.50)\n尺寸: 约 257×201 像素，占牙位框宽 100%、高 100%（大）"
+}

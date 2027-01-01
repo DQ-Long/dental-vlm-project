@@ -1,0 +1,515 @@
+{
+  "run": "results/phase4/r3_7b/h1",
+  "n_rows": 1300,
+  "mislabel_noop_excluded": 22,
+  "mis_gap_rows": 130,
+  "mis_gap_fallback_hop1": 21,
+  "n_units": 130,
+  "n_images": 102,
+  "n_incomplete_units_dropped": 13,
+  "incomplete_units": [
+    {
+      "image_id": "train_228",
+      "unit": "train_228__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_238",
+      "unit": "train_238__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_306",
+      "unit": "train_306__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_323",
+      "unit": "train_323__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_324",
+      "unit": "train_324__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_363",
+      "unit": "train_363__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_392",
+      "unit": "train_392__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_395",
+      "unit": "train_395__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_455",
+      "unit": "train_455__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_469",
+      "unit": "train_469__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_496",
+      "unit": "train_496__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_572",
+      "unit": "train_572__L1",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    },
+    {
+      "image_id": "train_576",
+      "unit": "train_576__L3",
+      "missing_arms": "tr20,tr30,tr40,tr50"
+    }
+  ],
+  "units_from": "results/phase3/h1_full/inference_task_list.csv",
+  "n_rows_outside_tasklist": 0,
+  "snapshot": {
+    "jsonl_files": 10,
+    "generated": "2026-12-30T07:23:15"
+  },
+  "dose_response": [
+    {
+      "arm": "ctrl",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9692,
+      "err": 0.0308,
+      "err_lo": 0.0075,
+      "err_hi": 0.0615,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6214.8
+    },
+    {
+      "arm": "tr20",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 1.0,
+      "err": 0.0,
+      "err_lo": 0.0,
+      "err_hi": 0.0,
+      "cross_rate": 0.0769,
+      "cross_n": 10,
+      "lat_ms_med": 6214.1
+    },
+    {
+      "arm": "tr30",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9923,
+      "err": 0.0077,
+      "err_lo": 0.0,
+      "err_hi": 0.024,
+      "cross_rate": 0.3385,
+      "cross_n": 44,
+      "lat_ms_med": 6204.2
+    },
+    {
+      "arm": "tr40",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9923,
+      "err": 0.0077,
+      "err_lo": 0.0,
+      "err_hi": 0.024,
+      "cross_rate": 0.5154,
+      "cross_n": 67,
+      "lat_ms_med": 6200.0
+    },
+    {
+      "arm": "tr50",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9923,
+      "err": 0.0077,
+      "err_lo": 0.0,
+      "err_hi": 0.024,
+      "cross_rate": 0.5538,
+      "cross_n": 72,
+      "lat_ms_med": 6209.6
+    },
+    {
+      "arm": "sc09",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9769,
+      "err": 0.0231,
+      "err_lo": 0.0,
+      "err_hi": 0.0511,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6192.3
+    },
+    {
+      "arm": "sc11",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9923,
+      "err": 0.0077,
+      "err_lo": 0.0,
+      "err_hi": 0.024,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6211.5
+    },
+    {
+      "arm": "mis_adj",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0154,
+      "err": 0.9846,
+      "err_lo": 0.9609,
+      "err_hi": 1.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6224.3
+    },
+    {
+      "arm": "mis_gap",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0231,
+      "err": 0.9769,
+      "err_lo": 0.947,
+      "err_hi": 1.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6173.0
+    },
+    {
+      "arm": "g1_nocard",
+      "n": 130,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0923,
+      "err": 0.9077,
+      "err_lo": 0.8538,
+      "err_hi": 0.9542,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 5442.5
+    }
+  ],
+  "cross_compare": [
+    {
+      "arm": "tr20",
+      "n_cross": 10,
+      "err_cross": 0.0,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0,
+      "n_non": 120,
+      "err_non": 0.0,
+      "lo_non": 0.0,
+      "hi_non": 0.0,
+      "diff_pp": 0.0
+    },
+    {
+      "arm": "tr30",
+      "n_cross": 44,
+      "err_cross": 0.0227,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0714,
+      "n_non": 86,
+      "err_non": 0.0,
+      "lo_non": 0.0,
+      "hi_non": 0.0,
+      "diff_pp": 2.3
+    },
+    {
+      "arm": "tr40",
+      "n_cross": 67,
+      "err_cross": 0.0149,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0476,
+      "n_non": 63,
+      "err_non": 0.0,
+      "lo_non": 0.0,
+      "hi_non": 0.0,
+      "diff_pp": 1.5
+    },
+    {
+      "arm": "tr50",
+      "n_cross": 72,
+      "err_cross": 0.0139,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0435,
+      "n_non": 58,
+      "err_non": 0.0,
+      "lo_non": 0.0,
+      "hi_non": 0.0,
+      "diff_pp": 1.4
+    }
+  ],
+  "cross_overall": {
+    "cross": {
+      "n": 193,
+      "n_err": 3,
+      "rate": 0.0155,
+      "lo": 0.0,
+      "hi": 0.0419,
+      "w_lo": 0.0053,
+      "w_hi": 0.0447
+    },
+    "non": {
+      "n": 327,
+      "n_err": 0,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "w_lo": 0.0,
+      "w_hi": 0.0116
+    },
+    "diff_pp": 1.6,
+    "diff_lo_pp": 0.0,
+    "diff_hi_pp": 4.2,
+    "diff_p": 0.232
+  },
+  "fisher": {
+    "a": 3,
+    "b": 190,
+    "c": 0,
+    "d": 327,
+    "or": Infinity,
+    "p": 0.0506
+  },
+  "mcnemar": [
+    {
+      "arm": "tr20",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 0,
+      "c_ctrl_err_arm_ok": 4,
+      "diff_pp": -3.1,
+      "p_mcnemar": 0.125
+    },
+    {
+      "arm": "tr30",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 0,
+      "c_ctrl_err_arm_ok": 3,
+      "diff_pp": -2.3,
+      "p_mcnemar": 0.25
+    },
+    {
+      "arm": "tr40",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 1,
+      "c_ctrl_err_arm_ok": 4,
+      "diff_pp": -2.3,
+      "p_mcnemar": 0.375
+    },
+    {
+      "arm": "tr50",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 1,
+      "c_ctrl_err_arm_ok": 4,
+      "diff_pp": -2.3,
+      "p_mcnemar": 0.375
+    },
+    {
+      "arm": "sc09",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 2,
+      "c_ctrl_err_arm_ok": 3,
+      "diff_pp": -0.8,
+      "p_mcnemar": 1.0
+    },
+    {
+      "arm": "sc11",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 0,
+      "c_ctrl_err_arm_ok": 3,
+      "diff_pp": -2.3,
+      "p_mcnemar": 0.25
+    },
+    {
+      "arm": "mis_adj",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 124,
+      "c_ctrl_err_arm_ok": 0,
+      "diff_pp": 95.4,
+      "p_mcnemar": 0.0
+    },
+    {
+      "arm": "mis_gap",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 123,
+      "c_ctrl_err_arm_ok": 0,
+      "diff_pp": 94.6,
+      "p_mcnemar": 0.0
+    },
+    {
+      "arm": "g1_nocard",
+      "n_pairs": 130,
+      "b_ctrl_ok_arm_err": 116,
+      "c_ctrl_err_arm_ok": 2,
+      "diff_pp": 87.7,
+      "p_mcnemar": 0.0
+    }
+  ],
+  "mh": {
+    "or_mh": Infinity,
+    "ci_lo": NaN,
+    "ci_hi": NaN,
+    "p": 0.0607,
+    "strata": 4,
+    "tables": [
+      [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          120
+        ]
+      ],
+      [
+        [
+          1,
+          43
+        ],
+        [
+          0,
+          86
+        ]
+      ],
+      [
+        [
+          1,
+          66
+        ],
+        [
+          0,
+          63
+        ]
+      ],
+      [
+        [
+          1,
+          71
+        ],
+        [
+          0,
+          58
+        ]
+      ]
+    ]
+  },
+  "gee": {
+    "coef_cross": -1240586804594966.8,
+    "or": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "p": 0.0,
+    "n": 520,
+    "n_units": 130,
+    "n_images": 102,
+    "coef_dose": -9.061053413320828e+25,
+    "or_dose": 0.0,
+    "p_dose": 0.0
+  },
+  "strata": [
+    {
+      "dose": "tr20",
+      "n_cross": 10,
+      "err_cross": 0.0,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0,
+      "n_non": 120,
+      "err_non": 0.0,
+      "lo_non": 0.0,
+      "hi_non": 0.0
+    },
+    {
+      "dose": "tr30",
+      "n_cross": 44,
+      "err_cross": 0.0227,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0714,
+      "n_non": 86,
+      "err_non": 0.0,
+      "lo_non": 0.0,
+      "hi_non": 0.0
+    },
+    {
+      "dose": "tr40",
+      "n_cross": 67,
+      "err_cross": 0.0149,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0476,
+      "n_non": 63,
+      "err_non": 0.0,
+      "lo_non": 0.0,
+      "hi_non": 0.0
+    },
+    {
+      "dose": "tr50",
+      "n_cross": 72,
+      "err_cross": 0.0139,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0435,
+      "n_non": 58,
+      "err_non": 0.0,
+      "lo_non": 0.0,
+      "hi_non": 0.0
+    }
+  ],
+  "strata_anat": [
+    {
+      "stratum": "上颌",
+      "n": 124,
+      "err": 0.0081,
+      "lo": 0.0,
+      "hi": 0.025,
+      "n_cross": 48,
+      "err_cross": 0.0208,
+      "n_non": 76,
+      "err_non": 0.0
+    },
+    {
+      "stratum": "下颌",
+      "n": 396,
+      "err": 0.0051,
+      "lo": 0.0,
+      "hi": 0.0155,
+      "n_cross": 145,
+      "err_cross": 0.0138,
+      "n_non": 251,
+      "err_non": 0.0
+    },
+    {
+      "stratum": "前牙",
+      "n": 124,
+      "err": 0.0161,
+      "lo": 0.0,
+      "hi": 0.05,
+      "n_cross": 38,
+      "err_cross": 0.0526,
+      "n_non": 86,
+      "err_non": 0.0
+    },
+    {
+      "stratum": "后牙",
+      "n": 396,
+      "err": 0.0025,
+      "lo": 0.0,
+      "hi": 0.0079,
+      "n_cross": 155,
+      "err_cross": 0.0065,
+      "n_non": 241,
+      "err_non": 0.0
+    }
+  ]
+}

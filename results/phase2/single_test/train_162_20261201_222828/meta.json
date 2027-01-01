@@ -1,0 +1,147 @@
+{
+  "schema": "pipeline_run_v1",
+  "image_id": "train_162",
+  "image_path": "F:\\dental-vlm-project\\data\\dentex\\images\\train_162.png",
+  "image_size": [
+    2952,
+    1316
+  ],
+  "config": {
+    "paths": {
+      "detection_dir": "results/phase1/cv_output_dentex/detection",
+      "cards_dir": "results/phase1/cv_output_dentex/lesion_cards/json",
+      "vlm_model": "models/qwen2.5-vl-3b-instruct",
+      "out_dir": "results/phase2/single_test",
+      "prompt_template": "results/phase1/abc_gate/prompts/B2.txt"
+    },
+    "detect": {
+      "backend": "gt",
+      "weights": "weights/yolov8x.pt",
+      "conf": 0.25,
+      "imgsz": 1024,
+      "device": "cuda:0"
+    },
+    "perturb": {
+      "type": "translate",
+      "direction": "horizontal",
+      "offset_pct": 10,
+      "scale_ratio": 1.2,
+      "mislabel_to": "adjacent",
+      "lesion_id": null
+    },
+    "vlm": {
+      "max_pixels": 702464,
+      "min_pixels": 200704,
+      "max_new_tokens": 96,
+      "use_4bit": true,
+      "prompt": "B2"
+    },
+    "export": {
+      "overlay": true,
+      "save_raw": true
+    }
+  },
+  "lesion_id": "L2",
+  "perturb": {
+    "source_image_id": "train_162",
+    "perturb_id": "train_162_translate_10",
+    "perturb_type": "translate",
+    "perturb_param": 10,
+    "bbox_original": [
+      2084.0,
+      669.0,
+      2279.0,
+      939.0
+    ],
+    "bbox_perturbed": [
+      2103.5,
+      669.0,
+      2298.5,
+      939.0
+    ],
+    "iou_before_after": 0.8182,
+    "center_offset_px": 19.5,
+    "scale_ratio": 1.0,
+    "cross_boundary": "n/a",
+    "edge_clip": false,
+    "edge_clip_sides": "",
+    "original_tooth": "38",
+    "perturbed_tooth": "38",
+    "detection_confidence": 1.0
+  },
+  "card": {
+    "schema_version": "card_v1",
+    "image_id": "train_162",
+    "lesion_id": "L2",
+    "tooth_fdi": "38",
+    "tooth_name": "左下第三磨牙",
+    "lesion_category": "periapical_radiolucency",
+    "lesion_category_cn": "根尖周透射影",
+    "confidence": 1.0,
+    "confidence_str": "1.00",
+    "position_relative": "apical",
+    "position_relative_cn": "根尖区",
+    "position_source": "category_prior",
+    "center_rel_y": 0.5,
+    "center_rel_x": 0.5,
+    "size_px": [
+      195,
+      270
+    ],
+    "size_ratio": [
+      1.0,
+      1.0
+    ],
+    "size_level": "large",
+    "size_level_cn": "大",
+    "size_desc": "约 195×270 像素，占牙位框宽 100%、高 100%（大）",
+    "tooth_bbox": [
+      2084.0,
+      669.0,
+      2279.0,
+      939.0
+    ],
+    "lesion_bbox": [
+      2084.0,
+      669.0,
+      2279.0,
+      939.0
+    ]
+  },
+  "vlm": {
+    "raw": "",
+    "parsed": null,
+    "parse_error": "skipped",
+    "correct_fdi": false
+  },
+  "stages": [
+    {
+      "stage": "detect",
+      "ok": true,
+      "ms": 0.3
+    },
+    {
+      "stage": "pick_lesion",
+      "ok": true,
+      "ms": 0.0
+    },
+    {
+      "stage": "card",
+      "ok": true,
+      "ms": 1.0
+    },
+    {
+      "stage": "perturb",
+      "ok": true,
+      "ms": 0.1
+    },
+    {
+      "stage": "overlay",
+      "ok": true,
+      "ms": 1116.0
+    }
+  ],
+  "total_ms": 1142.3,
+  "failures": [],
+  "finished_at": "2026-12-01 22:28:29"
+}

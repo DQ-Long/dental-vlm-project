@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_640",
+  "lesion_id": "L2",
+  "tooth_fdi": "16",
+  "tooth_name": "右上第一磨牙",
+  "lesion_category": "periapical_radiolucency",
+  "lesion_category_cn": "根尖周透射影",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.502,
+  "center_rel_x": 0.459,
+  "size_px": [
+    300,
+    293
+  ],
+  "size_ratio": [
+    1.128,
+    0.99
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 300×293 像素，占牙位框宽 113%、高 99%（大）",
+  "tooth_bbox": [
+    858.0,
+    708.0,
+    1124.0,
+    1004.0
+  ],
+  "lesion_bbox": [
+    830.0,
+    710.0,
+    1130.0,
+    1003.0
+  ]
+}

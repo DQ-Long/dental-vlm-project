@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_673_L22_translate_09",
+  "source_image_id": "train_673",
+  "lesion_id": "L22",
+  "lesion_category": "caries",
+  "perturb_type": "translate",
+  "perturb_param": 9,
+  "bbox_original": [
+    1667.0,
+    723.0,
+    1904.0,
+    1079.0
+  ],
+  "bbox_perturbed": [
+    1667.0,
+    817.8,
+    1904.0,
+    1173.8
+  ],
+  "iou_before_after": 0.579414,
+  "center_offset_px": 94.8,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "36",
+  "perturbed_tooth": "36",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "vertical",
+    "offset_pct": 40.0,
+    "dx": 0.0
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2744,
+  "image_height": 1316,
+  "run_seed": 42
+}

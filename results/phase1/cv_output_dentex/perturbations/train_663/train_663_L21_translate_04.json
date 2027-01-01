@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_663_L21_translate_04",
+  "source_image_id": "train_663",
+  "lesion_id": "L21",
+  "lesion_category": "deep_caries",
+  "perturb_type": "translate",
+  "perturb_param": 4,
+  "bbox_original": [
+    1301.0,
+    304.3,
+    1385.3,
+    466.2
+  ],
+  "bbox_perturbed": [
+    1312.8,
+    304.3,
+    1397.1,
+    466.2
+  ],
+  "iou_before_after": 0.754386,
+  "center_offset_px": 11.802,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "27",
+  "perturbed_tooth": "27",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "horizontal",
+    "offset_pct": 14.0,
+    "dx": 11.802
+  },
+  "boundary": {
+    "x": 1381.7,
+    "neighbor_tooth": "28"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 1976,
+  "image_height": 976,
+  "run_seed": 42
+}

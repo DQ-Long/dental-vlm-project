@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_581_L11_scale_05",
+  "source_image_id": "train_581",
+  "lesion_id": "L11",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 5,
+  "bbox_original": [
+    653.0,
+    545.0,
+    974.2,
+    823.0
+  ],
+  "bbox_perturbed": [
+    620.88,
+    517.2,
+    1006.32,
+    850.8
+  ],
+  "iou_before_after": 0.694444,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.2,
+  "area_ratio": 1.44,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "47",
+  "perturbed_tooth": "47",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2788,
+  "image_height": 1316,
+  "run_seed": 42
+}

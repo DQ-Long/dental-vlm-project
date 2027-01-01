@@ -1,0 +1,52 @@
+﻿类别,路径,存在,大小/文件数,说明,生成脚本/来源
+主交付,final/report/最终研究报告.docx,是,0.27 MB,最终项目报告（9 页，含 4 张图、摘要、参考文献位置）,tools/md_to_docx.py
+主交付,final/report/最终研究报告.md,是,0.02 MB,报告源文件（纯文本可 diff）,人工撰写
+主交付,final/report/参考文献.md,是,0.00 MB,19 条参考文献 + 引用位置对照,人工整理
+主交付,final/report/metrics.json,是,0.04 MB,全部主数字的唯一数值源（由脚本汇总）,tools/collect_metrics.py
+主交付,final/report/figures/,是,0.2 MB / 4 文件,4 张报告图（H1 臂/E8 曲线/H2 分组/部署漏斗）,tools/make_figures.py
+主交付,final/ppt/答辩PPT.pptx,是,0.23 MB,答辩 PPT（10 页，16:9）,tools/make_ppt.py
+主交付,final/ppt/答辩大纲.md,是,0.00 MB,逐页要点与时长分配,人工撰写
+主交付,final/ppt/讲稿_5min.md,是,0.00 MB,5 分钟讲稿（约 1250 字）,人工撰写
+主交付,final/ppt/答辩备问.md,是,0.00 MB,12 个高频问题与回答要点,人工撰写
+主交付,final/code/,是,6.7 MB / 101 文件,自包含代码包（code + tools + config + 权重 + 复现说明）,打包自 code/ tools/ config/
+主交付,final/data_index/,是,0.0 MB / 2 文件,本索引（CSV + MD）,tools/make_data_index.py
+阶段1·CV,results/phase1/cv_output/,是,1.1 MB / 839 文件,30 张小样本全流程（检测 JSON / 病灶卡 / 扰动 / 日志）,code/cv/run_phase1_test.py
+阶段1·CV,results/archive/cv_output_basis_tw/,是,1.4 MB / 1103 文件,方案② 平移基线（牙宽基线 + 双目标 + 双向，726 行）,run_phase1_test.py --out-base
+阶段1·CV,results/phase1/cv_output_dentex_wide/,是,26.4 MB / 20454 文件,H1 生产用检测（DENTEX 122 图，含逐图检测）,code/cv/detect.py
+阶段1·CV,results/archive/cv_output_dentex107/,是,26.5 MB / 20454 文件,检测评估用检测结果（107 张测试图）,code/cv/detect.py
+阶段1·CV,results/phase1/abc_gate/,是,138.3 MB / 246 文件,ABC gate 模拟输出与汇总,code/cv/export_abc.py
+阶段1·CV,results/phase1/vlm_output/,是,0.3 MB / 17 文件,第一周 VLM 门禁输出（B1–B4）,code/vlm/vlm_gate.py
+阶段2·流水线,results/phase2/batch_50/,是,2319.0 MB / 6839 文件,50 图 282 单元 8 臂批量推理（2256 行）,code/pipeline/batch_phase2.py
+阶段2·流水线,results/phase2/batch_50/metadata/metadata_all.csv,是,0.54 MB,独立元数据表（35 列 2256 行，M2 补全）,code/pipeline/export_metadata.py
+阶段2·流水线,results/phase2/reliability/,是,0.9 MB / 9 文件,第二周可靠性 G1–G5（诊断口径）,code/reliability/run_reliability.py
+阶段2·流水线,results/phase2/single_test/,是,14.7 MB / 82 文件,单图端到端冒烟（冷启动 29.65 s 等）,code/pipeline/pipeline.py
+阶段2·流水线,results/phase2/single_test_serve/,是,10.7 MB / 57 文件,单图服务化常驻测速（p50 9.08 s）,pipeline.py --serve
+阶段2·流水线,results/phase2/analysis/,是,0.0 MB / 4 文件,第二周 E1–E4 分析（E8 前身）,tools/week2_analysis.py
+阶段3·3.1,results/phase3/perturbations_full/,是,2390.0 MB / 6232 文件,3.1 全量扰动与元数据（116 图 143 单元 10 臂 1378 行 + audit_3_1.json）,tools/build_phase3_inputs.py
+阶段3·3.2,results/phase3/h1_full/,是,752.9 MB / 2755 文件,H1 全量推理（110 图 135 单元 10 臂 1276 行）+ full_perturb_metadata.csv,batch_phase2.py config_h1.json
+阶段3·3.2,results/phase3/h2_test_full/,是,863.3 MB / 3834 文件,H2 测试（103 图 191 单元 4 臂 764 行）,batch_phase2.py config_h2_test.json
+阶段3·3.2,results/phase3/h2_train_full/,是,1383.9 MB / 6058 文件,H2 训练（160 图 303 单元 4 臂 1212 行）,batch_phase2.py config_h2_train.json
+阶段3·3.2,results/phase3/stats_h1/,是,0.0 MB / 8 文件,H1 统计（summary.json、cross_compare、dose_response、strata、mcnemar、gee_result）,tools/analyze_h1.py
+阶段3·3.2,results/phase3/stats_h2/,是,0.5 MB / 15 文件,H2 统计（groups、ablation、ci、importance、discrimination、aurc_null）,tools/analyze_h2.py
+阶段3·3.2,results/phase3/analysis/,是,0.1 MB / 6 文件,E5–E8 与 W3 分析（e8_curve.csv、w3_stats.json、findings.md）,tools/e8_analysis.py / w3_analysis.py
+阶段3·3.2,results/phase3/natural_run/,是,53.8 MB / 310 文件,自然检测批量（44+44）与 card_audit（0/44 错卡）,tools/make_natural_batch.py + batch_phase2.py
+阶段3·3.2,results/phase3/triage/,是,0.1 MB / 15 文件,检测漏检分流基准（61 单元，VLM 18.03%）,tools/build_triage.py + score_triage.py
+阶段3·3.2,results/phase3/detector_eval.json,是,0.00 MB,检测评估（lesion recall 40.82%@0.5）,tools/eval_detector.py
+阶段3·3.2,results/phase3/detector_eval_lowconf.json,是,0.00 MB,检测评估低阈值（lesion recall 72.3%@0.25）,tools/eval_detector.py --conf 0.25
+阶段3·3.2,results/phase3/leakage_report.json,是,0.00 MB,切分泄漏检查（通过）,tools/leakage_check_week3.py
+阶段3·3.4,results/phase3/blind_review/,是,105.1 MB / 118 文件,人工盲评包（105 张：80 阳+20 阴+5 复；3 组 zip + 评价表）,tools/make_blind_review.py
+阶段3·3.4,results/phase3/release/,是,1.6 MB / 124 文件,阶段三发布快照（zip + 代码清单）,tools/release_package.py
+阶段3·输入,results/phase3/inputs/,是,23.5 MB / 85 文件,E5/E6/E7 输入（img、prompts、vlm_input）,tools/build_week3_inputs.py
+阶段3·输入,results/phase3/inputs_label/,是,64.8 MB / 225 文件,H1 训练/推理输入（带标签）,tools/build_phase3_inputs.py
+文档,docs/PHASE3_3.1_扰动生产.md,是,0.01 MB,3.1 扰动生产报告,人工撰写
+文档,docs/PHASE3_3.2_H1报告.md,是,0.01 MB,H1 统计报告,tools/report_h1.py
+文档,docs/PHASE3_3.3_H2报告.md,是,0.01 MB,H2 统计报告,tools/report_h2.py
+文档,docs/PHASE3_3.4_系统评估.md,是,0.01 MB,3.4 检测/时延/部署评估,人工撰写
+文档,docs/PHASE3_整体验收报告.md,是,0.01 MB,阶段三整体验收（R1–R9）,人工撰写
+文档,docs/PHASE3_评审报告.md,是,0.01 MB,阶段三评审（含 5 轮自我批判索引）,人工撰写
+文档,docs/指标定义.md,是,0.01 MB,指标唯一定义源（DIR/CAR/复核错误率/AURC）,人工撰写
+文档,docs/a/JSON接口规范v1.md,是,0.00 MB,跨模块 JSON 接口规范（A 侧原文）,人工撰写
+文档,docs/运行手册.md,是,0.01 MB,从零环境到读结果的运行手册,人工撰写
+数据,data/source_a/,是,2.8 MB / 8 文件,DENTEX 解析产物与切分（parsed、splits）,tools/dentex_to_coco.py
+数据,data/final/,是,0.0 MB / 7 文件,阶段三列表（list_h1/h2_test/h2_train.csv + lists_report.json）,tools/make_phase3_lists.py
+数据,data/dentex/,是,16885.1 MB / 4338 文件,DENTEX 原图与原始标注（CC BY-NC-SA 4.0，不在代码包内）,官方数据

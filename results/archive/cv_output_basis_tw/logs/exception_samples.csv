@@ -1,0 +1,22 @@
+﻿source,level,image_id,lesion_id,reason
+detect,warn,case003,L1,"无法明确归属，标记 uncertain（score=0.369832, margin=0.074081）"
+detect,warn,case008,L1,"无法明确归属，标记 uncertain（score=0.375009, margin=0.029032）"
+detect,warn,case016,L1,"无法明确归属，标记 uncertain（score=0.408239, margin=0.119228）"
+detect,warn,case021,L2,"无法明确归属，标记 uncertain（score=0.42818, margin=0.142117）"
+detect,warn,case023,L2,"无法明确归属，标记 uncertain（score=0.410995, margin=0.033475）"
+detect,warn,case026,L1,"无法明确归属，标记 uncertain（score=0.380438, margin=0.088665）"
+detect,warn,case036,L1,"无法明确归属，标记 uncertain（score=0.318073, margin=0.01297）"
+lesion_card,error,case003,L1,uncertain 无 FDI
+lesion_card,error,case008,L1,uncertain 无 FDI
+lesion_card,error,case016,L1,uncertain 无 FDI
+lesion_card,error,case021,L2,uncertain 无 FDI
+lesion_card,error,case023,L2,uncertain 无 FDI
+lesion_card,error,case026,L1,uncertain 无 FDI
+lesion_card,error,case036,L1,uncertain 无 FDI
+perturb_mislabel,error,case003,L1,uncertain 无 FDI
+perturb_mislabel,error,case008,L1,uncertain 无 FDI
+perturb_mislabel,error,case016,L1,uncertain 无 FDI
+perturb_mislabel,error,case021,L2,uncertain 无 FDI
+perturb_mislabel,error,case023,L2,uncertain 无 FDI
+perturb_mislabel,error,case026,L1,uncertain 无 FDI
+perturb_mislabel,error,case036,L1,uncertain 无 FDI

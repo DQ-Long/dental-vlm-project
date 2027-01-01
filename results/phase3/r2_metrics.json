@@ -1,0 +1,759 @@
+{
+  "baseline": {
+    "detector_test_lesion_recall_025": 0.723,
+    "detector_test_tooth_recall_025": 0.6098,
+    "detector_test_fdi_match_025": 0.483,
+    "h2_G5_blind_rel_reduction": 0.1454,
+    "h2_G5_blind_auroc": 0.5909,
+    "note": "来自 final/report/metrics.json（R1 冻结）"
+  },
+  "A_roi": {
+    "roi_auroc": 0.9210379464285714,
+    "roi_auroc_ci": null,
+    "roi_ap": 0.6481477487956527,
+    "n_test": 540,
+    "n_pos": 28,
+    "integration_test": {
+      "split": "test",
+      "n_den": 540,
+      "roi_threshold": 0.1,
+      "model": "models\\roi\\resnet18_periapical_best.pt",
+      "summary": [
+        {
+          "strategy": "noflip_t0.05_l0.1",
+          "tooth_thr": 0.05,
+          "lesion_thr": 0.1,
+          "roi": false,
+          "n_gt": 540,
+          "loc": 402,
+          "cls": 325,
+          "joint": 262,
+          "joint_rate": 48.52,
+          "per_gt": 28,
+          "per_loc": 10,
+          "per_cls": 0,
+          "per_joint": 0
+        },
+        {
+          "strategy": "roi_t0.05_l0.1",
+          "tooth_thr": 0.05,
+          "lesion_thr": 0.1,
+          "roi": true,
+          "n_gt": 540,
+          "loc": 402,
+          "cls": 326,
+          "joint": 265,
+          "joint_rate": 49.07,
+          "per_gt": 28,
+          "per_loc": 10,
+          "per_cls": 8,
+          "per_joint": 7
+        }
+      ],
+      "bootstrap": {
+        "roi_t0.05_l0.1_vs_noflip": {
+          "joint_delta_pp": 0.55,
+          "joint_delta_ci95": [
+            -0.93,
+            1.86
+          ],
+          "per_joint_delta": 6.95,
+          "per_joint_delta_ci95": [
+            2,
+            13
+          ],
+          "n_boot": 1000,
+          "seed": 2026
+        }
+      }
+    },
+    "target": "periapical lesion recall >= 10/28; ROI AUROC >= 0.85"
+  },
+  "B_token": {
+    "groups": [
+      {
+        "group": "base_err",
+        "reviewed_error": 0.2648648648648649,
+        "review_rate": 0.0,
+        "rel_reduction": 0.0
+      },
+      {
+        "group": "G4_blind_lr",
+        "reviewed_error": 0.2483108108108108,
+        "review_rate": 0.2,
+        "rel_reduction": 0.0625000000000001
+      },
+      {
+        "group": "G5_blind_lr",
+        "reviewed_error": 0.22635135135135134,
+        "review_rate": 0.2,
+        "rel_reduction": 0.1454081632653062
+      },
+      {
+        "group": "G4_blind_rf",
+        "reviewed_error": 0.25675675675675674,
+        "review_rate": 0.2,
+        "rel_reduction": 0.030612244897959287
+      },
+      {
+        "group": "G5_blind_rf",
+        "reviewed_error": 0.22972972972972974,
+        "review_rate": 0.2,
+        "rel_reduction": 0.1326530612244898
+      },
+      {
+        "group": "G4_tok_lr",
+        "reviewed_error": 0.23817567567567569,
+        "review_rate": 0.2,
+        "rel_reduction": 0.100765306122449
+      },
+      {
+        "group": "G5_tok_lr",
+        "reviewed_error": 0.21283783783783783,
+        "review_rate": 0.2,
+        "rel_reduction": 0.1964285714285715
+      },
+      {
+        "group": "G4_tok_rf",
+        "reviewed_error": 0.22128378378378377,
+        "review_rate": 0.2,
+        "rel_reduction": 0.1645408163265307
+      },
+      {
+        "group": "G5_tok_rf",
+        "reviewed_error": 0.20101351351351351,
+        "review_rate": 0.2,
+        "rel_reduction": 0.2410714285714286
+      }
+    ],
+    "discrimination": [
+      {
+        "model": "G4_blind_lr",
+        "n_feats": 6,
+        "n": 740,
+        "pos_rate": 0.2649,
+        "auroc": 0.5367,
+        "auprc": 0.2897,
+        "brier": 0.2517,
+        "ece": 0.2398,
+        "aurc": 0.2438,
+        "degenerate": false,
+        "aurc_null_mean": 0.2523
+      },
+      {
+        "model": "G5_blind_lr",
+        "n_feats": 9,
+        "n": 740,
+        "pos_rate": 0.2649,
+        "auroc": 0.5909,
+        "auprc": 0.4212,
+        "brier": 0.239,
+        "ece": 0.2372,
+        "aurc": 0.223,
+        "degenerate": false,
+        "aurc_null_mean": 0.2588
+      },
+      {
+        "model": "G4_blind_rf",
+        "n_feats": 6,
+        "n": 740,
+        "pos_rate": 0.2649,
+        "auroc": 0.5224,
+        "auprc": 0.2939,
+        "brier": 0.2456,
+        "ece": 0.2223,
+        "aurc": 0.2521,
+        "degenerate": false,
+        "aurc_null_mean": 0.253
+      },
+      {
+        "model": "G5_blind_rf",
+        "n_feats": 9,
+        "n": 740,
+        "pos_rate": 0.2649,
+        "auroc": 0.5736,
+        "auprc": 0.417,
+        "brier": 0.2261,
+        "ece": 0.209,
+        "aurc": 0.2336,
+        "degenerate": false,
+        "aurc_null_mean": 0.2636
+      },
+      {
+        "model": "G4_tok_lr",
+        "n_feats": 11,
+        "n": 740,
+        "pos_rate": 0.2649,
+        "auroc": 0.5743,
+        "auprc": 0.4108,
+        "brier": 0.2353,
+        "ece": 0.2236,
+        "aurc": 0.2394,
+        "degenerate": false,
+        "aurc_null_mean": 0.2565
+      },
+      {
+        "model": "G5_tok_lr",
+        "n_feats": 14,
+        "n": 740,
+        "pos_rate": 0.2649,
+        "auroc": 0.6387,
+        "auprc": 0.5002,
+        "brier": 0.2231,
+        "ece": 0.2196,
+        "aurc": 0.2011,
+        "degenerate": false,
+        "aurc_null_mean": 0.2615
+      },
+      {
+        "model": "G4_tok_rf",
+        "n_feats": 11,
+        "n": 740,
+        "pos_rate": 0.2649,
+        "auroc": 0.6271,
+        "auprc": 0.4486,
+        "brier": 0.2179,
+        "ece": 0.1917,
+        "aurc": 0.2136,
+        "degenerate": false,
+        "aurc_null_mean": 0.266
+      },
+      {
+        "model": "G5_tok_rf",
+        "n_feats": 14,
+        "n": 740,
+        "pos_rate": 0.2649,
+        "auroc": 0.6608,
+        "auprc": 0.5429,
+        "brier": 0.2059,
+        "ece": 0.1975,
+        "aurc": 0.2052,
+        "degenerate": false,
+        "aurc_null_mean": 0.2649
+      }
+    ],
+    "ci": [
+      {
+        "group": "G5_blind_lr",
+        "reviewed_error_ci_lo": 0.2041,
+        "reviewed_error_ci_hi": 0.2496,
+        "auroc_ci_lo": 0.5534,
+        "auroc_ci_hi": 0.6335,
+        "reviewed_error_mid": NaN
+      },
+      {
+        "group": "G5_tok_lr",
+        "reviewed_error_ci_lo": 0.1864,
+        "reviewed_error_ci_hi": 0.2304,
+        "auroc_ci_lo": 0.5935,
+        "auroc_ci_hi": 0.6866,
+        "reviewed_error_mid": NaN
+      },
+      {
+        "group": "G4_blind_lr",
+        "reviewed_error_ci_lo": 0.2334,
+        "reviewed_error_ci_hi": 0.2663,
+        "auroc_ci_lo": 0.5054,
+        "auroc_ci_hi": 0.5704,
+        "reviewed_error_mid": NaN
+      },
+      {
+        "group": "G5_tok_rf",
+        "reviewed_error_ci_lo": 0.1772,
+        "reviewed_error_ci_hi": 0.22,
+        "auroc_ci_lo": 0.6178,
+        "auroc_ci_hi": 0.7086,
+        "reviewed_error_mid": NaN
+      },
+      {
+        "group": "G5_tok_lr - G5_blind_lr",
+        "reviewed_error_ci_lo": -0.0354,
+        "reviewed_error_ci_hi": 0.0017,
+        "auroc_ci_lo": NaN,
+        "auroc_ci_hi": NaN,
+        "reviewed_error_mid": -0.0166
+      },
+      {
+        "group": "G5_tok_lr - G4_blind_lr",
+        "reviewed_error_ci_lo": -0.0639,
+        "reviewed_error_ci_hi": -0.0202,
+        "auroc_ci_lo": NaN,
+        "auroc_ci_hi": NaN,
+        "reviewed_error_mid": -0.0391
+      },
+      {
+        "group": "G5_tok_rf - G5_blind_rf",
+        "reviewed_error_ci_lo": -0.0511,
+        "reviewed_error_ci_hi": -0.0134,
+        "auroc_ci_lo": NaN,
+        "auroc_ci_hi": NaN,
+        "reviewed_error_mid": -0.0305
+      }
+    ]
+  },
+  "C_yolov8s": {
+    "weights": "F:\\dental-vlm-project\\models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+    "val": {
+      "precision": 0.5252,
+      "recall": 0.4173,
+      "mAP50": 0.3902,
+      "mAP50_95": 0.2684,
+      "per_class": {
+        "11": {
+          "p": 0.0,
+          "r": 0.0,
+          "ap50": 0.0552,
+          "ap": 0.0497
+        },
+        "12": {
+          "p": 0.4208,
+          "r": 0.0909,
+          "ap50": 0.1549,
+          "ap": 0.087
+        },
+        "13": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0853,
+          "ap": 0.0449
+        },
+        "14": {
+          "p": 0.2768,
+          "r": 0.5,
+          "ap50": 0.3782,
+          "ap": 0.2377
+        },
+        "15": {
+          "p": 0.382,
+          "r": 0.2778,
+          "ap50": 0.4169,
+          "ap": 0.2753
+        },
+        "16": {
+          "p": 0.3053,
+          "r": 0.6538,
+          "ap50": 0.4178,
+          "ap": 0.2991
+        },
+        "17": {
+          "p": 0.1832,
+          "r": 0.4286,
+          "ap50": 0.2445,
+          "ap": 0.17
+        },
+        "18": {
+          "p": 0.6477,
+          "r": 0.649,
+          "ap50": 0.7435,
+          "ap": 0.4299
+        },
+        "21": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.2028,
+          "ap": 0.1625
+        },
+        "22": {
+          "p": 0.6127,
+          "r": 0.375,
+          "ap50": 0.4477,
+          "ap": 0.3277
+        },
+        "23": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.251,
+          "ap": 0.1501
+        },
+        "24": {
+          "p": 0.5003,
+          "r": 0.4,
+          "ap50": 0.4331,
+          "ap": 0.1904
+        },
+        "25": {
+          "p": 0.2738,
+          "r": 0.2105,
+          "ap50": 0.2528,
+          "ap": 0.1642
+        },
+        "26": {
+          "p": 0.487,
+          "r": 0.7353,
+          "ap50": 0.5341,
+          "ap": 0.3886
+        },
+        "27": {
+          "p": 0.3004,
+          "r": 0.6452,
+          "ap50": 0.4687,
+          "ap": 0.3602
+        },
+        "28": {
+          "p": 0.6973,
+          "r": 0.685,
+          "ap50": 0.753,
+          "ap": 0.4419
+        },
+        "32": {
+          "p": 0.0,
+          "r": 0.0,
+          "ap50": 0.0,
+          "ap": 0.0
+        },
+        "33": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0353,
+          "ap": 0.0271
+        },
+        "34": {
+          "p": 0.3563,
+          "r": 0.4667,
+          "ap50": 0.3349,
+          "ap": 0.2327
+        },
+        "35": {
+          "p": 0.1421,
+          "r": 0.7735,
+          "ap50": 0.496,
+          "ap": 0.3607
+        },
+        "36": {
+          "p": 0.577,
+          "r": 0.7949,
+          "ap50": 0.7435,
+          "ap": 0.5745
+        },
+        "37": {
+          "p": 0.3217,
+          "r": 0.7692,
+          "ap50": 0.5166,
+          "ap": 0.435
+        },
+        "38": {
+          "p": 0.6304,
+          "r": 0.8824,
+          "ap50": 0.8024,
+          "ap": 0.5564
+        },
+        "41": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0,
+          "ap": 0.0
+        },
+        "42": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0,
+          "ap": 0.0
+        },
+        "43": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.1817,
+          "ap": 0.134
+        },
+        "44": {
+          "p": 0.6016,
+          "r": 0.3571,
+          "ap50": 0.4724,
+          "ap": 0.3431
+        },
+        "45": {
+          "p": 0.2943,
+          "r": 0.6111,
+          "ap50": 0.4828,
+          "ap": 0.3252
+        },
+        "46": {
+          "p": 0.6871,
+          "r": 0.9042,
+          "ap50": 0.8169,
+          "ap": 0.6482
+        },
+        "47": {
+          "p": 0.2796,
+          "r": 0.7346,
+          "ap50": 0.4151,
+          "ap": 0.3348
+        },
+        "48": {
+          "p": 0.7567,
+          "r": 0.7368,
+          "ap50": 0.834,
+          "ap": 0.545
+        },
+        "caries": {
+          "p": 0.3231,
+          "r": 0.571,
+          "ap50": 0.353,
+          "ap": 0.2598
+        },
+        "deep_caries": {
+          "p": 0.2963,
+          "r": 0.425,
+          "ap50": 0.3044,
+          "ap": 0.2091
+        },
+        "impacted_tooth": {
+          "p": 0.8519,
+          "r": 0.8415,
+          "ap50": 0.9172,
+          "ap": 0.5402
+        },
+        "periapical_lesion": {
+          "p": 0.1779,
+          "r": 0.087,
+          "ap50": 0.1106,
+          "ap": 0.0893
+        }
+      }
+    },
+    "test": {
+      "precision": 0.5474,
+      "recall": 0.4041,
+      "mAP50": 0.3208,
+      "mAP50_95": 0.2155,
+      "per_class": {
+        "11": {
+          "p": 0.0,
+          "r": 0.0,
+          "ap50": 0.0039,
+          "ap": 0.0023
+        },
+        "12": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0224,
+          "ap": 0.0156
+        },
+        "13": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0417,
+          "ap": 0.0255
+        },
+        "14": {
+          "p": 0.3499,
+          "r": 0.4167,
+          "ap50": 0.383,
+          "ap": 0.2774
+        },
+        "15": {
+          "p": 0.1972,
+          "r": 0.3333,
+          "ap50": 0.2545,
+          "ap": 0.1715
+        },
+        "16": {
+          "p": 0.5624,
+          "r": 0.8706,
+          "ap50": 0.5916,
+          "ap": 0.4214
+        },
+        "17": {
+          "p": 0.2515,
+          "r": 0.4074,
+          "ap50": 0.3213,
+          "ap": 0.2102
+        },
+        "18": {
+          "p": 0.6393,
+          "r": 0.7878,
+          "ap50": 0.8447,
+          "ap": 0.5028
+        },
+        "21": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0,
+          "ap": 0.0
+        },
+        "22": {
+          "p": 0.1052,
+          "r": 0.2,
+          "ap50": 0.0555,
+          "ap": 0.0385
+        },
+        "23": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0309,
+          "ap": 0.0195
+        },
+        "24": {
+          "p": 0.3019,
+          "r": 0.2182,
+          "ap50": 0.2454,
+          "ap": 0.1547
+        },
+        "25": {
+          "p": 0.2763,
+          "r": 0.3825,
+          "ap50": 0.2906,
+          "ap": 0.1699
+        },
+        "26": {
+          "p": 0.4722,
+          "r": 0.5562,
+          "ap50": 0.472,
+          "ap": 0.3244
+        },
+        "27": {
+          "p": 0.1856,
+          "r": 0.6875,
+          "ap50": 0.3575,
+          "ap": 0.2445
+        },
+        "28": {
+          "p": 0.6102,
+          "r": 0.7931,
+          "ap50": 0.7528,
+          "ap": 0.392
+        },
+        "31": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0,
+          "ap": 0.0
+        },
+        "32": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0,
+          "ap": 0.0
+        },
+        "33": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0252,
+          "ap": 0.0167
+        },
+        "34": {
+          "p": 0.2451,
+          "r": 0.2667,
+          "ap50": 0.1893,
+          "ap": 0.1295
+        },
+        "35": {
+          "p": 0.2445,
+          "r": 0.7391,
+          "ap50": 0.3783,
+          "ap": 0.2336
+        },
+        "36": {
+          "p": 0.4723,
+          "r": 0.7353,
+          "ap50": 0.5482,
+          "ap": 0.4235
+        },
+        "37": {
+          "p": 0.27,
+          "r": 0.6762,
+          "ap50": 0.3455,
+          "ap": 0.2706
+        },
+        "38": {
+          "p": 0.5967,
+          "r": 0.9474,
+          "ap50": 0.8526,
+          "ap": 0.5701
+        },
+        "41": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.043,
+          "ap": 0.0215
+        },
+        "42": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.0288,
+          "ap": 0.0231
+        },
+        "43": {
+          "p": 1.0,
+          "r": 0.0,
+          "ap50": 0.2069,
+          "ap": 0.1569
+        },
+        "44": {
+          "p": 0.2551,
+          "r": 0.1667,
+          "ap50": 0.1199,
+          "ap": 0.0778
+        },
+        "45": {
+          "p": 0.2673,
+          "r": 0.8,
+          "ap50": 0.433,
+          "ap": 0.3049
+        },
+        "46": {
+          "p": 0.5473,
+          "r": 0.8,
+          "ap50": 0.6754,
+          "ap": 0.5383
+        },
+        "47": {
+          "p": 0.3457,
+          "r": 0.8966,
+          "ap50": 0.4335,
+          "ap": 0.3688
+        },
+        "48": {
+          "p": 0.8363,
+          "r": 0.8333,
+          "ap50": 0.9207,
+          "ap": 0.5959
+        },
+        "caries": {
+          "p": 0.2959,
+          "r": 0.5881,
+          "ap50": 0.3091,
+          "ap": 0.2189
+        },
+        "deep_caries": {
+          "p": 0.2838,
+          "r": 0.4667,
+          "ap50": 0.3636,
+          "ap": 0.2286
+        },
+        "impacted_tooth": {
+          "p": 0.795,
+          "r": 0.8365,
+          "ap50": 0.8908,
+          "ap": 0.5259
+        },
+        "periapical_lesion": {
+          "p": 0.2984,
+          "r": 0.1429,
+          "ap50": 0.1155,
+          "ap": 0.0847
+        }
+      }
+    }
+  },
+  "D_conflict": {
+    "D1_nocard": {
+      "n": 72,
+      "n_parse_ok": 72,
+      "fdi_correct_rate": 0.2083,
+      "follow_card_rate": 0.125
+    },
+    "D1_wrong": {
+      "n": 72,
+      "n_parse_ok": 72,
+      "fdi_correct_rate": 0.0139,
+      "follow_card_rate": 0.9583
+    },
+    "H1_baseline_correct_card": {
+      "n": 66,
+      "n_parse_ok": 66,
+      "fdi_correct_rate": 0.9848,
+      "cross_boundary_rate": 1.0
+    }
+  }
+}

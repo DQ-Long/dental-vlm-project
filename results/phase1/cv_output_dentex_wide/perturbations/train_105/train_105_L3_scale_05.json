@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_105_L3_scale_05",
+  "source_image_id": "train_105",
+  "lesion_id": "L3",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "scale",
+  "perturb_param": 5,
+  "bbox_original": [
+    2045.4,
+    417.9,
+    2207.9,
+    694.0
+  ],
+  "bbox_perturbed": [
+    2029.15,
+    390.29,
+    2224.15,
+    721.61
+  ],
+  "iou_before_after": 0.694444,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.2,
+  "area_ratio": 1.44,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "28",
+  "perturbed_tooth": "28",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2843,
+  "image_height": 1316,
+  "run_seed": 42
+}

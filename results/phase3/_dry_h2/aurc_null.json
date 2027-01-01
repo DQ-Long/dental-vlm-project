@@ -1,0 +1,26 @@
+{
+  "G4_learn_lr": {
+    "aurc": 0.2828,
+    "null_mean": 0.5348,
+    "null_sd": 0.0395,
+    "null_p025": 0.4665
+  },
+  "G4_learn_rf": {
+    "aurc": 0.1896,
+    "null_mean": 0.5355,
+    "null_sd": 0.041,
+    "null_p025": 0.4615
+  },
+  "G5_learn_lr": {
+    "aurc": 0.1822,
+    "null_mean": 0.5308,
+    "null_sd": 0.0321,
+    "null_p025": 0.4682
+  },
+  "G5_learn_rf": {
+    "aurc": 0.1823,
+    "null_mean": 0.5276,
+    "null_sd": 0.0365,
+    "null_p025": 0.4541
+  }
+}

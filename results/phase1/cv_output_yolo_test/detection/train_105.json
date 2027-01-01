@@ -1,0 +1,211 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_105",
+  "image_path": "data/dentex/images/train_105.png",
+  "image_size": {
+    "width": 2843,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "18",
+      "bbox": [
+        2057.3,
+        429.3,
+        2207.2,
+        695.8
+      ],
+      "confidence": 0.5508
+    },
+    {
+      "tooth_id": "36",
+      "bbox": [
+        1815.7,
+        791.3,
+        1999.0,
+        1105.0
+      ],
+      "confidence": 0.3311
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        1943.5,
+        794.0,
+        2154.5,
+        1088.3
+      ],
+      "confidence": 0.3557
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        553.2,
+        814.9,
+        797.5,
+        984.2
+      ],
+      "confidence": 0.5698
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        567.1,
+        814.9,
+        796.1,
+        981.4
+      ],
+      "confidence": 0.5869
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "impacted_tooth",
+      "bbox": [
+        565.7,
+        816.3,
+        798.2,
+        985.6
+      ],
+      "confidence": 0.8389,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9888
+    },
+    {
+      "lesion_id": "L2",
+      "category": "impacted_tooth",
+      "bbox": [
+        2050.3,
+        428.6,
+        2208.6,
+        692.4
+      ],
+      "confidence": 0.7622,
+      "tooth_id": "18",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9449
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        1818.5,
+        788.5,
+        1990.7,
+        1105.0
+      ],
+      "confidence": 0.7549,
+      "tooth_id": "36",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9912
+    },
+    {
+      "lesion_id": "L4",
+      "category": "impacted_tooth",
+      "bbox": [
+        633.7,
+        393.2,
+        818.3,
+        650.0
+      ],
+      "confidence": 0.5776,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 293.25,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L5",
+      "category": "caries",
+      "bbox": [
+        1940.7,
+        794.0,
+        2151.7,
+        1091.1
+      ],
+      "confidence": 0.541,
+      "tooth_id": "37",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9776
+    },
+    {
+      "lesion_id": "L6",
+      "category": "caries",
+      "bbox": [
+        855.1,
+        417.8,
+        1043.9,
+        767.7
+      ],
+      "confidence": 0.4805,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 269.14,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L7",
+      "category": "caries",
+      "bbox": [
+        751.0,
+        438.0,
+        895.4,
+        777.4
+      ],
+      "confidence": 0.396,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 208.77,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L8",
+      "category": "caries",
+      "bbox": [
+        1862.9,
+        456.7,
+        2010.1,
+        782.9
+      ],
+      "confidence": 0.3311,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 120.77,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L9",
+      "category": "caries",
+      "bbox": [
+        1980.9,
+        468.5,
+        2108.7,
+        792.7
+      ],
+      "confidence": 0.2673,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 12.49,
+      "overlap_ratio": 0.282
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 78.45,
+    "inference": 52.3,
+    "postprocess": 0.62,
+    "total": 0.0
+  }
+}

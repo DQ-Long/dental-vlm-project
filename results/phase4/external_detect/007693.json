@@ -1,0 +1,106 @@
+{
+  "schema_version": "v1",
+  "image_id": "007693",
+  "image_path": "data/perioxrays/eval100/images/007693.jpg",
+  "image_size": {
+    "width": 1991,
+    "height": 1127
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "26",
+      "bbox": [
+        1390.2,
+        411.7,
+        1532.1,
+        685.9
+      ],
+      "confidence": 0.4629
+    },
+    {
+      "tooth_id": "27",
+      "bbox": [
+        1520.5,
+        392.3,
+        1660.5,
+        639.2
+      ],
+      "confidence": 0.667
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        1394.1,
+        410.7,
+        1530.2,
+        684.9
+      ],
+      "confidence": 0.606,
+      "tooth_id": "26",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9965
+    },
+    {
+      "lesion_id": "L2",
+      "category": "deep_caries",
+      "bbox": [
+        1523.4,
+        399.3,
+        1667.3,
+        634.8
+      ],
+      "confidence": 0.5737,
+      "tooth_id": "27",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9527
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        442.3,
+        654.3,
+        680.5,
+        903.1
+      ],
+      "confidence": 0.3738,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 833.96,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L4",
+      "category": "caries",
+      "bbox": [
+        1522.4,
+        402.2,
+        1666.3,
+        633.9
+      ],
+      "confidence": 0.3208,
+      "tooth_id": "27",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9595
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 15.23,
+    "inference": 10.16,
+    "postprocess": 0.32,
+    "total": 0.0
+  }
+}

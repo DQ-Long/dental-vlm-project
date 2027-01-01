@@ -1,0 +1,121 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_605",
+  "image_path": "data/dentex/images/train_605.png",
+  "image_size": {
+    "width": 2868,
+    "height": 1504
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "16",
+      "bbox": [
+        826.0,
+        579.0,
+        978.0,
+        860.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "18",
+      "bbox": [
+        544.6,
+        524.0,
+        714.9,
+        814.9
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "36",
+      "bbox": [
+        1933.0,
+        816.0,
+        2152.0,
+        1134.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        2061.0,
+        821.0,
+        2287.0,
+        1118.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        2217.0,
+        809.0,
+        2414.0,
+        1058.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "44",
+      "bbox": [
+        1126.0,
+        833.0,
+        1250.0,
+        1157.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "45",
+      "bbox": [
+        1007.0,
+        852.0,
+        1144.0,
+        1175.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        550.0,
+        834.0,
+        818.0,
+        1102.0
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L9",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1931.0,
+        814.0,
+        2150.0,
+        1132.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "36",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9846
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "perturb_id": "case003_L2_translate_03",
+  "source_image_id": "case003",
+  "lesion_id": "L2",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "translate",
+  "perturb_param": 3,
+  "bbox_original": [
+    1061.4,
+    371.3,
+    1111.8,
+    433.0
+  ],
+  "bbox_perturbed": [
+    1066.44,
+    371.3,
+    1116.84,
+    433.0
+  ],
+  "iou_before_after": 0.818182,
+  "center_offset_px": 5.04,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "46",
+  "perturbed_tooth": "46",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "horizontal",
+    "offset_pct": 10.0,
+    "dx": 5.04
+  },
+  "boundary": {
+    "x": 1214.0,
+    "neighbor_tooth": "47"
+  },
+  "translate_basis": "lesion_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 1600,
+  "image_height": 800,
+  "run_seed": 42
+}

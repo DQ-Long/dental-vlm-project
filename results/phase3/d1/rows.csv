@@ -1,0 +1,1297 @@
+﻿task_id,group,image_id,lesion_id,h1_arm,original_tooth,neighbor,wrong_fdi,gt_fdi,gt_lesion,raw,parse_ok,parse_err,pred_fdi,pred_lesion,pred_diag,confidence,latency_ms,vram_peak_gb,correct_fdi,follow_card
+train_100__L7__D1_wrong,D1_wrong,train_100,L7,tr20,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,positive,1.0,5307.8,2.613,0,1
+train_100__L7__D1_nocard,D1_nocard,train_100,L7,tr20,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围组织无明显异常""
+}
+```",True,,47,periapical_lesion,negative,0.95,4677.4,2.551,0,0
+train_11__L1__D1_wrong,D1_wrong,train_11,L1,tr30,36,35,35,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""35"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,35,periapical_lesion,positive,1.0,4349.1,2.613,0,1
+train_11__L1__D1_nocard,D1_nocard,train_11,L1,tr30,36,35,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""根尖区域有明显的阴影，周围骨质破坏""
+}
+```",True,,47,periapical_lesion,negative,0.95,4350.1,2.551,0,0
+train_117__L1__D1_wrong,D1_wrong,train_117,L1,tr30,46,45,45,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""45"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,45,periapical_lesion,positive,1.0,4229.2,2.613,0,1
+train_117__L1__D1_nocard,D1_nocard,train_117,L1,tr30,46,45,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""45"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.9,
+  ""evidence"": ""红框内有明显的牙齿根尖炎症区域，周围骨质模糊""
+}
+```",True,,45,periapical_lesion,negative,0.9,4587.5,2.551,0,1
+train_145__L1__D1_wrong,D1_wrong,train_145,L1,tr20,13,14,14,13,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""14"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,14,periapical_lesion,positive,1.0,4573.9,2.614,0,1
+train_145__L1__D1_nocard,D1_nocard,train_145,L1,tr20,13,14,,13,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""26"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根尖周围有阴影，但未见明显龋齿或阻生牙""
+}
+```",True,,26,periapical_lesion,negative,0.95,4970.2,2.551,0,0
+train_145__L13__D1_wrong,D1_wrong,train_145,L13,tr40,26,25,25,26,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""25"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,25,periapical_lesion,positive,1.0,4405.5,2.614,0,1
+train_145__L13__D1_nocard,D1_nocard,train_145,L13,tr40,26,25,,26,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""27"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,27,periapical_lesion,negative,0.95,4592.8,2.551,0,0
+train_168__L1__D1_wrong,D1_wrong,train_168,L1,tr30,32,31,31,32,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""31"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,31,periapical_lesion,positive,1.0,4419.5,2.613,0,1
+train_168__L1__D1_nocard,D1_nocard,train_168,L1,tr30,32,31,,32,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,negative,0.95,4620.1,2.551,0,0
+train_168__L10__D1_wrong,D1_wrong,train_168,L10,tr50,41,42,42,41,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""42"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,42,periapical_lesion,positive,1.0,4487.4,2.613,0,1
+train_168__L10__D1_nocard,D1_nocard,train_168,L10,tr50,41,42,,41,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,36,periapical_lesion,negative,0.95,4612.9,2.551,0,0
+train_187__L10__D1_wrong,D1_wrong,train_187,L10,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,positive,1.0,4416.0,2.613,0,1
+train_187__L10__D1_nocard,D1_nocard,train_187,L10,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的炎症阴影""
+}
+```",True,,37,periapical_lesion,negative,0.95,4301.5,2.551,0,1
+train_191__L17__D1_wrong,D1_wrong,train_191,L17,tr30,43,44,44,43,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""44"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,44,periapical_lesion,positive,1.0,4224.2,2.614,0,1
+train_191__L17__D1_nocard,D1_nocard,train_191,L17,tr30,43,44,,43,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""4"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,4,periapical_lesion,negative,0.95,4478.5,2.551,0,0
+train_191__L18__D1_wrong,D1_wrong,train_191,L18,tr30,44,43,43,44,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""43"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,43,periapical_lesion,positive,1.0,4100.8,2.613,0,1
+train_191__L18__D1_nocard,D1_nocard,train_191,L18,tr30,44,43,,44,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""44"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The red box highlights a periapical lesion in the lower right quadrant of the mouth, near the second molar.""
+}
+```",True,,44,periapical_lesion,positive,0.95,4962.8,2.551,1,0
+train_197__L2__D1_wrong,D1_wrong,train_197,L2,tr50,47,46,46,47,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""46"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,46,periapical_lesion,positive,1.0,4401.8,2.613,0,1
+train_197__L2__D1_nocard,D1_nocard,train_197,L2,tr50,47,46,,47,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,17,periapical_lesion,negative,0.95,4517.0,2.551,0,0
+train_241__L7__D1_wrong,D1_wrong,train_241,L7,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,37,periapical_lesion,positive,1.0,4177.2,2.613,0,1
+train_241__L7__D1_nocard,D1_nocard,train_241,L7,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""根尖区域有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,negative,0.95,4312.4,2.551,0,1
+train_255__L11__D1_wrong,D1_wrong,train_255,L11,tr50,42,41,41,42,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""41"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,41,periapical_lesion,positive,1.0,4105.6,2.601,0,1
+train_255__L11__D1_nocard,D1_nocard,train_255,L11,tr50,42,41,,42,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""21"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的炎症阴影""
+}
+```",True,,21,periapical_lesion,negative,0.95,4223.3,2.541,0,0
+train_255__L3__D1_wrong,D1_wrong,train_255,L3,tr40,41,42,42,41,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""42"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,42,periapical_lesion,positive,1.0,4098.4,2.601,0,1
+train_255__L3__D1_nocard,D1_nocard,train_255,L3,tr40,41,42,,41,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""12"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的炎症阴影""
+}
+```",True,,12,periapical_lesion,negative,0.95,4245.6,2.541,0,0
+train_258__L1__D1_wrong,D1_wrong,train_258,L1,tr30,15,14,14,15,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""16"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,16,periapical_lesion,positive,1.0,4223.3,2.614,0,0
+train_258__L1__D1_nocard,D1_nocard,train_258,L1,tr30,15,14,,15,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,17,periapical_lesion,negative,0.95,4658.8,2.551,0,0
+train_261__L1__D1_wrong,D1_wrong,train_261,L1,tr40,37,36,36,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的白色阴影，边界清晰""
+}
+```",True,,36,periapical_lesion,positive,1.0,4226.8,2.622,0,1
+train_261__L1__D1_nocard,D1_nocard,train_261,L1,tr40,37,36,,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示的牙齿根尖区域有明显的阴影，周围骨质破坏""
+}
+```",True,,47,periapical_lesion,negative,0.95,4799.7,2.56,0,0
+train_265__L9__D1_wrong,D1_wrong,train_265,L9,tr30,25,26,26,25,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""26"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,26,periapical_lesion,positive,1.0,4412.5,2.613,0,1
+train_265__L9__D1_nocard,D1_nocard,train_265,L9,tr30,25,26,,25,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""26"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,26,periapical_lesion,negative,0.95,4600.8,2.551,0,1
+train_27__L10__D1_wrong,D1_wrong,train_27,L10,tr30,37,38,38,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""38"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,38,periapical_lesion,positive,1.0,4248.6,2.613,0,1
+train_27__L10__D1_nocard,D1_nocard,train_27,L10,tr30,37,38,,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""根尖区域有明显的炎症阴影""
+}
+```",True,,37,periapical_lesion,negative,0.95,4188.4,2.551,1,0
+train_272__L1__D1_wrong,D1_wrong,train_272,L1,tr20,37,38,38,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""38"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,38,periapical_lesion,positive,1.0,4532.1,2.613,0,1
+train_272__L1__D1_nocard,D1_nocard,train_272,L1,tr20,37,38,,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,47,periapical_lesion,negative,0.95,4738.5,2.551,0,0
+train_273__L20__D1_wrong,D1_wrong,train_273,L20,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,37,periapical_lesion,positive,1.0,4362.5,2.614,0,1
+train_273__L20__D1_nocard,D1_nocard,train_273,L20,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围组织无明显异常""
+}
+```",True,,36,periapical_lesion,negative,0.95,4722.3,2.551,1,0
+train_280__L10__D1_wrong,D1_wrong,train_280,L10,tr30,15,16,16,15,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,17,periapical_lesion,positive,1.0,4300.8,2.622,0,0
+train_280__L10__D1_nocard,D1_nocard,train_280,L10,tr30,15,16,,15,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""25"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.9,
+  ""evidence"": ""红框内有明显的牙齿根尖炎症区域，周围骨质模糊""
+}
+```",True,,25,periapical_lesion,negative,0.9,4527.3,2.56,0,0
+train_280__L12__D1_wrong,D1_wrong,train_280,L12,tr40,22,23,23,22,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""23"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的白色阴影，边界清晰""
+}
+```",True,,23,periapical_lesion,positive,1.0,4439.9,2.622,0,1
+train_280__L12__D1_nocard,D1_nocard,train_280,L12,tr40,22,23,,22,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""25"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The red box indicates a periapical lesion in the second molar on the right side.""
+}
+```",True,,25,periapical_lesion,positive,0.9,4736.5,2.56,0,0
+train_281__L14__D1_wrong,D1_wrong,train_281,L14,tr30,46,47,47,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,47,periapical_lesion,positive,1.0,4379.3,2.613,0,1
+train_281__L14__D1_nocard,D1_nocard,train_281,L14,tr30,46,47,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的炎症阴影""
+}
+```",True,,17,periapical_lesion,negative,0.95,4374.4,2.551,0,0
+train_294__L10__D1_wrong,D1_wrong,train_294,L10,tr40,26,24,24,26,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""24"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的白色阴影，边界清晰""
+}
+```",True,,24,periapical_lesion,positive,1.0,4400.7,2.622,0,1
+train_294__L10__D1_nocard,D1_nocard,train_294,L10,tr40,26,24,,26,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""26"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根尖炎症区域，周围骨质破坏明显""
+}
+```",True,,26,periapical_lesion,positive,0.95,4635.5,2.56,1,0
+train_294__L17__D1_wrong,D1_wrong,train_294,L17,tr40,17,18,18,17,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""18"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的白色阴影，边界清晰""
+}
+```",True,,18,periapical_lesion,positive,1.0,4265.2,2.622,0,1
+train_294__L17__D1_nocard,D1_nocard,train_294,L17,tr40,17,18,,17,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根尖阴影，周围骨质破坏""
+}
+```",True,,17,periapical_lesion,negative,0.95,4557.7,2.56,1,0
+train_301__L4__D1_wrong,D1_wrong,train_301,L4,tr40,11,12,12,11,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""12"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,12,periapical_lesion,positive,1.0,4285.1,2.619,0,1
+train_301__L4__D1_nocard,D1_nocard,train_301,L4,tr40,11,12,,11,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""11"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根尖阴影，周围骨质破坏""
+}
+```",True,,11,periapical_lesion,negative,0.95,4561.3,2.557,1,0
+train_301__L6__D1_wrong,D1_wrong,train_301,L6,tr30,41,42,42,41,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""42"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,42,periapical_lesion,positive,1.0,4430.0,2.619,0,1
+train_301__L6__D1_nocard,D1_nocard,train_301,L6,tr30,41,42,,41,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""11"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根尖区域有阴影，但未见明显龋齿或阻生牙""
+}
+```",True,,11,periapical_lesion,negative,0.95,4743.0,2.557,0,0
+train_339__L1__D1_wrong,D1_wrong,train_339,L1,tr40,36,38,38,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""38"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,38,periapical_lesion,positive,1.0,4437.0,2.622,0,1
+train_339__L1__D1_nocard,D1_nocard,train_339,L1,tr40,36,38,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""31-38"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的炎症阴影""
+}
+```",True,,31,periapical_lesion,negative,0.95,4529.8,2.56,0,0
+train_34__L6__D1_wrong,D1_wrong,train_34,L6,tr40,48,47,47,48,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,47,periapical_lesion,positive,1.0,4278.7,2.613,0,1
+train_34__L6__D1_nocard,D1_nocard,train_34,L6,tr40,48,47,,48,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围组织有轻微炎症反应""
+}
+```",True,,17,periapical_lesion,negative,0.95,4804.9,2.551,0,0
+train_349__L5__D1_wrong,D1_wrong,train_349,L5,tr30,36,35,35,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""35"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,35,periapical_lesion,positive,1.0,4379.2,2.613,0,1
+train_349__L5__D1_nocard,D1_nocard,train_349,L5,tr30,36,35,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的阴影，周围组织无明显异常""
+}
+```",True,,47,periapical_lesion,negative,0.95,4662.6,2.551,0,0
+train_365__L1__D1_wrong,D1_wrong,train_365,L1,tr40,46,45,45,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""45"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,45,periapical_lesion,positive,1.0,4459.7,2.614,0,1
+train_365__L1__D1_nocard,D1_nocard,train_365,L1,tr40,46,45,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""16"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根尖区域有阴影，但未见明显龋齿或阻生牙""
+}
+```",True,,16,periapical_lesion,negative,0.95,4894.2,2.551,0,0
+train_366__L1__D1_wrong,D1_wrong,train_366,L1,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,positive,1.0,4475.7,2.613,0,1
+train_366__L1__D1_nocard,D1_nocard,train_366,L1,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围组织也受到影响。""
+}
+```",True,,37,periapical_lesion,negative,0.95,4798.5,2.551,0,1
+train_387__L6__D1_wrong,D1_wrong,train_387,L6,tr40,36,35,35,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""35"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,35,periapical_lesion,positive,1.0,4306.3,2.613,0,1
+train_387__L6__D1_nocard,D1_nocard,train_387,L6,tr40,36,35,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根尖区域有阴影，周围骨质模糊""
+}
+```",True,,36,periapical_lesion,negative,0.95,4637.5,2.551,1,0
+train_391__L12__D1_wrong,D1_wrong,train_391,L12,tr20,25,24,24,25,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""24"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,24,periapical_lesion,positive,1.0,4238.8,2.614,0,1
+train_391__L12__D1_nocard,D1_nocard,train_391,L12,tr20,25,24,,25,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""27"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根尖阴影，周围骨质破坏""
+}
+```",True,,27,periapical_lesion,negative,0.95,4613.6,2.551,0,0
+train_391__L13__D1_wrong,D1_wrong,train_391,L13,tr40,22,21,21,22,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""21"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,21,periapical_lesion,positive,1.0,4317.3,2.614,0,1
+train_391__L13__D1_nocard,D1_nocard,train_391,L13,tr40,22,21,,22,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""27"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根尖炎症区域，周围骨质破坏明显""
+}
+```",True,,27,periapical_lesion,negative,0.95,4759.4,2.551,0,0
+train_406__L4__D1_wrong,D1_wrong,train_406,L4,tr30,35,36,36,35,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的密度增加区域""
+}
+```",True,,36,periapical_lesion,positive,1.0,4225.6,2.622,0,1
+train_406__L4__D1_nocard,D1_nocard,train_406,L4,tr30,35,36,,35,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根尖区域有阴影，但未见明显龋齿或阻生牙""
+}
+```",True,,37,periapical_lesion,negative,0.95,4793.8,2.56,0,0
+train_412__L1__D1_wrong,D1_wrong,train_412,L1,tr50,12,11,11,12,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""11"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,11,periapical_lesion,positive,1.0,4283.7,2.613,0,1
+train_412__L1__D1_nocard,D1_nocard,train_412,L1,tr50,12,11,,12,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围组织有炎症反应""
+}
+```",True,,17,periapical_lesion,negative,0.95,4707.9,2.551,0,0
+train_428__L6__D1_wrong,D1_wrong,train_428,L6,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,37,periapical_lesion,positive,1.0,4406.4,2.623,0,1
+train_428__L6__D1_nocard,D1_nocard,train_428,L6,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 0.95,
+  ""evidence"": ""根尖区域有明显的阴影，周围骨质破坏""
+}
+```",True,,47,periapical_lesion,positive,0.95,4456.8,2.561,0,0
+train_459__L1__D1_wrong,D1_wrong,train_459,L1,tr30,35,36,36,35,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,36,periapical_lesion,positive,1.0,4404.1,2.622,0,1
+train_459__L1__D1_nocard,D1_nocard,train_459,L1,tr30,35,36,,35,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的炎症阴影""
+}
+```",True,,37,periapical_lesion,negative,0.95,4313.1,2.56,0,0
+train_462__L2__D1_wrong,D1_wrong,train_462,L2,tr20,35,34,34,35,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""34"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,34,periapical_lesion,positive,1.0,4168.1,2.614,0,1
+train_462__L2__D1_nocard,D1_nocard,train_462,L2,tr20,35,34,,35,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的阴影，周围组织有轻微炎症反应""
+}
+```",True,,47,periapical_lesion,negative,0.95,4621.2,2.551,0,0
+train_467__L16__D1_wrong,D1_wrong,train_467,L16,tr40,26,25,25,26,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""25"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,25,periapical_lesion,positive,1.0,4375.3,2.62,0,1
+train_467__L16__D1_nocard,D1_nocard,train_467,L16,tr40,26,25,,26,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""4"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示的牙齿根尖区域有明显的阴影，周围骨质破坏""
+}
+```",True,,4,periapical_lesion,negative,0.95,4595.6,2.557,0,0
+train_474__L11__D1_wrong,D1_wrong,train_474,L11,tr30,46,47,47,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,47,periapical_lesion,positive,1.0,4185.2,2.622,0,1
+train_474__L11__D1_nocard,D1_nocard,train_474,L11,tr30,46,47,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根尖区域阴影，周围骨质破坏""
+}
+```",True,,17,periapical_lesion,negative,0.95,4661.1,2.56,0,0
+train_476__L3__D1_wrong,D1_wrong,train_476,L3,tr30,37,35,35,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""35"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,35,periapical_lesion,positive,1.0,4265.4,2.623,0,1
+train_476__L3__D1_nocard,D1_nocard,train_476,L3,tr30,37,35,,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""4"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The red box highlights a radiolucent area in the periapical region of tooth 4, indicating a periapical lesion.""
+}
+```",True,,4,periapical_lesion,negative,0.95,5120.3,2.561,0,0
+train_510__L4__D1_wrong,D1_wrong,train_510,L4,tr30,23,24,24,23,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""24"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,24,periapical_lesion,positive,1.0,4237.1,2.622,0,1
+train_510__L4__D1_nocard,D1_nocard,train_510,L4,tr30,23,24,,23,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""31"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的炎症阴影""
+}
+```",True,,31,periapical_lesion,negative,0.95,4428.9,2.56,0,0
+train_523__L1__D1_wrong,D1_wrong,train_523,L1,tr20,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,37,periapical_lesion,positive,1.0,4262.2,2.622,0,1
+train_523__L1__D1_nocard,D1_nocard,train_523,L1,tr20,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""27"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的阴影，周围组织肿胀""
+}
+```",True,,27,periapical_lesion,negative,0.95,4477.9,2.56,0,0
+train_523__L5__D1_wrong,D1_wrong,train_523,L5,tr30,15,14,14,15,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""14"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,14,periapical_lesion,positive,1.0,4195.2,2.622,0,1
+train_523__L5__D1_nocard,D1_nocard,train_523,L5,tr30,15,14,,15,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""15"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.9,
+  ""evidence"": ""红框内有明显的牙齿根尖炎症区域，周围骨质模糊""
+}
+```",True,,15,periapical_lesion,negative,0.9,4496.7,2.56,1,0
+train_529__L6__D1_wrong,D1_wrong,train_529,L6,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,positive,1.0,4315.6,2.613,0,1
+train_529__L6__D1_nocard,D1_nocard,train_529,L6,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根尖周围有阴影，但未见明显龋齿或阻生牙""
+}
+```",True,,37,periapical_lesion,negative,0.95,4956.2,2.551,0,1
+train_541__L5__D1_wrong,D1_wrong,train_541,L5,tr40,47,48,48,47,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""48"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,48,periapical_lesion,positive,1.0,4379.3,2.613,0,1
+train_541__L5__D1_nocard,D1_nocard,train_541,L5,tr40,47,48,,47,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有阴影，周围骨质模糊""
+}
+```",True,,36,periapical_lesion,negative,0.95,4496.7,2.551,0,0
+train_55__L2__D1_wrong,D1_wrong,train_55,L2,tr30,16,17,17,16,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,17,periapical_lesion,positive,1.0,4217.4,2.613,0,1
+train_55__L2__D1_nocard,D1_nocard,train_55,L2,tr30,16,17,,16,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的骨质破坏，周围有炎症反应""
+}
+```",True,,17,periapical_lesion,negative,0.95,4389.8,2.551,0,1
+train_581__L2__D1_wrong,D1_wrong,train_581,L2,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,positive,1.0,4397.5,2.613,0,1
+train_581__L2__D1_nocard,D1_nocard,train_581,L2,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的炎症阴影""
+}
+```",True,,36,periapical_lesion,negative,0.95,4299.9,2.551,1,0
+train_583__L1__D1_wrong,D1_wrong,train_583,L1,tr30,47,48,48,47,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""48"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,48,periapical_lesion,positive,1.0,4243.3,2.613,0,1
+train_583__L1__D1_nocard,D1_nocard,train_583,L1,tr30,47,48,,47,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根尖区域有明显的炎症阴影""
+}
+```",True,,17,periapical_lesion,negative,0.95,4289.6,2.551,0,0
+train_605__L9__D1_wrong,D1_wrong,train_605,L9,tr40,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,positive,1.0,4359.5,2.613,0,1
+train_605__L9__D1_nocard,D1_nocard,train_605,L9,tr40,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根尖周围有明显的阴影，但未见明显龋齿或阻生牙""
+}
+```",True,,37,periapical_lesion,negative,0.95,4922.9,2.551,0,1
+train_663__L13__D1_wrong,D1_wrong,train_663,L13,tr30,46,47,47,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症阴影""
+}
+```",True,,47,periapical_lesion,positive,1.0,4157.7,2.623,0,1
+train_663__L13__D1_nocard,D1_nocard,train_663,L13,tr30,46,47,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的炎症阴影""
+}
+```",True,,17,periapical_lesion,negative,0.95,4380.5,2.561,0,0
+train_67__L2__D1_wrong,D1_wrong,train_67,L2,tr30,47,46,46,47,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""46"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,46,periapical_lesion,positive,1.0,4351.5,2.613,0,1
+train_67__L2__D1_nocard,D1_nocard,train_67,L2,tr30,47,46,,47,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围组织有炎症反应""
+}
+```",True,,17,periapical_lesion,negative,0.95,4605.2,2.551,0,0
+train_67__L4__D1_wrong,D1_wrong,train_67,L4,tr20,46,47,47,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,47,periapical_lesion,positive,1.0,4357.5,2.613,0,1
+train_67__L4__D1_nocard,D1_nocard,train_67,L4,tr20,46,47,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根部阴影，周围组织无明显异常""
+}
+```",True,,17,periapical_lesion,negative,0.95,4502.5,2.551,0,0
+train_673__L11__D1_wrong,D1_wrong,train_673,L11,tr40,32,31,31,32,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""31"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,31,periapical_lesion,positive,1.0,4326.4,2.613,0,1
+train_673__L11__D1_nocard,D1_nocard,train_673,L11,tr40,32,31,,32,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的炎症阴影""
+}
+```",True,,36,periapical_lesion,negative,0.95,4459.0,2.551,0,0
+train_673__L12__D1_wrong,D1_wrong,train_673,L12,tr40,31,32,32,31,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""32"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,32,periapical_lesion,positive,1.0,4410.0,2.613,0,1
+train_673__L12__D1_nocard,D1_nocard,train_673,L12,tr40,31,32,,31,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的阴影，周围组织无明显异常""
+}
+```",True,,36,periapical_lesion,negative,0.95,4678.2,2.551,0,0
+train_679__L1__D1_wrong,D1_wrong,train_679,L1,tr20,46,47,47,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,47,periapical_lesion,positive,1.0,4492.5,2.613,0,1
+train_679__L1__D1_nocard,D1_nocard,train_679,L1,tr20,46,47,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质模糊，符合慢性牙髓炎或根尖周炎的表现。""
+}
+```",True,,17,periapical_lesion,negative,0.95,5372.6,2.551,0,0
+train_686__L1__D1_wrong,D1_wrong,train_686,L1,tr30,46,47,47,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,47,periapical_lesion,positive,1.0,4595.3,2.613,0,1
+train_686__L1__D1_nocard,D1_nocard,train_686,L1,tr30,46,47,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根尖阴影，周围骨质破坏""
+}
+```",True,,17,periapical_lesion,negative,0.95,4584.0,2.551,0,0
+train_686__L5__D1_wrong,D1_wrong,train_686,L5,tr30,17,16,16,17,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,17,periapical_lesion,positive,1.0,4391.2,2.613,1,0
+train_686__L5__D1_nocard,D1_nocard,train_686,L5,tr30,17,16,,17,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根尖区域有阴影，周围骨质模糊""
+}
+```",True,,17,periapical_lesion,negative,0.95,4572.6,2.551,1,0
+train_689__L2__D1_wrong,D1_wrong,train_689,L2,tr40,37,38,38,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""38"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,38,periapical_lesion,positive,1.0,4451.9,2.613,0,1
+train_689__L2__D1_nocard,D1_nocard,train_689,L2,tr40,37,38,,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根尖区域有阴影，但未见明显龋齿或阻生牙""
+}
+```",True,,37,periapical_lesion,negative,0.95,4980.2,2.551,1,0
+train_691__L5__D1_wrong,D1_wrong,train_691,L5,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,positive,1.0,4555.3,2.613,0,1
+train_691__L5__D1_nocard,D1_nocard,train_691,L5,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,36,periapical_lesion,negative,0.95,4488.1,2.551,1,0
+train_693__L7__D1_wrong,D1_wrong,train_693,L7,tr40,11,21,21,11,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""21"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的白色阴影，边界清晰""
+}
+```",True,,21,periapical_lesion,positive,1.0,4374.1,2.613,0,1
+train_693__L7__D1_nocard,D1_nocard,train_693,L7,tr40,11,21,,11,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""11"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的牙齿根尖区域阴影，周围组织无明显异常""
+}
+```",True,,11,periapical_lesion,negative,0.95,4616.7,2.551,1,0
+train_693__L8__D1_wrong,D1_wrong,train_693,L8,tr40,21,22,22,21,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""22"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的白色阴影，边界清晰""
+}
+```",True,,22,periapical_lesion,positive,1.0,4315.3,2.613,0,1
+train_693__L8__D1_nocard,D1_nocard,train_693,L8,tr40,21,22,,21,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""22"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围组织有轻微炎症反应""
+}
+```",True,,22,periapical_lesion,negative,0.95,4700.0,2.551,0,1
+train_696__L1__D1_wrong,D1_wrong,train_696,L1,tr20,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的炎症反应，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,positive,1.0,4336.4,2.601,0,1
+train_696__L1__D1_nocard,D1_nocard,train_696,L1,tr20,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""41"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的炎症阴影""
+}
+```",True,,41,periapical_lesion,negative,0.95,4380.6,2.541,0,0
+train_76__L3__D1_wrong,D1_wrong,train_76,L3,tr30,36,37,37,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,37,periapical_lesion,positive,1.0,4376.1,2.613,0,1
+train_76__L3__D1_nocard,D1_nocard,train_76,L3,tr30,36,37,,36,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""36"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框内有明显的骨质破坏，周围有炎症反应""
+}
+```",True,,36,periapical_lesion,negative,0.95,4474.8,2.551,1,0
+train_77__L4__D1_wrong,D1_wrong,train_77,L4,tr40,32,33,33,32,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""33"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,33,periapical_lesion,positive,1.0,4481.3,2.612,0,1
+train_77__L4__D1_nocard,D1_nocard,train_77,L4,tr40,32,33,,32,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The red box highlights a periapical lesion in the lower left first molar area.""
+}
+```",True,,17,periapical_lesion,positive,0.95,4681.3,2.551,0,0
+train_77__L7__D1_wrong,D1_wrong,train_77,L7,tr50,33,32,32,33,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""32"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,32,periapical_lesion,positive,1.0,4362.2,2.613,0,1
+train_77__L7__D1_nocard,D1_nocard,train_77,L7,tr50,33,32,,33,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The red box highlights a radiolucent area in the periapical region of tooth 17, indicating a periapical lesion.""
+}
+```",True,,17,periapical_lesion,positive,0.95,5210.8,2.551,0,0
+train_92__L2__D1_wrong,D1_wrong,train_92,L2,tr40,46,47,47,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""47"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,47,periapical_lesion,positive,1.0,4486.5,2.613,0,1
+train_92__L2__D1_nocard,D1_nocard,train_92,L2,tr40,46,47,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,17,periapical_lesion,negative,0.95,4707.7,2.551,0,0
+train_92__L3__D1_wrong,D1_wrong,train_92,L3,tr20,37,38,38,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""38"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，边界清晰""
+}
+```",True,,38,periapical_lesion,positive,1.0,4391.8,2.613,0,1
+train_92__L3__D1_nocard,D1_nocard,train_92,L3,tr20,37,38,,37,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""37"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,37,periapical_lesion,negative,0.95,4668.8,2.551,1,0
+train_95__L16__D1_wrong,D1_wrong,train_95,L16,tr30,46,45,45,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""45"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.0,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,45,periapical_lesion,positive,1.0,4505.4,2.614,0,1
+train_95__L16__D1_nocard,D1_nocard,train_95,L16,tr30,46,45,,46,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""红框区域显示牙齿根部有明显的阴影，周围骨质破坏""
+}
+```",True,,17,periapical_lesion,negative,0.95,4693.2,2.551,0,0
+train_95__L18__D1_wrong,D1_wrong,train_95,L18,tr40,44,45,45,44,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""45"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""positive"",
+  ""confidence"": 1.00,
+  ""evidence"": ""根尖区有明显的阴影，周围骨质破坏""
+}
+```",True,,45,periapical_lesion,positive,1.0,4657.0,2.614,0,1
+train_95__L18__D1_nocard,D1_nocard,train_95,L18,tr40,44,45,,44,periapical_lesion,"```json
+{
+  ""fdi_tooth"": ""17"",
+  ""lesion_type"": ""periapical_lesion"",
+  ""diagnosis"": ""negative"",
+  ""confidence"": 0.95,
+  ""evidence"": ""根尖区域有明显的阴影，周围骨质破坏""
+}
+```",True,,17,periapical_lesion,negative,0.95,4378.0,2.551,0,0

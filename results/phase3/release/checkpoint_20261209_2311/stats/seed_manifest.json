@@ -1,0 +1,80 @@
+{
+  "seed": 2026,
+  "files": {
+    "data/dentex/splits/split.json": {
+      "missing": true
+    },
+    "data/dentex/splits/split_meta.json": {
+      "missing": true
+    },
+    "data/final/list_h1.csv": {
+      "sha256": "24c0d26f86e8992b3d0d23cb7644d2e63485b87939ef3d4d5ac9bd8fdbaece73",
+      "bytes": 10954
+    },
+    "data/final/list_h2_test.csv": {
+      "sha256": "8c6461a876d714911efef86aa35dd367cdaa440b0b207d02570716bfa6914b85",
+      "bytes": 8500
+    },
+    "data/final/list_h2_train.csv": {
+      "sha256": "15454eafbb4dbe1225f510f1af3cdf6425637cf25bf38a0de3d44123c29e8abf",
+      "bytes": 13894
+    },
+    "code/pipeline/config_h1.json": {
+      "sha256": "b9906b11f040a54fc349d59a99a405da1913df7cd18a72e3461dd84f288e7551",
+      "bytes": 814
+    },
+    "code/pipeline/config_h2_test.json": {
+      "sha256": "d2c8e7511b8d84f7ebb2faed3c0f9af72162847138a4f2043ca7113ecc196e6d",
+      "bytes": 745
+    },
+    "code/pipeline/config_h2_train.json": {
+      "sha256": "0fab06badff0ce1d2baa2e61ec60611ef2161d0a0aa049d5781c1a16d3b503e8",
+      "bytes": 761
+    },
+    "config/schema_v2.json": {
+      "sha256": "aee8b6f340945345d7213ea3a41e70766365bbe14dab231d4aa9c93c027f8779",
+      "bytes": 3170
+    },
+    "code/vlm/prompt.py": {
+      "missing": true
+    },
+    "code/vlm/postprocess.py": {
+      "missing": true
+    }
+  },
+  "counts": {
+    "list_h1": {
+      "images": 116,
+      "units_cap": 158,
+      "split": [
+        "test",
+        "train",
+        "val"
+      ]
+    },
+    "list_h2_test": {
+      "images": 103,
+      "units_cap": 191,
+      "split": [
+        "test"
+      ]
+    },
+    "list_h2_train": {
+      "images": 160,
+      "units_cap": 303,
+      "split": [
+        "train"
+      ]
+    }
+  },
+  "env": {
+    "python": "3.13.15",
+    "executable": "F:\\dental-vlm-project\\.venv\\Scripts\\python.exe",
+    "torch": "2.9.0+cu128",
+    "transformers": "4.57.6",
+    "ultralytics": "8.3.253",
+    "bitsandbytes": "0.50.2",
+    "pandas": "3.1.1"
+  },
+  "note": "固定种子 2026；文件哈希用于确认第二/三周实验用的是同一份输入。"
+}

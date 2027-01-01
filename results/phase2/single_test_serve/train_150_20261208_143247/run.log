@@ -1,0 +1,5 @@
+[2026-12-08 14:32:47] == train_150 | perturb=translate | backend=gt
+[2026-12-08 14:32:47] 检测完成：牙位 6 个、病灶 6 个（2802x1316）
+[2026-12-08 14:32:47] 病灶卡：L1 → 46 / caries
+[2026-12-08 14:32:47] 扰动：translate #10 iou=0.8182 cross=n/a clip=False
+[2026-12-08 14:32:56] VLM：7136.5ms tokens_in=1296 out=66 vram=2.609GB parse=ok

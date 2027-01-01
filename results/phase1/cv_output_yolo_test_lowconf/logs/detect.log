@@ -1,0 +1,5 @@
+[20:26:37] INFO detect: data_root=data\dentex format=coco backend=yolo
+[20:26:38] WARNING detect: 标注解析异常 219 条（已写入 results\phase1\cv_output_yolo_test_lowconf\logs\detect_errors.jsonl）
+[20:26:38] INFO detect: 待处理 103 张（数据集共 678 张）
+[20:26:41] INFO detect: 预热检测器 weights=models/runs/dentex_yolov8n/weights/best.pt
+[20:26:52] INFO detect: 完成 103 张 | 牙位框 1101 病灶框 1518 (assigned 577 / uncertain 941) | 单图均值 97.1ms | JSON 不合规 0 张

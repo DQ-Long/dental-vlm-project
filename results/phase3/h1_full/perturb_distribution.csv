@@ -1,0 +1,11 @@
+﻿arm,perturb_type,perturb_param,n,share
+ctrl,none,0,143,0.1038
+g1_nocard,none,1,143,0.1038
+mis_adj,text_mismatch,1,143,0.1038
+mis_gap,text_mismatch,2,143,0.1038
+sc09,scale,9,143,0.1038
+sc11,scale,11,143,0.1038
+tr20,translate,20,130,0.0943
+tr30,translate,30,130,0.0943
+tr40,translate,40,130,0.0943
+tr50,translate,50,130,0.0943

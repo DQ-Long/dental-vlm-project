@@ -1,0 +1,13 @@
+[22:34:44] === H2 chain start ===
+[22:34:44] 等待 test 批次结束…
+[23:09:16] test 批次进程已退出
+[23:09:16] test 批次行数 740
+[23:09:16] 启动 train 批次（2 分片）…
+[23:09:16] train 分片 PID [95896, 104552]
+[23:11:11] shard 退出码 4294967295
+[23:11:11] shard 退出码 4294967295
+[23:11:11] 跑 yolo_conf（真实检测器置信度）…
+[23:11:11] $ F:\dental-vlm-project\.venv\Scripts\python.exe tools/yolo_conf.py --batch F:\dental-vlm-project\results\phase3\h2_test_full F:\dental-vlm-project\results\phase3\h2_train_full
+[23:11:20] yolo_conf exit 4294967295
+[23:11:20] 跑 analyze_h2 …
+[23:11:20] $ F:\dental-vlm-project\.venv\Scripts\python.exe tools/analyze_h2.py --test results/phase3/h2_test_full --train results/phase3/h2_train_full

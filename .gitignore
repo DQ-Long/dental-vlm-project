@@ -1,0 +1,43 @@
+# ---- 本地/系统 ----
+.gh_login.log
+.memsearch/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# ---- 大权重、数据集、原始影像（医学影像与第三方许可，不上传 GitHub）----
+models/
+data/
+weights/
+runs/
+education/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.bin
+
+# ---- 压缩包与离线交付包 ----
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# ---- results 中的图像与可视化大文件（保留 JSON/CSV/JSONL/日志/指标）----
+results/**/*.jpg
+results/**/*.jpeg
+results/**/*.png
+results/**/*.bmp
+results/**/*.tif
+results/**/*.tiff
+results/**/*.gif
+results/**/*.webp
+results/**/*.mp4
+results/**/*.avi
+
+# ---- 演示/回放中嵌入的大图片可另行处理 ----
+# demo_live/ 与 final/ 中的文档/小图保留

@@ -1,0 +1,116 @@
+{
+  "schema_version": "v1",
+  "image_id": "case036",
+  "image_path": "data/demo/images/case036.png",
+  "image_size": {
+    "width": 1600,
+    "height": 800
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "36",
+      "bbox": [
+        133.0,
+        167.3,
+        317.0,
+        583.3
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        363.0,
+        142.3,
+        547.0,
+        558.3
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        593.0,
+        132.9,
+        777.0,
+        548.9
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "41",
+      "bbox": [
+        823.0,
+        126.2,
+        1007.0,
+        542.1
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "42",
+      "bbox": [
+        1053.0,
+        141.3,
+        1237.0,
+        557.3
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "43",
+      "bbox": [
+        1283.0,
+        163.6,
+        1467.0,
+        579.6
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        551.0,
+        383.3,
+        592.9,
+        420.3
+      ],
+      "confidence": 1.0,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 21.09,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L2",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1433.9,
+        412.1,
+        1480.6,
+        464.7
+      ],
+      "confidence": 1.0,
+      "tooth_id": "43",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.7089
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

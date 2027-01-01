@@ -1,0 +1,71 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_576",
+  "image_path": "data/dentex/images/train_576.png",
+  "image_size": {
+    "width": 2758,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "16",
+      "bbox": [
+        888.0,
+        446.0,
+        1043.0,
+        752.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "22",
+      "bbox": [
+        1495.5,
+        423.3,
+        1590.3,
+        726.8
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "41",
+      "bbox": [
+        1310.0,
+        769.0,
+        1398.0,
+        1061.0
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L3",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1310.0,
+        769.0,
+        1398.0,
+        1061.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "41",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

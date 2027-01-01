@@ -1,0 +1,13 @@
+﻿strategy,diagnosis,n_gt,loc,cls,joint
+legacy,caries,335,135,127,25
+legacy,deep_caries,75,40,9,4
+legacy,impacted_tooth,102,94,93,31
+legacy,periapical_lesion,28,4,0,0
+guarded,caries,335,135,127,42
+guarded,deep_caries,75,40,9,6
+guarded,impacted_tooth,102,94,93,68
+guarded,periapical_lesion,28,4,0,0
+expanded,caries,335,135,127,94
+expanded,deep_caries,75,40,9,6
+expanded,impacted_tooth,102,94,93,86
+expanded,periapical_lesion,28,4,0,0

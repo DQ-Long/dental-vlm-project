@@ -1,0 +1,111 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_583",
+  "image_path": "data/dentex/images/train_583.png",
+  "image_size": {
+    "width": 2839,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "34",
+      "bbox": [
+        1604.0,
+        726.0,
+        1691.0,
+        912.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "35",
+      "bbox": [
+        1645.0,
+        697.0,
+        1807.0,
+        976.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        1829.0,
+        656.0,
+        2079.0,
+        901.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        1981.0,
+        634.0,
+        2144.0,
+        779.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "45",
+      "bbox": [
+        998.0,
+        720.0,
+        1182.0,
+        970.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        724.0,
+        643.0,
+        975.0,
+        892.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        598.6,
+        544.6,
+        893.2,
+        805.4
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        724.0,
+        643.0,
+        975.0,
+        892.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "47",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

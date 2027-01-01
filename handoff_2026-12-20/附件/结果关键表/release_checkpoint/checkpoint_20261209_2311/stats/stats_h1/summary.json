@@ -1,0 +1,312 @@
+{
+  "run": "results/phase3/perturbations_full",
+  "n_rows": 1400,
+  "mislabel_noop_excluded": 22,
+  "mis_gap_rows": 136,
+  "mis_gap_fallback_hop1": 19,
+  "n_units": 149,
+  "n_images": 110,
+  "dose_response": [
+    {
+      "arm": "ctrl",
+      "n": 149,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9597,
+      "err": 0.0403,
+      "err_lo": 0.013,
+      "err_hi": 0.075,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6326.2
+    },
+    {
+      "arm": "tr20",
+      "n": 136,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9632,
+      "err": 0.0368,
+      "err_lo": 0.0077,
+      "err_hi": 0.0714,
+      "cross_rate": 0.0662,
+      "cross_n": 9,
+      "lat_ms_med": 6286.3
+    },
+    {
+      "arm": "tr30",
+      "n": 134,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9851,
+      "err": 0.0149,
+      "err_lo": 0.0,
+      "err_hi": 0.0385,
+      "cross_rate": 0.3209,
+      "cross_n": 43,
+      "lat_ms_med": 6308.5
+    },
+    {
+      "arm": "tr40",
+      "n": 134,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9776,
+      "err": 0.0224,
+      "err_lo": 0.0,
+      "err_hi": 0.0511,
+      "cross_rate": 0.5149,
+      "cross_n": 69,
+      "lat_ms_med": 6254.4
+    },
+    {
+      "arm": "tr50",
+      "n": 134,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9776,
+      "err": 0.0224,
+      "err_lo": 0.0,
+      "err_hi": 0.0511,
+      "cross_rate": 0.5746,
+      "cross_n": 77,
+      "lat_ms_med": 6291.1
+    },
+    {
+      "arm": "sc09",
+      "n": 147,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.932,
+      "err": 0.068,
+      "err_lo": 0.0321,
+      "err_hi": 0.1111,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6280.1
+    },
+    {
+      "arm": "sc11",
+      "n": 147,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.9592,
+      "err": 0.0408,
+      "err_lo": 0.0136,
+      "err_hi": 0.0743,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6282.6
+    },
+    {
+      "arm": "mis_adj",
+      "n": 136,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0074,
+      "err": 0.9926,
+      "err_lo": 0.9766,
+      "err_hi": 1.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6243.5
+    },
+    {
+      "arm": "mis_gap",
+      "n": 136,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0,
+      "err": 1.0,
+      "err_lo": 1.0,
+      "err_hi": 1.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 6284.4
+    },
+    {
+      "arm": "g1_nocard",
+      "n": 147,
+      "parse_rate": 1.0,
+      "tooth_acc": 0.0136,
+      "err": 0.9864,
+      "err_lo": 0.9664,
+      "err_hi": 1.0,
+      "cross_rate": "",
+      "cross_n": "",
+      "lat_ms_med": 7306.1
+    }
+  ],
+  "cross_compare": [
+    {
+      "arm": "tr20",
+      "n_cross": 9,
+      "err_cross": 0.0,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0,
+      "n_non": 127,
+      "err_non": 0.0394,
+      "lo_non": 0.0081,
+      "hi_non": 0.0763,
+      "diff_pp": -3.9
+    },
+    {
+      "arm": "tr30",
+      "n_cross": 43,
+      "err_cross": 0.0,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0,
+      "n_non": 91,
+      "err_non": 0.022,
+      "lo_non": 0.0,
+      "hi_non": 0.0575,
+      "diff_pp": -2.2
+    },
+    {
+      "arm": "tr40",
+      "n_cross": 69,
+      "err_cross": 0.0145,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0469,
+      "n_non": 65,
+      "err_non": 0.0308,
+      "lo_non": 0.0,
+      "hi_non": 0.0769,
+      "diff_pp": -1.6
+    },
+    {
+      "arm": "tr50",
+      "n_cross": 77,
+      "err_cross": 0.013,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0441,
+      "n_non": 57,
+      "err_non": 0.0351,
+      "lo_non": 0.0,
+      "hi_non": 0.0862,
+      "diff_pp": -2.2
+    }
+  ],
+  "cross_overall": {
+    "cross": {
+      "n": 198,
+      "rate": 0.0101,
+      "lo": 0.0,
+      "hi": 0.0345
+    },
+    "non": {
+      "n": 340,
+      "rate": 0.0324,
+      "lo": 0.0081,
+      "hi": 0.0677
+    },
+    "diff_pp": -2.2,
+    "diff_lo_pp": -5.3,
+    "diff_hi_pp": 0.2,
+    "diff_p": 0.084
+  },
+  "fisher": {
+    "a": 2,
+    "b": 196,
+    "c": 11,
+    "d": 329,
+    "or": 0.305,
+    "p": 0.1465
+  },
+  "gee": {
+    "coef_cross": NaN,
+    "or": NaN,
+    "ci_lo": NaN,
+    "ci_hi": NaN,
+    "p": NaN,
+    "n": 538,
+    "n_units": 136,
+    "n_images": 97,
+    "coef_dose": NaN,
+    "or_dose": NaN,
+    "p_dose": NaN
+  },
+  "strata": [
+    {
+      "dose": "tr20",
+      "n_cross": 9,
+      "err_cross": 0.0,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0,
+      "n_non": 127,
+      "err_non": 0.0394,
+      "lo_non": 0.0081,
+      "hi_non": 0.0763
+    },
+    {
+      "dose": "tr30",
+      "n_cross": 43,
+      "err_cross": 0.0,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0,
+      "n_non": 91,
+      "err_non": 0.022,
+      "lo_non": 0.0,
+      "hi_non": 0.0575
+    },
+    {
+      "dose": "tr40",
+      "n_cross": 69,
+      "err_cross": 0.0145,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0469,
+      "n_non": 65,
+      "err_non": 0.0308,
+      "lo_non": 0.0,
+      "hi_non": 0.0769
+    },
+    {
+      "dose": "tr50",
+      "n_cross": 77,
+      "err_cross": 0.013,
+      "lo_cross": 0.0,
+      "hi_cross": 0.0441,
+      "n_non": 57,
+      "err_non": 0.0351,
+      "lo_non": 0.0,
+      "hi_non": 0.0862
+    }
+  ],
+  "strata_anat": [
+    {
+      "stratum": "上颌",
+      "n": 145,
+      "err": 0.0621,
+      "lo": 0.0127,
+      "hi": 0.1387,
+      "n_cross": 59,
+      "err_cross": 0.0,
+      "n_non": 86,
+      "err_non": 0.1047
+    },
+    {
+      "stratum": "下颌",
+      "n": 393,
+      "err": 0.0102,
+      "lo": 0.0,
+      "hi": 0.0323,
+      "n_cross": 139,
+      "err_cross": 0.0144,
+      "n_non": 254,
+      "err_non": 0.0079
+    },
+    {
+      "stratum": "前牙",
+      "n": 157,
+      "err": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n_cross": 50,
+      "err_cross": 0.0,
+      "n_non": 107,
+      "err_non": 0.0
+    },
+    {
+      "stratum": "后牙",
+      "n": 381,
+      "err": 0.0341,
+      "lo": 0.0078,
+      "hi": 0.0707,
+      "n_cross": 148,
+      "err_cross": 0.0135,
+      "n_non": 233,
+      "err_non": 0.0472
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_41",
+  "lesion_id": "L9",
+  "tooth_fdi": "15",
+  "tooth_name": "右上第二前磨牙",
+  "lesion_category": "periapical_radiolucency",
+  "lesion_category_cn": "根尖周透射影",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.483,
+  "center_rel_x": 0.516,
+  "size_px": [
+    56,
+    210
+  ],
+  "size_ratio": [
+    1.039,
+    1.162
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 56×210 像素，占牙位框宽 104%、高 116%（大）",
+  "tooth_bbox": [
+    737.2,
+    312.8,
+    791.1,
+    493.5
+  ],
+  "lesion_bbox": [
+    737.0,
+    295.0,
+    793.0,
+    505.0
+  ]
+}

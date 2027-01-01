@@ -1,0 +1,35 @@
+{
+  "backend": "yolo",
+  "weights": "weights\\yolov8x.pt",
+  "imgsz": 1024,
+  "conf": 0.25,
+  "iou": 0.7,
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_capability": "12.0",
+  "gpu_total_gb": 7.96,
+  "gpu_peak_alloc_gb": 0.28,
+  "python": "3.13.15",
+  "seed": 42,
+  "data_root": "data/demo",
+  "annotation_format": "coco",
+  "stats": {
+    "images": 20,
+    "teeth": 0,
+    "lesions": 0,
+    "assigned": 0,
+    "uncertain": 0,
+    "schema_invalid_images": 0,
+    "mean_total_ms": 32.74,
+    "max_total_ms": 91.19,
+    "p95_total_ms": 30.81
+  },
+  "unknown_yolo_classes": {
+    "refrigerator": 32,
+    "tv": 14,
+    "stop sign": 8,
+    "person": 2,
+    "airplane": 1
+  },
+  "note": "backend=yolo 真实推理"
+}

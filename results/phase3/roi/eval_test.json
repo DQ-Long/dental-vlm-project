@@ -1,0 +1,45 @@
+{
+  "auroc": 0.9210379464285714,
+  "ap": 0.6481477487956527,
+  "n": 540,
+  "n_pos": 28,
+  "thr0.3": {
+    "recall": 0.7143,
+    "precision": 0.6667,
+    "tp": 20,
+    "fp": 10
+  },
+  "thr0.5": {
+    "recall": 0.7143,
+    "precision": 0.7143,
+    "tp": 20,
+    "fp": 8
+  },
+  "f1_threshold": 0.1,
+  "f1_stats": {
+    "tp": 19,
+    "fp": 19,
+    "recall": 0.8261,
+    "precision": 0.5
+  },
+  "threshold_source": "val_best_f1",
+  "model": "models\\roi\\resnet18_periapical_best.pt",
+  "config": {
+    "epochs": 12,
+    "batch": 32,
+    "size": 384,
+    "lr": 0.0003,
+    "seed": 2026,
+    "device": "cuda"
+  },
+  "auroc_ci95": [
+    0.8302316030251933,
+    0.9813984547547204
+  ],
+  "ap_ci95": [
+    0.45942472819044927,
+    0.7872966992273315
+  ],
+  "n_boot": 1000,
+  "seed": 2026
+}

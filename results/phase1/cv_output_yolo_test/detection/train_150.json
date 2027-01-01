@@ -1,0 +1,116 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_150",
+  "image_path": "data/dentex/images/train_150.png",
+  "image_size": {
+    "width": 2802,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "17",
+      "bbox": [
+        1966.1,
+        324.3,
+        2100.1,
+        623.9
+      ],
+      "confidence": 0.363
+    },
+    {
+      "tooth_id": "18",
+      "bbox": [
+        2027.6,
+        271.1,
+        2208.2,
+        502.1
+      ],
+      "confidence": 0.4207
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        570.5,
+        607.8,
+        808.6,
+        908.5
+      ],
+      "confidence": 0.6406
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        1964.7,
+        325.6,
+        2101.5,
+        628.0
+      ],
+      "confidence": 0.6479,
+      "tooth_id": "17",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9667
+    },
+    {
+      "lesion_id": "L2",
+      "category": "impacted_tooth",
+      "bbox": [
+        2024.9,
+        273.3,
+        2211.0,
+        507.9
+      ],
+      "confidence": 0.5815,
+      "tooth_id": "18",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9465
+    },
+    {
+      "lesion_id": "L3",
+      "category": "impacted_tooth",
+      "bbox": [
+        2064.6,
+        602.0,
+        2256.1,
+        894.8
+      ],
+      "confidence": 0.3259,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 138.29,
+      "overlap_ratio": 0.0139
+    },
+    {
+      "lesion_id": "L4",
+      "category": "impacted_tooth",
+      "bbox": [
+        565.1,
+        606.1,
+        807.2,
+        911.2
+      ],
+      "confidence": 0.2612,
+      "tooth_id": "48",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9632
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 60.62,
+    "inference": 40.41,
+    "postprocess": 1.19,
+    "total": 0.0
+  }
+}

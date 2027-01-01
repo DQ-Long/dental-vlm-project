@@ -1,0 +1,16 @@
+[18:26:13] INFO detect: data_root=data\dentex format=coco backend=gt
+[18:26:13] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output_dentex\logs\detect_errors.jsonl）
+[18:26:13] INFO detect: 待处理 30 张（数据集共 678 张）
+[18:26:13] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张
+[22:00:33] INFO detect: data_root=data\dentex format=coco backend=gt
+[22:00:33] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output_dentex\logs\detect_errors.jsonl）
+[22:00:33] INFO detect: 待处理 30 张（数据集共 678 张）
+[22:00:33] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张
+[22:01:11] INFO detect: data_root=data\dentex format=coco backend=gt
+[22:01:11] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output_dentex\logs\detect_errors.jsonl）
+[22:01:11] INFO detect: 待处理 30 张（数据集共 678 张）
+[22:01:11] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张
+[22:15:02] INFO detect: data_root=data\dentex format=coco backend=gt
+[22:15:03] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output_dentex\logs\detect_errors.jsonl）
+[22:15:03] INFO detect: 待处理 30 张（数据集共 678 张）
+[22:15:03] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张

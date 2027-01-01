@@ -1,0 +1,26 @@
+{
+  "seed": 2024,
+  "detect_backend": "gt",
+  "detection_dir": "results/phase1/cv_output_dentex_wide/detection",
+  "sample_csv": "data/sample_50/list.csv",
+  "vlm": {
+    "model": "models/qwen2.5-vl-3b-instruct",
+    "load_4bit": true,
+    "max_pixels": 702464,
+    "max_new_tokens": 96,
+    "do_sample": false
+  },
+  "review_rate": 0.2,
+  "translate_basis": "tooth_width",
+  "arms": [
+    "ctrl",
+    "tr20",
+    "tr30",
+    "tr40",
+    "sc09",
+    "sc11",
+    "mis_adj",
+    "g1_nocard"
+  ],
+  "out": "results/phase2/batch_50"
+}

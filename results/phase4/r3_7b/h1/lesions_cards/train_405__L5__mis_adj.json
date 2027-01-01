@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_405",
+  "lesion_id": "L5",
+  "tooth_fdi": "16",
+  "tooth_name": "右上第一磨牙",
+  "lesion_category": "periapical_radiolucency",
+  "lesion_category_cn": "根尖周透射影",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.5,
+  "center_rel_x": 0.5,
+  "size_px": [
+    260,
+    308
+  ],
+  "size_ratio": [
+    1.0,
+    1.0
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 260×308 像素，占牙位框宽 100%、高 100%（大）",
+  "tooth_bbox": [
+    1766.0,
+    714.1,
+    2025.5,
+    1022.6
+  ],
+  "lesion_bbox": [
+    1766.0,
+    714.1,
+    2025.5,
+    1022.6
+  ]
+}

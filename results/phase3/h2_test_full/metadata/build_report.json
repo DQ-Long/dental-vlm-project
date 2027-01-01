@@ -1,0 +1,30 @@
+{
+  "config": "code/pipeline/config_h2_test.json",
+  "out": "results/phase3/h2_test_full",
+  "images": 103,
+  "units": 191,
+  "arms": [
+    "ctrl",
+    "tr30",
+    "sc11",
+    "mis_adj"
+  ],
+  "rows": 740,
+  "edge_clip_rows": 0,
+  "cross_by_arm": {
+    "tr30:false": 143,
+    "tr30:true": 24
+  },
+  "prompt_hash_card": "bb03f984f09a",
+  "prompt_hash_nocard": "417ed2404ac5",
+  "by_arm": {
+    "ctrl": 191,
+    "tr30": 167,
+    "sc11": 191,
+    "mis_adj": 191
+  },
+  "skipped_no_neighbor": 24,
+  "skipped_by_arm": {
+    "tr30": 24
+  }
+}

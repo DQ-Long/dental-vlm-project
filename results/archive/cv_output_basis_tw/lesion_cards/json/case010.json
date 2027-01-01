@@ -1,0 +1,45 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "case010",
+  "card_count": 1,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "case010",
+      "lesion_id": "L1",
+      "tooth_fdi": "48",
+      "tooth_name": "右下第三磨牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.763,
+      "center_rel_x": 0.304,
+      "size_px": [
+        67,
+        68
+      ],
+      "size_ratio": [
+        0.244,
+        0.164
+      ],
+      "size_level": "medium",
+      "size_level_cn": "中等",
+      "size_desc": "约 67×68 像素，占牙位框宽 24%、高 16%（中等）",
+      "tooth_bbox": [
+        1179.5,
+        161.9,
+        1455.5,
+        577.9
+      ],
+      "lesion_bbox": [
+        1229.7,
+        445.1,
+        1297.0,
+        513.4
+      ]
+    }
+  ]
+}

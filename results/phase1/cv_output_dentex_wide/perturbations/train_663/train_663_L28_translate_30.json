@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_663_L28_translate_30",
+  "source_image_id": "train_663",
+  "lesion_id": "L28",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "translate",
+  "perturb_param": 30,
+  "bbox_original": [
+    526.4,
+    522.1,
+    723.9,
+    754.0
+  ],
+  "bbox_perturbed": [
+    456.57,
+    452.27,
+    654.07,
+    684.17
+  ],
+  "iou_before_after": 0.29182,
+  "center_offset_px": 98.75,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": true,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "46",
+  "perturbed_tooth": "46",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 50.0,
+    "dx": -69.8268
+  },
+  "boundary": {
+    "x": 582.525,
+    "neighbor_tooth": "47"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": -1,
+  "mislabel_type": null,
+  "image_width": 1976,
+  "image_height": 976,
+  "run_seed": 42
+}

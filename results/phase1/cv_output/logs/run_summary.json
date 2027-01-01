@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-01T18:26:06+0800",
+  "seed": 42,
+  "image_ids": [
+    "case002",
+    "case003",
+    "case004",
+    "case005",
+    "case006",
+    "case008",
+    "case009",
+    "case010",
+    "case011",
+    "case012",
+    "case016",
+    "case019",
+    "case020",
+    "case021",
+    "case022",
+    "case023",
+    "case024",
+    "case025",
+    "case026",
+    "case027",
+    "case028",
+    "case030",
+    "case031",
+    "case032",
+    "case033",
+    "case035",
+    "case036",
+    "case037",
+    "case039",
+    "case040"
+  ],
+  "n_images": 30,
+  "backend": "gt",
+  "format": "coco",
+  "data": "data\\demo",
+  "counts": {
+    "translate": 495,
+    "scale": 165,
+    "mislabel": 66
+  },
+  "feasibility_verdict": "fail_no_cross_samples",
+  "cross_share": 0.0,
+  "pair_success_rate": null,
+  "perf": {
+    "n_images": 30,
+    "detect_total_ms_mean": 0.004,
+    "cards_ms_per_image": 3.667,
+    "perturb_ms_per_image": 27.833,
+    "detect_plus_perturb_ms_per_image": 27.837,
+    "budget_ms": 500.0,
+    "within_budget": true,
+    "phase_wall_s": {
+      "detect_s": 0.051,
+      "cards_s": 0.11,
+      "perturb_s": 0.835
+    },
+    "total_wall_s": 1.507,
+    "budget_total_s": 60.0,
+    "total_within_budget": true
+  },
+  "determinism": {
+    "fingerprint": "30792149e0cddb828c4228bc823c7c2d6033a7fb74f90f3b1f2bb1523cb0735f",
+    "previous": "b050547a2d92a15697f7aeef451faa2b1af8287f320803483eda9c123c09e5c0",
+    "identical": false,
+    "compared": true,
+    "n_files": 65
+  },
+  "exception_rows": 21,
+  "outputs": {
+    "detection": "F:\\dental-vlm-project\\results\\phase1\\cv_output\\detection",
+    "lesion_cards": "F:\\dental-vlm-project\\results\\phase1\\cv_output\\lesion_cards",
+    "perturbations": "F:\\dental-vlm-project\\results\\phase1\\cv_output\\perturbations",
+    "metadata_all": "F:\\dental-vlm-project\\results\\phase1\\cv_output\\perturbations\\metadata_all.csv",
+    "feasibility_report": "F:\\dental-vlm-project\\results\\phase1\\cv_output\\perturbations\\perturb_feasibility.md"
+  }
+}

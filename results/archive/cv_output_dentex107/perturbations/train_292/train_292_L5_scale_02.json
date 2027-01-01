@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_292_L5_scale_02",
+  "source_image_id": "train_292",
+  "lesion_id": "L5",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 2,
+  "bbox_original": [
+    679.0,
+    715.0,
+    977.0,
+    1026.0
+  ],
+  "bbox_perturbed": [
+    693.9,
+    730.55,
+    962.1,
+    1010.45
+  ],
+  "iou_before_after": 0.81,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.9,
+  "area_ratio": 0.81,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "46",
+  "perturbed_tooth": "46",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2666,
+  "image_height": 1316,
+  "run_seed": 42
+}

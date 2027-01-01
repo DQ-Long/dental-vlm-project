@@ -1,0 +1,65 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_223",
+  "image_path": "data/dentex/images/train_223.png",
+  "image_size": {
+    "width": 2714,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "17",
+      "bbox": [
+        772.0,
+        425.0,
+        958.0,
+        753.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "28",
+      "bbox": [
+        1863.0,
+        424.0,
+        2009.0,
+        721.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        1850.0,
+        714.0,
+        2090.0,
+        971.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        1849.6,
+        715.9,
+        2099.1,
+        976.1
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.01,
+    "total": 0.0
+  }
+}

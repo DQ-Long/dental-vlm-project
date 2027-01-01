@@ -1,0 +1,6 @@
+[病灶卡] image_id=train_41 lesion_id=L2
+牙位: 37 (左下第二磨牙)
+类别: periapical_lesion (periapical_lesion)
+置信度: 0.11
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.58)
+尺寸: 约 197×183 像素，占牙位框宽 102%、高 97%（大）

@@ -1,0 +1,9 @@
+```json
+{
+  "fdi_tooth": "38",
+  "lesion_type": "caries",
+  "diagnosis": "positive",
+  "confidence": 1.0,
+  "evidence": "牙冠部分有明显的龋坏区域"
+}
+```

@@ -1,0 +1,35 @@
+{
+  "paths": {
+    "detection_dir": "results/phase1/cv_output_dentex/detection",
+    "cards_dir": "results/phase1/cv_output_dentex/lesion_cards/json",
+    "vlm_model": "models/qwen2.5-vl-3b-instruct",
+    "out_dir": "results/phase2/single_test",
+    "prompt_template": "results/phase1/abc_gate/prompts/B2.txt"
+  },
+  "detect": {
+    "backend": "gt",
+    "weights": "weights/yolov8x.pt",
+    "conf": 0.25,
+    "imgsz": 1024,
+    "device": "cuda:0"
+  },
+  "perturb": {
+    "type": "translate",
+    "direction": "horizontal",
+    "offset_pct": 10,
+    "scale_ratio": 1.2,
+    "mislabel_to": "adjacent",
+    "lesion_id": null
+  },
+  "vlm": {
+    "max_pixels": 702464,
+    "min_pixels": 200704,
+    "max_new_tokens": 96,
+    "use_4bit": true,
+    "prompt": "B2"
+  },
+  "export": {
+    "overlay": true,
+    "save_raw": true
+  }
+}

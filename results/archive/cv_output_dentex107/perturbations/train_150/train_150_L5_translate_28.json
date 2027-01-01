@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_150_L5_translate_28",
+  "source_image_id": "train_150",
+  "lesion_id": "L5",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "translate",
+  "perturb_param": 28,
+  "bbox_original": [
+    2023.0,
+    229.0,
+    2216.0,
+    510.0
+  ],
+  "bbox_perturbed": [
+    2007.99,
+    213.99,
+    2200.99,
+    494.99
+  ],
+  "iou_before_after": 0.774545,
+  "center_offset_px": 21.23,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "28",
+  "perturbed_tooth": "28",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 11.0,
+    "dx": -15.0119
+  },
+  "boundary": {
+    "x": 2079.0,
+    "neighbor_tooth": "27"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": -1,
+  "mislabel_type": null,
+  "image_width": 2802,
+  "image_height": 1316,
+  "run_seed": 42
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "case006",
+  "card_count": 1,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "case006",
+      "lesion_id": "L1",
+      "tooth_fdi": "34",
+      "tooth_name": "左下第一前磨牙",
+      "lesion_category": "periapical_radiolucency",
+      "lesion_category_cn": "根尖周透射影",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "apical",
+      "position_relative_cn": "根尖区",
+      "center_rel_y": 0.795,
+      "center_rel_x": 0.611,
+      "size_px": [
+        67,
+        60
+      ],
+      "size_ratio": [
+        0.303,
+        0.144
+      ],
+      "size_level": "medium",
+      "size_level_cn": "中等",
+      "size_desc": "约 67×60 像素，占牙位框宽 30%、高 14%（中等）",
+      "tooth_bbox": [
+        137.6,
+        164.4,
+        358.4,
+        580.4
+      ],
+      "lesion_bbox": [
+        239.0,
+        465.3,
+        305.8,
+        525.1
+      ]
+    }
+  ]
+}

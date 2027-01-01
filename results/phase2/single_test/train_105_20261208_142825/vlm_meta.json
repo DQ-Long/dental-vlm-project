@@ -1,0 +1,7 @@
+{
+  "raw": "```json\n{\n  \"fdi_tooth\": \"18\",\n  \"lesion_type\": \"impacted_tooth\",\n  \"diagnosis\": \"positive\",\n  \"confidence\": 1.0,\n  \"evidence\": \"冠部有明显的骨质破坏，周围有炎症反应\"\n}\n```",
+  "total_ms": 8184.3,
+  "tokens_in": 1318,
+  "tokens_out": 66,
+  "vram_peak_gb": 2.619
+}

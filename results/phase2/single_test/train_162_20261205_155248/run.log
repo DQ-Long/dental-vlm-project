@@ -1,0 +1,4 @@
+[2026-12-05 15:52:48] == train_162 | perturb=translate | backend=gt
+[2026-12-05 15:52:48] 检测完成：牙位 2 个、病灶 4 个（2952x1316）
+[2026-12-05 15:52:48] 病灶卡：L2 → 38 / periapical_radiolucency
+[2026-12-05 15:52:48] 扰动：translate #10 iou=0.8182 cross=n/a clip=False

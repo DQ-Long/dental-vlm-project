@@ -1,0 +1,23 @@
+                               GEE Regression Results                              
+===================================================================================
+Dep. Variable:                         err   No. Observations:                   21
+Model:                                 GEE   No. clusters:                        5
+Method:                        Generalized   Min. cluster size:                   1
+                      Estimating Equations   Max. cluster size:                   8
+Family:                           Binomial   Mean cluster size:                 4.2
+Dependence structure:         Independence   Num. iterations:                     2
+Date:                     Wed, 09 Dec 2026   Scale:                           1.000
+Covariance type:                    robust   Time:                         20:57:38
+==================================================================================
+                     coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------
+Intercept        -25.5661      1.993    -12.828      0.000     -29.472     -21.660
+C(arm)[T.tr30]   1.33e-14      1.104   1.21e-14      1.000      -2.163       2.163
+C(arm)[T.tr40]  2.254e-14      2.114   1.07e-14      1.000      -4.144       4.144
+C(arm)[T.tr50]  1.805e-14      3.004   6.01e-15      1.000      -5.888       5.888
+cross           6.334e-14      0.434   1.46e-13      1.000      -0.851       0.851
+iou_c          -7.017e-14      9.692  -7.24e-15      1.000     -18.995      18.995
+==============================================================================
+Skew:                          0.1355   Kurtosis:                      -1.5508
+Centered skew:                 0.7648   Centered kurtosis:             -0.4059
+==============================================================================

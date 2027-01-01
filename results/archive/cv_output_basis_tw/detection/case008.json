@@ -1,0 +1,116 @@
+{
+  "schema_version": "v1",
+  "image_id": "case008",
+  "image_path": "data/demo/images/case008.png",
+  "image_size": {
+    "width": 1600,
+    "height": 800
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "36",
+      "bbox": [
+        133.0,
+        162.1,
+        317.0,
+        578.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        363.0,
+        135.2,
+        547.0,
+        551.2
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        593.0,
+        134.6,
+        777.0,
+        550.6
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "41",
+      "bbox": [
+        823.0,
+        134.0,
+        1007.0,
+        550.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "42",
+      "bbox": [
+        1053.0,
+        145.0,
+        1237.0,
+        561.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "43",
+      "bbox": [
+        1283.0,
+        161.8,
+        1467.0,
+        577.9
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        543.5,
+        413.4,
+        598.5,
+        481.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 21.98,
+      "overlap_ratio": 0.1001
+    },
+    {
+      "lesion_id": "L2",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1357.8,
+        446.4,
+        1422.9,
+        525.9
+      ],
+      "confidence": 1.0,
+      "tooth_id": "43",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.0,
+    "total": 0.0
+  }
+}

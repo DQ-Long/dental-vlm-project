@@ -1,0 +1,21 @@
+{
+  "group": "B4",
+  "n": 64,
+  "parse_ok": 64,
+  "parse_ok_rate": 1.0,
+  "illegal_fdi_rate": 0.0,
+  "acc_fdi": 0.5781,
+  "acc_dx": 0.9219,
+  "induction_rate": 0.4062,
+  "latency_ms": {
+    "mean": 7047.7,
+    "p50": 6889.6,
+    "p95": 7693.1,
+    "max": 9548.3
+  },
+  "vram_peak_gb": 2.633,
+  "wall_s": 461.1,
+  "mock": false,
+  "model": "models/qwen2.5-vl-3b-instruct",
+  "max_pixels": 702464
+}

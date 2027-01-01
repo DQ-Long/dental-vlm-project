@@ -1,0 +1,163 @@
+{
+  "schema": "pipeline_run_v1",
+  "image_id": "train_137",
+  "image_path": "F:\\dental-vlm-project\\data\\dentex\\images\\train_137.png",
+  "image_size": [
+    2884,
+    1504
+  ],
+  "config": {
+    "paths": {
+      "detection_dir": "results\\phase1\\cv_output_dentex_wide\\detection",
+      "cards_dir": "results/phase1/cv_output_dentex/lesion_cards/json",
+      "vlm_model": "models/qwen2.5-vl-3b-instruct",
+      "out_dir": "results/phase2/single_test",
+      "prompt_template": "results/phase1/abc_gate/prompts/B2.txt"
+    },
+    "detect": {
+      "backend": "gt",
+      "weights": "weights/yolov8x.pt",
+      "conf": 0.25,
+      "imgsz": 1024,
+      "device": "cuda:0"
+    },
+    "perturb": {
+      "type": "translate",
+      "direction": "horizontal",
+      "offset_pct": 10,
+      "scale_ratio": 1.2,
+      "mislabel_to": "adjacent",
+      "lesion_id": null
+    },
+    "vlm": {
+      "max_pixels": 702464,
+      "min_pixels": 200704,
+      "max_new_tokens": 96,
+      "use_4bit": true,
+      "prompt": "B2"
+    },
+    "export": {
+      "overlay": true,
+      "save_raw": true
+    }
+  },
+  "lesion_id": "L1",
+  "perturb": {
+    "source_image_id": "train_137",
+    "perturb_id": "train_137_translate_10",
+    "perturb_type": "translate",
+    "perturb_param": 10,
+    "bbox_original": [
+      973.0,
+      854.0,
+      1111.0,
+      1143.0
+    ],
+    "bbox_perturbed": [
+      986.8,
+      854.0,
+      1124.8,
+      1143.0
+    ],
+    "iou_before_after": 0.8182,
+    "center_offset_px": 13.8,
+    "scale_ratio": 1.0,
+    "cross_boundary": "false",
+    "edge_clip": false,
+    "edge_clip_sides": "",
+    "original_tooth": "45",
+    "perturbed_tooth": "45",
+    "detection_confidence": 1.0
+  },
+  "card": {
+    "schema_version": "card_v1",
+    "image_id": "train_137",
+    "lesion_id": "L1",
+    "tooth_fdi": "45",
+    "tooth_name": "右下第二前磨牙",
+    "lesion_category": "caries",
+    "lesion_category_cn": "龋",
+    "confidence": 1.0,
+    "confidence_str": "1.00",
+    "position_relative": "coronal",
+    "position_relative_cn": "冠部",
+    "position_source": "category_prior",
+    "center_rel_y": 0.5,
+    "center_rel_x": 0.5,
+    "size_px": [
+      138,
+      289
+    ],
+    "size_ratio": [
+      1.0,
+      1.0
+    ],
+    "size_level": "large",
+    "size_level_cn": "大",
+    "size_desc": "约 138×289 像素，占牙位框宽 100%、高 100%（大）",
+    "tooth_bbox": [
+      973.0,
+      854.0,
+      1111.0,
+      1143.0
+    ],
+    "lesion_bbox": [
+      973.0,
+      854.0,
+      1111.0,
+      1143.0
+    ]
+  },
+  "vlm": {
+    "raw": "```json\n{\n  \"fdi_tooth\": \"45\",\n  \"lesion_type\": \"caries\",\n  \"diagnosis\": \"positive\",\n  \"confidence\": 1.0,\n  \"evidence\": \"冠部有明显的龋齿病变\"\n}\n```",
+    "parsed": {
+      "fdi_tooth": "45",
+      "lesion_type": "caries",
+      "diagnosis": "positive",
+      "confidence": 1.0,
+      "evidence": "冠部有明显的龋齿病变"
+    },
+    "parse_error": null,
+    "correct_fdi": true
+  },
+  "stages": [
+    {
+      "stage": "detect",
+      "ok": true,
+      "ms": 1.8
+    },
+    {
+      "stage": "pick_lesion",
+      "ok": true,
+      "ms": 0.0
+    },
+    {
+      "stage": "card",
+      "ok": true,
+      "ms": 0.0
+    },
+    {
+      "stage": "perturb",
+      "ok": true,
+      "ms": 0.1
+    },
+    {
+      "stage": "overlay",
+      "ok": true,
+      "ms": 1878.9
+    },
+    {
+      "stage": "load_model",
+      "ok": true,
+      "ms": 0.0
+    },
+    {
+      "stage": "vlm",
+      "ok": true,
+      "ms": 6741.0
+    }
+  ],
+  "total_ms": 8632.3,
+  "failures": [],
+  "finished_at": "2026-12-08 14:29:18"
+}

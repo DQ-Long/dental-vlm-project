@@ -1,0 +1,43 @@
+# 扰动与配对参数（全部可调，改动后复跑结果需重算）
+seed: 42
+
+translate:
+  # 位移基准：lesion_width = 相对病灶框宽度（冻结规范，默认）；tooth_width = 相对归属牙位框宽度（方案②）
+  basis: lesion_width
+  # 相对病灶框宽度的偏移百分比（basis=lesion_width 时生效）
+  levels_pct: [0, 5, 10, 15, 20]
+  # 各基准的档位表（供切换 basis 时取值；命令行 --levels 仍可覆盖）
+  levels_pct_by_basis:
+    lesion_width: [0, 5, 10, 15, 20]
+    tooth_width: [0, 8, 11, 14, 18]
+  directions: [horizontal, vertical, diagonal_45]
+  # 是否同时生成镜像方向（+x 与 -x）：冻结规范为 false；方案②开启以覆盖另一侧分界线
+  bidirectional: false
+
+scale:
+  ratios: [0.8, 0.9, 1.0, 1.1, 1.2]
+
+pairing:
+  w_overlap: 0.6              # 重叠面积得分权重
+  w_distance: 0.4             # 距离得分权重
+  dist_norm_factor: 0.5       # 距离衰减尺度 = factor * 牙位框宽
+  min_score: 0.55             # 最高分低于此值 -> uncertain
+  min_margin: 0.15            # 最高分与次高分之差低于此值 -> uncertain
+  candidate_max_dist_ratio: 1.5   # 候选牙框的中心距离上限 = ratio * 牙位框宽
+
+mislabel:
+  mild: adjacent              # 轻度：同象限 FDI 相邻牙
+  severe: cross_quadrant_or_gap_ge_2   # 重度：跨象限，或同象限间隔 >= 2 个牙位
+
+feasibility:
+  iou_min: 0.50
+  iou_max: 0.95
+  iou_bucket: 0.05
+  strict_offset_delta_ratio: 0.05   # 严格配对：两者偏移差 <= 5% 病灶宽
+  success_threshold: 0.60
+  sample_n: 30
+  require_tooth_present: true
+
+performance:
+  per_image_budget_s: 0.5
+  total_budget_s: 60.0

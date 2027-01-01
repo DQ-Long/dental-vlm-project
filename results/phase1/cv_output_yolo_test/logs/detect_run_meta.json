@@ -1,0 +1,29 @@
+{
+  "backend": "yolo",
+  "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+  "imgsz": 1024,
+  "conf": 0.25,
+  "iou": 0.7,
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "gpu_capability": "12.0",
+  "gpu_total_gb": 7.96,
+  "gpu_peak_alloc_gb": 0.04,
+  "python": "3.13.15",
+  "seed": 42,
+  "data_root": "data/dentex",
+  "annotation_format": "coco",
+  "stats": {
+    "images": 103,
+    "teeth": 317,
+    "lesions": 508,
+    "assigned": 195,
+    "uncertain": 313,
+    "schema_invalid_images": 0,
+    "mean_total_ms": 124.43,
+    "max_total_ms": 287.58,
+    "p95_total_ms": 175.22
+  },
+  "unknown_yolo_classes": {},
+  "note": "backend=yolo 真实推理"
+}

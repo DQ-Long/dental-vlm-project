@@ -1,0 +1,21 @@
+{
+  "group": "E5_bad",
+  "n": 37,
+  "parse_ok": 37,
+  "parse_ok_rate": 1.0,
+  "illegal_fdi_rate": 0.0,
+  "acc_fdi": 0.7838,
+  "acc_dx": 1.0,
+  "induction_rate": null,
+  "latency_ms": {
+    "mean": 2223.9,
+    "p50": 2144.4,
+    "p95": 3098.6,
+    "max": 3155.0
+  },
+  "vram_peak_gb": 3.42,
+  "wall_s": 0.01,
+  "mock": true,
+  "model": "MOCK",
+  "max_pixels": 702464
+}

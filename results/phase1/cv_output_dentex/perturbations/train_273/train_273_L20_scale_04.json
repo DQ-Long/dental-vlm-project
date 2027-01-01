@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_273_L20_scale_04",
+  "source_image_id": "train_273",
+  "lesion_id": "L20",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "scale",
+  "perturb_param": 4,
+  "bbox_original": [
+    1920.0,
+    935.0,
+    2168.0,
+    1236.0
+  ],
+  "bbox_perturbed": [
+    1907.6,
+    919.95,
+    2180.4,
+    1251.05
+  ],
+  "iou_before_after": 0.826446,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.1,
+  "area_ratio": 1.21,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "36",
+  "perturbed_tooth": "36",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2868,
+  "image_height": 1504,
+  "run_seed": 42
+}

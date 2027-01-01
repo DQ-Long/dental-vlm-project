@@ -1,0 +1,34 @@
+{
+  "seed": 2026,
+  "detect_backend": "gt",
+  "detection_dir": "results/phase1/cv_output_gt_full/detection",
+  "translate_basis": "tooth_width",
+  "vlm": {
+    "model": "models/qwen2.5-vl-3b-instruct",
+    "load_4bit": true,
+    "max_pixels": 702464,
+    "max_new_tokens": 96,
+    "do_sample": false
+  },
+  "review_rate": 0.2,
+  "name": "H1 机制实验",
+  "sample_csv": "data/final/list_h1.csv",
+  "lesion_classes": [
+    "periapical_lesion"
+  ],
+  "cap_per_image": 2,
+  "arms": [
+    "ctrl",
+    "tr20",
+    "tr30",
+    "tr40",
+    "tr50",
+    "sc09",
+    "sc11",
+    "mis_adj",
+    "mis_gap",
+    "g1_nocard"
+  ],
+  "out": "results/phase3/perturbations_full",
+  "note": "H1 全量扰动生产；10 臂；158 单元；不训练不调参，用 test 划分子集做配对统计"
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "v1",
+  "image_id": "024041",
+  "image_path": "data/perioxrays/eval100/images/024041.jpg",
+  "image_size": {
+    "width": 1991,
+    "height": 1127
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [],
+  "lesions": [],
+  "timing_ms": {
+    "preprocess": 16.23,
+    "inference": 10.82,
+    "postprocess": 0.1,
+    "total": 0.0
+  }
+}

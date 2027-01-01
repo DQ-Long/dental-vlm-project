@@ -1,0 +1,50 @@
+{
+  "image_id": "train_162",
+  "perturb_id": "train_162_L2_mislabel_02",
+  "perturb_type": "text_mismatch",
+  "tooth_boxes": [
+    {
+      "box_id": "36",
+      "fdi": "36",
+      "bbox": [
+        1826.0,
+        719.0,
+        199.0,
+        293.0
+      ],
+      "score": 1.0
+    },
+    {
+      "box_id": "38",
+      "fdi": "38",
+      "bbox": [
+        2084.0,
+        669.0,
+        195.0,
+        270.0
+      ],
+      "score": 1.0
+    }
+  ],
+  "lesion_boxes": [
+    {
+      "box_id": "L2",
+      "bbox": [
+        2084.0,
+        669.0,
+        195.0,
+        270.0
+      ],
+      "class": "periapical_lesion",
+      "score": 1.0,
+      "tooth_lesion_pair": {
+        "tooth_fdi": "36",
+        "iou": 1.0,
+        "paired": true
+      },
+      "offset_px": 0.0,
+      "scale_ratio": 1.0,
+      "cross_boundary": null
+    }
+  ]
+}

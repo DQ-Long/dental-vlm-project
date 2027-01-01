@@ -1,0 +1,31 @@
+{
+  "seed": 2026,
+  "detect_backend": "gt",
+  "detection_dir": "results/phase1/cv_output_gt_full/detection",
+  "translate_basis": "tooth_width",
+  "vlm": {
+    "model": "models/qwen2.5-vl-3b-instruct",
+    "load_4bit": true,
+    "max_pixels": 702464,
+    "max_new_tokens": 96,
+    "do_sample": false
+  },
+  "review_rate": 0.2,
+  "name": "H2 可靠度（train 子集）",
+  "sample_csv": "data/final/list_h2_train.csv",
+  "lesion_classes": [
+    "caries",
+    "deep_caries",
+    "impacted_tooth",
+    "periapical_lesion"
+  ],
+  "cap_per_image": 2,
+  "arms": [
+    "ctrl",
+    "tr30",
+    "sc11",
+    "mis_adj"
+  ],
+  "out": "results/phase3/h2_train_full",
+  "note": "H2 可靠度训练/进板口径；160 图 / 303 单元；4 臂"
+}

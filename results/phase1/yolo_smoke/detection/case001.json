@@ -1,0 +1,24 @@
+{
+  "schema_version": "v1",
+  "image_id": "case001",
+  "image_path": "data/demo/images/case001.png",
+  "image_size": {
+    "width": 1600,
+    "height": 800
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "weights\\yolov8x.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [],
+  "lesions": [],
+  "timing_ms": {
+    "preprocess": 54.52,
+    "inference": 36.35,
+    "postprocess": 0.32,
+    "total": 0.0
+  }
+}

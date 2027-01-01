@@ -1,0 +1,163 @@
+{
+  "schema": "pipeline_run_v1",
+  "image_id": "train_148",
+  "image_path": "F:\\dental-vlm-project\\data\\dentex\\images\\train_148.png",
+  "image_size": [
+    2872,
+    1504
+  ],
+  "config": {
+    "paths": {
+      "detection_dir": "results\\phase1\\cv_output_dentex_wide\\detection",
+      "cards_dir": "results/phase1/cv_output_dentex/lesion_cards/json",
+      "vlm_model": "models/qwen2.5-vl-3b-instruct",
+      "out_dir": "results/phase2/single_test",
+      "prompt_template": "results/phase1/abc_gate/prompts/B2.txt"
+    },
+    "detect": {
+      "backend": "gt",
+      "weights": "weights/yolov8x.pt",
+      "conf": 0.25,
+      "imgsz": 1024,
+      "device": "cuda:0"
+    },
+    "perturb": {
+      "type": "translate",
+      "direction": "horizontal",
+      "offset_pct": 10,
+      "scale_ratio": 1.2,
+      "mislabel_to": "adjacent",
+      "lesion_id": null
+    },
+    "vlm": {
+      "max_pixels": 702464,
+      "min_pixels": 200704,
+      "max_new_tokens": 96,
+      "use_4bit": true,
+      "prompt": "B2"
+    },
+    "export": {
+      "overlay": true,
+      "save_raw": true
+    }
+  },
+  "lesion_id": "L1",
+  "perturb": {
+    "source_image_id": "train_148",
+    "perturb_id": "train_148_translate_10",
+    "perturb_type": "translate",
+    "perturb_param": 10,
+    "bbox_original": [
+      588.0,
+      868.0,
+      845.0,
+      1069.0
+    ],
+    "bbox_perturbed": [
+      613.7,
+      868.0,
+      870.7,
+      1069.0
+    ],
+    "iou_before_after": 0.8182,
+    "center_offset_px": 25.7,
+    "scale_ratio": 1.0,
+    "cross_boundary": "false",
+    "edge_clip": false,
+    "edge_clip_sides": "",
+    "original_tooth": "48",
+    "perturbed_tooth": "48",
+    "detection_confidence": 1.0
+  },
+  "card": {
+    "schema_version": "card_v1",
+    "image_id": "train_148",
+    "lesion_id": "L1",
+    "tooth_fdi": "48",
+    "tooth_name": "右下第三磨牙",
+    "lesion_category": "impacted_tooth",
+    "lesion_category_cn": "impacted_tooth",
+    "confidence": 1.0,
+    "confidence_str": "1.00",
+    "position_relative": "coronal",
+    "position_relative_cn": "冠部",
+    "position_source": "category_prior",
+    "center_rel_y": 0.5,
+    "center_rel_x": 0.5,
+    "size_px": [
+      257,
+      201
+    ],
+    "size_ratio": [
+      1.0,
+      1.0
+    ],
+    "size_level": "large",
+    "size_level_cn": "大",
+    "size_desc": "约 257×201 像素，占牙位框宽 100%、高 100%（大）",
+    "tooth_bbox": [
+      588.0,
+      868.0,
+      845.0,
+      1069.0
+    ],
+    "lesion_bbox": [
+      588.0,
+      868.0,
+      845.0,
+      1069.0
+    ]
+  },
+  "vlm": {
+    "raw": "```json\n{\n  \"fdi_tooth\": \"48\",\n  \"lesion_type\": \"impacted_tooth\",\n  \"diagnosis\": \"positive\",\n  \"confidence\": 1.0,\n  \"evidence\": \"冠部有明显的阻生牙特征\"\n}\n```",
+    "parsed": {
+      "fdi_tooth": "48",
+      "lesion_type": "impacted_tooth",
+      "diagnosis": "positive",
+      "confidence": 1.0,
+      "evidence": "冠部有明显的阻生牙特征"
+    },
+    "parse_error": null,
+    "correct_fdi": true
+  },
+  "stages": [
+    {
+      "stage": "detect",
+      "ok": true,
+      "ms": 0.4
+    },
+    {
+      "stage": "pick_lesion",
+      "ok": true,
+      "ms": 0.0
+    },
+    {
+      "stage": "card",
+      "ok": true,
+      "ms": 0.0
+    },
+    {
+      "stage": "perturb",
+      "ok": true,
+      "ms": 0.1
+    },
+    {
+      "stage": "overlay",
+      "ok": true,
+      "ms": 2095.5
+    },
+    {
+      "stage": "load_model",
+      "ok": true,
+      "ms": 0.0
+    },
+    {
+      "stage": "vlm",
+      "ok": true,
+      "ms": 7022.7
+    }
+  ],
+  "total_ms": 9124.8,
+  "failures": [],
+  "finished_at": "2026-12-08 14:32:47"
+}

@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_95_L26_translate_09",
+  "source_image_id": "train_95",
+  "lesion_id": "L26",
+  "lesion_category": "deep_caries",
+  "perturb_type": "translate",
+  "perturb_param": 9,
+  "bbox_original": [
+    1727.0,
+    795.0,
+    1829.0,
+    1136.0
+  ],
+  "bbox_perturbed": [
+    1727.0,
+    809.28,
+    1829.0,
+    1150.28
+  ],
+  "iou_before_after": 0.919613,
+  "center_offset_px": 14.28,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "35",
+  "perturbed_tooth": "35",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "vertical",
+    "offset_pct": 14.0,
+    "dx": 0.0
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42
+}

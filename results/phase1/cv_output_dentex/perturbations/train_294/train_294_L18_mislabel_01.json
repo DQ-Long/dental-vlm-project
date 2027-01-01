@@ -1,0 +1,78 @@
+{
+  "perturb_id": "train_294_L18_mislabel_01",
+  "source_image_id": "train_294",
+  "lesion_id": "L18",
+  "lesion_category": "deep_caries",
+  "perturb_type": "mislabel",
+  "perturb_param": 1,
+  "bbox_original": [
+    803.0,
+    292.0,
+    975.0,
+    607.0
+  ],
+  "bbox_perturbed": [
+    803.0,
+    292.0,
+    975.0,
+    607.0
+  ],
+  "iou_before_after": 1.0,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "17",
+  "perturbed_tooth": "18",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": "mild",
+  "image_width": 2880,
+  "image_height": 1316,
+  "run_seed": 42,
+  "card_json": {
+    "schema_version": "card_v1",
+    "image_id": "train_294",
+    "lesion_id": "L18",
+    "tooth_fdi": "18",
+    "tooth_name": "右上第三磨牙",
+    "lesion_category": "deep_caries",
+    "lesion_category_cn": "深龋",
+    "confidence": 1.0,
+    "confidence_str": "1.00",
+    "position_relative": "coronal",
+    "position_relative_cn": "冠部",
+    "position_source": "category_prior",
+    "center_rel_y": 0.498,
+    "center_rel_x": 0.5,
+    "size_px": [
+      172,
+      315
+    ],
+    "size_ratio": [
+      1.024,
+      0.997
+    ],
+    "size_level": "large",
+    "size_level_cn": "大",
+    "size_desc": "约 172×315 像素，占牙位框宽 102%、高 100%（大）",
+    "tooth_bbox": [
+      805.0,
+      292.0,
+      973.0,
+      608.0
+    ],
+    "lesion_bbox": [
+      803.0,
+      292.0,
+      975.0,
+      607.0
+    ]
+  },
+  "card_text": "[病灶卡] image_id=train_294 lesion_id=L18\n牙位: 18 (右上第三磨牙)\n类别: 深龋 (deep_caries)\n置信度: 1.00\n位置: 冠部 (coronal，整牙框级标注，按类别先验；中心相对牙位框 y=0.50)\n尺寸: 约 172×315 像素，占牙位框宽 102%、高 100%（大）"
+}

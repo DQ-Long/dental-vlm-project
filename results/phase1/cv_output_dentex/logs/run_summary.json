@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-01T22:15:09+0800",
+  "seed": 42,
+  "image_ids": [
+    "train_162",
+    "train_191",
+    "train_233",
+    "train_240",
+    "train_241",
+    "train_243",
+    "train_265",
+    "train_273",
+    "train_281",
+    "train_294",
+    "train_303",
+    "train_323",
+    "train_324",
+    "train_39",
+    "train_395",
+    "train_41",
+    "train_412",
+    "train_420",
+    "train_467",
+    "train_474",
+    "train_550",
+    "train_576",
+    "train_581",
+    "train_663",
+    "train_673",
+    "train_689",
+    "train_696",
+    "train_82",
+    "train_94",
+    "train_95"
+  ],
+  "n_images": 30,
+  "backend": "gt",
+  "format": "coco",
+  "data": "data\\dentex",
+  "counts": {
+    "translate": 8464,
+    "scale": 1840,
+    "mislabel": 586
+  },
+  "feasibility_verdict": "pass",
+  "cross_share": 0.003,
+  "pair_success_rate": 1.0,
+  "perf": {
+    "n_images": 30,
+    "detect_total_ms_mean": 0.01,
+    "cards_ms_per_image": 3.1,
+    "perturb_ms_per_image": 208.6,
+    "detect_plus_perturb_ms_per_image": 208.61,
+    "budget_ms": 500.0,
+    "within_budget": true,
+    "phase_wall_s": {
+      "detect_s": 0.204,
+      "cards_s": 0.093,
+      "perturb_s": 6.258
+    },
+    "total_wall_s": 8.059,
+    "budget_total_s": 60.0,
+    "total_within_budget": true
+  },
+  "determinism": {
+    "fingerprint": "0df083156a662d7ca682ea4541a84420fe2ed8fb0c1fe946ad3de91d8712445b",
+    "previous": "0df083156a662d7ca682ea4541a84420fe2ed8fb0c1fe946ad3de91d8712445b",
+    "identical": true,
+    "compared": true,
+    "n_files": 65
+  },
+  "exception_rows": 375,
+  "outputs": {
+    "detection": "F:\\dental-vlm-project\\results\\phase1\\cv_output_dentex\\detection",
+    "lesion_cards": "F:\\dental-vlm-project\\results\\phase1\\cv_output_dentex\\lesion_cards",
+    "perturbations": "F:\\dental-vlm-project\\results\\phase1\\cv_output_dentex\\perturbations",
+    "metadata_all": "F:\\dental-vlm-project\\results\\phase1\\cv_output_dentex\\perturbations\\metadata_all.csv",
+    "feasibility_report": "F:\\dental-vlm-project\\results\\phase1\\cv_output_dentex\\perturbations\\perturb_feasibility.md"
+  }
+}

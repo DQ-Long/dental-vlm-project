@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_689_L7_translate_14",
+  "source_image_id": "train_689",
+  "lesion_id": "L7",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "translate",
+  "perturb_param": 14,
+  "bbox_original": [
+    1947.6,
+    738.6,
+    2165.4,
+    916.9
+  ],
+  "bbox_perturbed": [
+    1969.16,
+    760.16,
+    2186.96,
+    938.46
+  ],
+  "iou_before_after": 0.655698,
+  "center_offset_px": 30.492,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "38",
+  "perturbed_tooth": "38",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 14.0,
+    "dx": 21.5611
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2751,
+  "image_height": 1316,
+  "run_seed": 42
+}

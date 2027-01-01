@@ -1,0 +1,2 @@
+{"stage": "load", "reason": "标注目录不存在: F:\\dental-vlm-project\\data\\annotations"}
+{"stage": "load", "reason": "缺少类别文件: data\\yolo_dentex\\labels\\classes.txt", "level": "warn"}

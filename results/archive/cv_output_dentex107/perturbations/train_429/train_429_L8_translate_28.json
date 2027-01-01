@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_429_L8_translate_28",
+  "source_image_id": "train_429",
+  "lesion_id": "L8",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "translate",
+  "perturb_param": 28,
+  "bbox_original": [
+    2035.6,
+    619.1,
+    2205.2,
+    915.0
+  ],
+  "bbox_perturbed": [
+    2022.41,
+    605.91,
+    2192.01,
+    901.81
+  ],
+  "iou_before_after": 0.787476,
+  "center_offset_px": 18.656,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "38",
+  "perturbed_tooth": "38",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 11.0,
+    "dx": -13.1918
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": -1,
+  "mislabel_type": null,
+  "image_width": 2854,
+  "image_height": 1316,
+  "run_seed": 42
+}

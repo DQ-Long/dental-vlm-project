@@ -1,0 +1,142 @@
+{
+  "image_id": "train_150",
+  "image_path": "data/dentex/images/train_150.png",
+  "width": 2802,
+  "height": 1316,
+  "teeth": [
+    {
+      "tooth_id": "18",
+      "bbox": [
+        588.0,
+        292.0,
+        825.0,
+        566.0
+      ]
+    },
+    {
+      "tooth_id": "27",
+      "bbox": [
+        1965.0,
+        318.0,
+        2112.0,
+        638.0
+      ]
+    },
+    {
+      "tooth_id": "28",
+      "bbox": [
+        2023.0,
+        229.0,
+        2216.0,
+        510.0
+      ]
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        2071.0,
+        600.0,
+        2273.0,
+        907.0
+      ]
+    },
+    {
+      "tooth_id": "46",
+      "bbox": [
+        903.0,
+        637.0,
+        1096.0,
+        987.0
+      ]
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        589.0,
+        602.0,
+        802.0,
+        926.0
+      ]
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        903.0,
+        637.0,
+        1096.0,
+        987.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "46",
+      "pairing_status": "assigned"
+    },
+    {
+      "lesion_id": "L2",
+      "category": "impacted_tooth",
+      "bbox": [
+        589.0,
+        602.0,
+        802.0,
+        926.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "48",
+      "pairing_status": "assigned"
+    },
+    {
+      "lesion_id": "L3",
+      "category": "impacted_tooth",
+      "bbox": [
+        588.0,
+        292.0,
+        825.0,
+        566.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "18",
+      "pairing_status": "assigned"
+    },
+    {
+      "lesion_id": "L4",
+      "category": "impacted_tooth",
+      "bbox": [
+        2071.0,
+        600.0,
+        2273.0,
+        907.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "38",
+      "pairing_status": "assigned"
+    },
+    {
+      "lesion_id": "L5",
+      "category": "impacted_tooth",
+      "bbox": [
+        2023.0,
+        229.0,
+        2216.0,
+        510.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "28",
+      "pairing_status": "assigned"
+    },
+    {
+      "lesion_id": "L6",
+      "category": "deep_caries",
+      "bbox": [
+        1965.0,
+        318.0,
+        2112.0,
+        638.0
+      ],
+      "confidence": 1.0,
+      "tooth_id": "27",
+      "pairing_status": "assigned"
+    }
+  ]
+}

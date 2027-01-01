@@ -1,0 +1,15 @@
+{
+  "n_probes": 289,
+  "n_with_neighbor_and_direction": 289,
+  "n_crossed_within_max_pct": 289,
+  "n_never_crossed": 0,
+  "n_matched": 289,
+  "match_rate": 1.0,
+  "reproducible_rate": 1.0,
+  "step_pct": 0.5,
+  "max_pct": 200.0,
+  "median_delta_pct": 0.241,
+  "min_required_pct": 14.0,
+  "median_required_pct": 35.0,
+  "rows_below_20pct": 6
+}

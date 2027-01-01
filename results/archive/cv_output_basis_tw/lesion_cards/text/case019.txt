@@ -1,0 +1,13 @@
+[病灶卡] image_id=case019 lesion_id=L1
+牙位: 36 (左下第一磨牙)
+类别: 根尖周透射影 (periapical_radiolucency)
+置信度: 1.00
+位置: 根尖区 (apical，中心相对牙位框 y=0.84)
+尺寸: 约 65×66 像素，占牙位框宽 30%、高 16%（中等）
+
+[病灶卡] image_id=case019 lesion_id=L2
+牙位: 38 (左下第三磨牙)
+类别: 根尖周透射影 (periapical_radiolucency)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.65)
+尺寸: 约 44×55 像素，占牙位框宽 20%、高 13%（中等）

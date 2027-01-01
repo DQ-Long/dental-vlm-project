@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_145",
+  "lesion_id": "L7",
+  "tooth_fdi": "31",
+  "tooth_name": "左下中切牙",
+  "lesion_category": "periapical_radiolucency",
+  "lesion_category_cn": "根尖周透射影",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.5,
+  "center_rel_x": 0.5,
+  "size_px": [
+    80,
+    291
+  ],
+  "size_ratio": [
+    1.0,
+    1.0
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 80×291 像素，占牙位框宽 100%、高 100%（大）",
+  "tooth_bbox": [
+    1600.0,
+    969.0,
+    1680.0,
+    1260.0
+  ],
+  "lesion_bbox": [
+    1600.0,
+    969.0,
+    1680.0,
+    1260.0
+  ]
+}

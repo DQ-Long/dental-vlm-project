@@ -1,0 +1,77 @@
+{
+  "perturb_id": "case008_L2_mislabel_02",
+  "source_image_id": "case008",
+  "lesion_id": "L2",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "mislabel",
+  "perturb_param": 2,
+  "bbox_original": [
+    1357.8,
+    446.4,
+    1422.9,
+    525.9
+  ],
+  "bbox_perturbed": [
+    1357.8,
+    446.4,
+    1422.9,
+    525.9
+  ],
+  "iou_before_after": 1.0,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "43",
+  "perturbed_tooth": "41",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": "severe",
+  "image_width": 1600,
+  "image_height": 800,
+  "run_seed": 42,
+  "card_json": {
+    "schema_version": "card_v1",
+    "image_id": "case008",
+    "lesion_id": "L2",
+    "tooth_fdi": "41",
+    "tooth_name": "右下中切牙",
+    "lesion_category": "periapical_radiolucency",
+    "lesion_category_cn": "根尖周透射影",
+    "confidence": 1.0,
+    "confidence_str": "1.00",
+    "position_relative": "apical",
+    "position_relative_cn": "根尖区",
+    "center_rel_y": 0.78,
+    "center_rel_x": 0.583,
+    "size_px": [
+      65,
+      80
+    ],
+    "size_ratio": [
+      0.354,
+      0.191
+    ],
+    "size_level": "large",
+    "size_level_cn": "大",
+    "size_desc": "约 65×80 像素，占牙位框宽 35%、高 19%（大）",
+    "tooth_bbox": [
+      1283.0,
+      161.8,
+      1467.0,
+      577.9
+    ],
+    "lesion_bbox": [
+      1357.8,
+      446.4,
+      1422.9,
+      525.9
+    ]
+  },
+  "card_text": "[病灶卡] image_id=case008 lesion_id=L2\n牙位: 41 (右下中切牙)\n类别: 根尖周透射影 (periapical_radiolucency)\n置信度: 1.00\n位置: 根尖区 (apical，中心相对牙位框 y=0.78)\n尺寸: 约 65×80 像素，占牙位框宽 35%、高 19%（大）"
+}

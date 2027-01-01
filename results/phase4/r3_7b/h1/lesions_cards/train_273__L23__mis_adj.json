@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_273",
+  "lesion_id": "L23",
+  "tooth_fdi": "15",
+  "tooth_name": "右上第二前磨牙",
+  "lesion_category": "periapical_radiolucency",
+  "lesion_category_cn": "根尖周透射影",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.508,
+  "center_rel_x": 0.554,
+  "size_px": [
+    155,
+    322
+  ],
+  "size_ratio": [
+    1.054,
+    1.029
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 155×322 像素，占牙位框宽 105%、高 103%（大）",
+  "tooth_bbox": [
+    1040.0,
+    912.0,
+    1187.0,
+    1225.0
+  ],
+  "lesion_bbox": [
+    1044.0,
+    910.0,
+    1199.0,
+    1232.0
+  ]
+}

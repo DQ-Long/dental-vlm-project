@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_265_L6_translate_06",
+  "source_image_id": "train_265",
+  "lesion_id": "L6",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "translate",
+  "perturb_param": 6,
+  "bbox_original": [
+    2094.0,
+    794.0,
+    2329.0,
+    1045.0
+  ],
+  "bbox_perturbed": [
+    2094.0,
+    794.0,
+    2329.0,
+    1045.0
+  ],
+  "iou_before_after": 1.0,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "38",
+  "perturbed_tooth": "38",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "vertical",
+    "offset_pct": 0.0,
+    "dx": 0.0
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42
+}

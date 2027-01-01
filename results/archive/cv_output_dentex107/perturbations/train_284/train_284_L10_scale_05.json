@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_284_L10_scale_05",
+  "source_image_id": "train_284",
+  "lesion_id": "L10",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 5,
+  "bbox_original": [
+    880.0,
+    492.0,
+    1066.0,
+    811.0
+  ],
+  "bbox_perturbed": [
+    861.4,
+    460.1,
+    1084.6,
+    842.9
+  ],
+  "iou_before_after": 0.694444,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.2,
+  "area_ratio": 1.44,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "16",
+  "perturbed_tooth": "16",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42
+}

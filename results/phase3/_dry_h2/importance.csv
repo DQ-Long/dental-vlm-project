@@ -1,0 +1,12 @@
+﻿feature,delta_auroc
+pos_apical,0.1847
+iou_box,0.0616
+card_wrong,0.0392
+les_area,0.0004
+img_std,0.0001
+img_contrast,0.0001
+yolo_conf,0.0
+card_pos_match,0.0
+img_mean,-0.0
+cross,-0.0002
+les_aspect,-0.0002

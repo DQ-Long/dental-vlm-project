@@ -1,0 +1,5 @@
+[04:01:58] INFO detect: data_root=data\perioxrays\eval100 format=coco backend=yolo
+[04:01:59] WARNING detect: 标注解析异常 1 条（已写入 results\phase4\logs\detect_errors.jsonl）
+[04:01:59] INFO detect: 待处理 100 张（数据集共 100 张）
+[04:02:00] INFO detect: 预热检测器 weights=models\runs_ablation\yolov8s_noflip_seed2026\weights\best.pt
+[04:02:04] INFO detect: 完成 100 张 | 牙位框 418 病灶框 541 (assigned 284 / uncertain 257) | 单图均值 28.03ms | JSON 不合规 0 张

@@ -1,0 +1,50 @@
+# 方案② profile：平移扰动以「牙位框宽」为位移基准（与 config/perturb.yaml 并列，互不影响）
+# 用法：
+#   python run_phase1_test.py --data data\demo --format coco --backend gt \
+#       --perturb-config config\perturb_basis_tw.yaml --out-base results\phase1\cv_output_basis_tw
+# 说明：除 translate.basis / translate.levels_pct / feasibility.iou_min / feasibility.min_pairs 外，
+#       其余参数必须与本仓 config/perturb.yaml 保持一致，改一处要同步两处。
+seed: 42
+
+translate:
+  # 位移基准 = 归属牙位框宽度（原规范为病灶框宽度，见 config/perturb.yaml）
+  basis: tooth_width
+  # 5 档：0 为恒等基线，8% 起才开始有样本跨过分界线（牙位框宽中位 221px -> 17.7px）
+  levels_pct: [0, 8, 11, 14, 18]
+  levels_pct_by_basis:
+    lesion_width: [0, 5, 10, 15, 20]
+    tooth_width: [0, 8, 11, 14, 18]
+  directions: [horizontal, vertical, diagonal_45]
+  # 关键：病灶可能位于分界线左侧或右侧，单向平移只能覆盖一侧，故开启镜像（参数编号 16-30）
+  bidirectional: true
+
+scale:
+  ratios: [0.8, 0.9, 1.0, 1.1, 1.2]
+
+pairing:
+  w_overlap: 0.6
+  w_distance: 0.4
+  dist_norm_factor: 0.5
+  min_score: 0.55
+  min_margin: 0.15
+  candidate_max_dist_ratio: 1.5
+
+mislabel:
+  mild: adjacent
+  severe: cross_quadrant_or_gap_ge_2
+
+feasibility:
+  # 方案②的跨界样本天然落在大位移端（IoU 0.15~0.45），准入带据此放宽并显式记录在报告里
+  iou_min: 0.15
+  iou_max: 0.95
+  iou_bucket: 0.05
+  strict_offset_delta_ratio: 0.05
+  success_threshold: 0.60
+  # 30 例规模下每个跨界样本最多配 3 个对照，实测对数 10~25，故门槛从 30 下调到 15
+  min_pairs: 15
+  sample_n: 30
+  require_tooth_present: true
+
+performance:
+  per_image_budget_s: 0.5
+  total_budget_s: 60.0

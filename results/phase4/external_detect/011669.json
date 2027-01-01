@@ -1,0 +1,51 @@
+{
+  "schema_version": "v1",
+  "image_id": "011669",
+  "image_path": "data/perioxrays/eval100/images/011669.jpg",
+  "image_size": {
+    "width": 1991,
+    "height": 1127
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "34",
+      "bbox": [
+        1162.7,
+        717.5,
+        1238.5,
+        929.4
+      ],
+      "confidence": 0.502
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1290.1,
+        741.8,
+        1424.2,
+        926.5
+      ],
+      "confidence": 0.8896,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 118.6,
+      "overlap_ratio": 0.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 15.88,
+    "inference": 10.58,
+    "postprocess": 0.38,
+    "total": 0.0
+  }
+}

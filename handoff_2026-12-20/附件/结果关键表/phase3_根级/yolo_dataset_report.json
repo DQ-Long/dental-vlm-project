@@ -1,0 +1,11 @@
+{
+  "images": {
+    "ok_train": 474,
+    "ok_val": 101,
+    "ok_test": 103
+  },
+  "boxes": 7058,
+  "classes": 36,
+  "empty_label_images": 0,
+  "empty_sample": []
+}

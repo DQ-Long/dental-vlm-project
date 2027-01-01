@@ -1,0 +1,17 @@
+{
+  "total_images": 705,
+  "total_tooth_boxes": 3529,
+  "total_lesion_boxes": 3529,
+  "lesion_class_distribution": {
+    "impacted_tooth": 604,
+    "caries": 2189,
+    "periapical_lesion": 158,
+    "deep_caries": 578
+  },
+  "avg_boxes_per_image": 5.01,
+  "fdi_valid_rate": 1.0,
+  "subsets": {
+    "disease": 705,
+    "enumeration": 634
+  }
+}

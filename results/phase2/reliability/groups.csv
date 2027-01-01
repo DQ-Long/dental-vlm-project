@@ -1,0 +1,6 @@
+﻿group,n,error_all,error_80pct,aurc,degenerate
+G1,282,0.9574,0.9558,,False
+G2,282,0.0355,0.0372,,False
+G3,1692,0.1844,0.1869,,False
+G4,1692,0.1844,0.1869,,True
+G5,1692,0.1844,0.1787,0.1617,False

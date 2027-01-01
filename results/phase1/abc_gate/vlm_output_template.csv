@@ -1,0 +1,1 @@
+﻿task_id,group,image_id,lesion_id,pred_fdi,pred_class,pred_diagnosis,confidence,evidence,raw_output,parse_ok,latency_ms,vram_peak_gb

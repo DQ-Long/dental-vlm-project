@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_41_L9_translate_12",
+  "source_image_id": "train_41",
+  "lesion_id": "L9",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "translate",
+  "perturb_param": 12,
+  "bbox_original": [
+    737.0,
+    295.0,
+    793.0,
+    505.0
+  ],
+  "bbox_perturbed": [
+    740.05,
+    298.05,
+    796.05,
+    508.05
+  ],
+  "iou_before_after": 0.872351,
+  "center_offset_px": 4.312,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "15",
+  "perturbed_tooth": "15",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 8.0,
+    "dx": 3.049
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 1976,
+  "image_height": 976,
+  "run_seed": 42
+}

@@ -1,0 +1,56 @@
+# 方案②b：宽位移 profile（30%–50%）
+#
+# 目的：真实 DENTEX 数据上，病灶框≈牙位框、病灶中心到相邻牙分界线中位仅 55px，
+# 规范档位 0–20% 几乎跨界不到。本 profile 把位移档位放到 30%–50%，
+# 用于第二周的 H1 主实验（需要"跨界 vs 非跨界"足够样本）。
+#
+# 与 config/perturb_basis_tw.yaml 的差异：
+#   - levels_pct_by_basis: [0, 20, 30, 40, 50]（0 与 20 是对照锚点）
+#   - feasibility.iou_min 再放宽到 0.10（50% 位移时 IoU 可能低到 0.12）
+#   - 平移样本数 = 病灶数 × 5 档 × 2 方向 × 3 方向 = 30 条/病灶
+#
+# 用法：
+#   python run_phase1_test.py --data data\dentex --format coco --backend gt ^
+#       --out-base results\phase1\cv_output_dentex_wide ^
+#       --perturb-config config\perturb_shift_wide.yaml --image-ids <103 个 id>
+
+seed: 42
+
+translate:
+  # 基准：tooth_width（牙位框宽）—— 与规范默认的 lesion_width 不同，见 docs/接口裁决表.md J-平移档位
+  basis: tooth_width
+  # 0 与 20 保留作锚点；30/40/50 是宽位移主体
+  levels_pct_by_basis:
+    lesion_width: [0, 5, 10, 15, 20]
+    tooth_width: [0, 20, 30, 40, 50]
+  directions: [horizontal, vertical, diagonal_45]
+  # 双向平移：+ 与 - 各扫一遍（分界线可能在病灶左侧或右侧）
+  bidirectional: true
+
+scale:
+  ratios: [0.8, 0.9, 1.0, 1.1, 1.2]
+
+pairing:
+  w_overlap: 0.6
+  w_distance: 0.4
+  dist_norm_factor: 0.5
+  min_score: 0.55
+  min_margin: 0.15
+  candidate_max_dist_ratio: 1.5
+
+mislabel:
+  mild: adjacent
+  severe: cross_quadrant_or_gap_ge_2
+
+feasibility:
+  iou_min: 0.10          # 50% 位移后 IoU 可低至 0.12，放宽匹配窗口
+  iou_max: 0.95
+  iou_bucket: 0.05
+  strict_offset_delta_ratio: 0.05
+  success_threshold: 0.60
+  min_pairs: 30
+  sample_n: 30
+
+performance:
+  per_image_budget_s: 0.5
+  total_budget_s: 60.0

@@ -1,0 +1,116 @@
+{
+  "schema_version": "v1",
+  "image_id": "010349",
+  "image_path": "data/perioxrays/eval100/images/010349.jpg",
+  "image_size": {
+    "width": 1991,
+    "height": 1127
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "16",
+      "bbox": [
+        538.1,
+        484.6,
+        661.6,
+        697.5
+      ],
+      "confidence": 0.7432
+    },
+    {
+      "tooth_id": "17",
+      "bbox": [
+        419.5,
+        483.2,
+        566.8,
+        699.0
+      ],
+      "confidence": 0.3074
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        1501.0,
+        695.1,
+        1621.6,
+        887.6
+      ],
+      "confidence": 0.6494
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        534.2,
+        489.0,
+        665.4,
+        693.2
+      ],
+      "confidence": 0.3831,
+      "tooth_id": "16",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9407
+    },
+    {
+      "lesion_id": "L2",
+      "category": "deep_caries",
+      "bbox": [
+        534.7,
+        487.5,
+        664.0,
+        691.7
+      ],
+      "confidence": 0.3647,
+      "tooth_id": "16",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9549
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        1281.3,
+        731.1,
+        1466.0,
+        974.1
+      ],
+      "confidence": 0.3242,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 728.8,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L4",
+      "category": "impacted_tooth",
+      "bbox": [
+        1503.0,
+        696.1,
+        1619.6,
+        882.7
+      ],
+      "confidence": 0.272,
+      "tooth_id": "38",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 15.04,
+    "inference": 10.02,
+    "postprocess": 0.24,
+    "total": 0.0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "D1_nocard": {
+    "n": 72,
+    "n_parse_ok": 72,
+    "fdi_correct_rate": 0.2778,
+    "follow_card_rate": 0.1667
+  },
+  "D1_wrong": {
+    "n": 72,
+    "n_parse_ok": 72,
+    "fdi_correct_rate": 0.0139,
+    "follow_card_rate": 0.9861
+  },
+  "H1_baseline_correct_card": {
+    "n": 72,
+    "n_parse_ok": 72,
+    "fdi_correct_rate": 0.9861,
+    "cross_boundary_rate": 1.0
+  }
+}

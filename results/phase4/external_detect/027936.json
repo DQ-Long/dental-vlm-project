@@ -1,0 +1,111 @@
+{
+  "schema_version": "v1",
+  "image_id": "027936",
+  "image_path": "data/perioxrays/eval100/images/027936.jpg",
+  "image_size": {
+    "width": 1991,
+    "height": 1127
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "25",
+      "bbox": [
+        1253.1,
+        335.4,
+        1334.8,
+        543.4
+      ],
+      "confidence": 0.2991
+    },
+    {
+      "tooth_id": "35",
+      "bbox": [
+        1242.4,
+        644.5,
+        1384.4,
+        874.0
+      ],
+      "confidence": 0.3398
+    },
+    {
+      "tooth_id": "45",
+      "bbox": [
+        654.8,
+        653.3,
+        779.2,
+        869.1
+      ],
+      "confidence": 0.3293
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        498.7,
+        734.5,
+        611.5,
+        889.0
+      ],
+      "confidence": 0.7402
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        1316.3,
+        580.4,
+        1538.0,
+        848.7
+      ],
+      "confidence": 0.6133,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 42.78,
+      "overlap_ratio": 0.2336
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        1251.2,
+        335.9,
+        1332.8,
+        543.4
+      ],
+      "confidence": 0.3794,
+      "tooth_id": "25",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9762
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        365.0,
+        547.8,
+        591.6,
+        774.3
+      ],
+      "confidence": 0.272,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 76.19,
+      "overlap_ratio": 0.0721
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 17.07,
+    "inference": 11.38,
+    "postprocess": 0.26,
+    "total": 0.0
+  }
+}

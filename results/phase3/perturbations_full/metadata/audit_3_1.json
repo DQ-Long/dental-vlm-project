@@ -1,0 +1,48 @@
+{
+  "run": "results/phase3/perturbations_full",
+  "rows": 1378,
+  "tasks": 1378,
+  "errors": [],
+  "empty_by_field": {},
+  "unique_perturb_id": true,
+  "iou_mismatch": 0,
+  "center_offset_mismatch": 0,
+  "cross_mismatch": 0,
+  "cross_stat": {
+    "p20:False->false": 120,
+    "p20:True->true": 10,
+    "p30:False->false": 86,
+    "p30:True->true": 44,
+    "p40:False->false": 63,
+    "p40:True->true": 67,
+    "p50:False->false": 58,
+    "p50:True->true": 72
+  },
+  "clip_flag_without_touch": 0,
+  "missing_images": 0,
+  "by_arm": {
+    "ctrl": 143,
+    "tr20": 130,
+    "tr30": 130,
+    "tr40": 130,
+    "tr50": 130,
+    "sc09": 143,
+    "sc11": 143,
+    "mis_adj": 143,
+    "mis_gap": 143,
+    "g1_nocard": 143
+  },
+  "distribution": {
+    "ctrl/none/0": 143,
+    "g1_nocard/none/1": 143,
+    "mis_adj/text_mismatch/1": 143,
+    "mis_gap/text_mismatch/2": 143,
+    "sc09/scale/9": 143,
+    "sc11/scale/11": 143,
+    "tr20/translate/20": 130,
+    "tr30/translate/30": 130,
+    "tr40/translate/40": 130,
+    "tr50/translate/50": 130
+  },
+  "pass": true
+}

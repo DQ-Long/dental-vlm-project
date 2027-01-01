@@ -1,0 +1,16 @@
+﻿direction,sign,offset_pct,samples,cross_true,cross_false,cross_na,edge_clip
+horizontal,1,0,33,0,33,0,0
+horizontal,1,5,33,0,20,13,0
+horizontal,1,10,33,0,20,13,0
+horizontal,1,15,33,0,20,13,0
+horizontal,1,20,33,0,20,13,0
+vertical,1,0,33,0,0,33,0
+vertical,1,5,33,0,0,33,0
+vertical,1,10,33,0,0,33,0
+vertical,1,15,33,0,0,33,0
+vertical,1,20,33,0,0,33,0
+diagonal_45,1,0,33,0,33,0,0
+diagonal_45,1,5,33,0,20,13,0
+diagonal_45,1,10,33,0,20,13,0
+diagonal_45,1,15,33,0,20,13,0
+diagonal_45,1,20,33,0,20,13,0

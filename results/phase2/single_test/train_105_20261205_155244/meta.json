@@ -1,0 +1,21 @@
+{
+  "schema": "pipeline_run_v1",
+  "image_id": "train_105",
+  "stages": [
+    {
+      "stage": "detect",
+      "ok": false,
+      "ms": 0.4
+    }
+  ],
+  "total_ms": 6.0,
+  "failures": [
+    {
+      "stage": "detect",
+      "error": "FileNotFoundError: 没有检测结果 F:\\dental-vlm-project\\results\\phase1\\cv_output_dentex\\detection\\train_105.json；如果这张图不在数据集里，请把 detect.backend 设为 'none'",
+      "traceback": "Traceback (most recent call last):\n  File \"F:\\dental-vlm-project\\code\\pipeline\\pipeline.py\", line 89, in stage\n    val = fn(*a, **kw)\n  File \"F:\\dental-vlm-project\\code\\pipeline\\pipeline.py\", line 115, in load_detection\n    raise FileNotFoundError(\n        f\"没有检测结果 {path}；如果这张图不在数据集里，请把 detect.backend 设为 'none'\")\nFileNotFoundError: 没有检测结果 F:\\dental-vlm-project\\results\\phase1\\cv_output_dentex\\detection\\train_105.json；如果这张图不在数据集里，请把 detect.backend 设为 'none'\n"
+    }
+  ],
+  "aborted": true,
+  "finished_at": "2026-12-05 15:52:44"
+}

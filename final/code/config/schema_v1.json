@@ -1,0 +1,56 @@
+{
+  "schema_version": "v1",
+  "root_keys": [
+    "detector",
+    "image_id",
+    "image_path",
+    "image_size",
+    "lesions",
+    "schema_version",
+    "teeth",
+    "timing_ms"
+  ],
+  "image_size_keys": [
+    "height",
+    "width"
+  ],
+  "detector_keys": [
+    "backend",
+    "conf",
+    "imgsz",
+    "iou",
+    "weights"
+  ],
+  "tooth_keys": [
+    "bbox",
+    "confidence",
+    "tooth_id"
+  ],
+  "lesion_keys": [
+    "bbox",
+    "category",
+    "confidence",
+    "distance_px",
+    "lesion_id",
+    "overlap_ratio",
+    "pairing_status",
+    "tooth_id"
+  ],
+  "timing_keys": [
+    "inference",
+    "postprocess",
+    "preprocess",
+    "total"
+  ],
+  "pairing_status_enum": [
+    "assigned",
+    "uncertain"
+  ],
+  "rules": [
+    "每个对象的键集合必须与白名单完全相等（无多余、无缺失）",
+    "teeth[].tooth_id 必须是 FDI 两位数且同一图内唯一",
+    "lesions[].tooth_id 为 null 当且仅当 pairing_status == uncertain",
+    "lesions[].tooth_id 非 null 时必须出现在同图 teeth 中",
+    "confidence 取值 [0,1]；bbox 为 [x1,y1,x2,y2] 且 x2>x1, y2>y1"
+  ]
+}

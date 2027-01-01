@@ -1,0 +1,12 @@
+[18:26:08] INFO detect: data_root=data\demo format=coco backend=gt
+[18:26:08] INFO detect: 待处理 40 张（数据集共 40 张）
+[18:26:08] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[18:26:09] INFO detect: data_root=data\demo format=coco backend=gt
+[18:26:09] INFO detect: 待处理 30 张（数据集共 40 张）
+[18:26:09] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[18:27:26] INFO detect: data_root=data\demo format=coco backend=gt
+[18:27:26] INFO detect: 待处理 40 张（数据集共 40 张）
+[18:27:26] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.01ms | JSON 不合规 0 张
+[18:27:26] INFO detect: data_root=data\demo format=coco backend=gt
+[18:27:26] INFO detect: 待处理 30 张（数据集共 40 张）
+[18:27:26] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张

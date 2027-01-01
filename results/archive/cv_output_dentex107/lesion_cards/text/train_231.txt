@@ -1,0 +1,41 @@
+[病灶卡] image_id=train_231 lesion_id=L1
+牙位: 18 (右上第三磨牙)
+类别: impacted_tooth (impacted_tooth)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 219×229 像素，占牙位框宽 100%、高 100%（大）
+
+[病灶卡] image_id=train_231 lesion_id=L2
+牙位: 16 (右上第一磨牙)
+类别: 龋 (caries)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 155×253 像素，占牙位框宽 100%、高 100%（大）
+
+[病灶卡] image_id=train_231 lesion_id=L3
+牙位: 45 (右下第二前磨牙)
+类别: 龋 (caries)
+置信度: 1.00
+位置: 根尖区 (apical，中心相对牙位框 y=0.50)
+尺寸: 约 161×267 像素，占牙位框宽 100%、高 100%（大）
+
+[病灶卡] image_id=train_231 lesion_id=L4
+牙位: 38 (左下第三磨牙)
+类别: impacted_tooth (impacted_tooth)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 202×248 像素，占牙位框宽 100%、高 100%（大）
+
+[病灶卡] image_id=train_231 lesion_id=L5
+牙位: 28 (左上第三磨牙)
+类别: impacted_tooth (impacted_tooth)
+置信度: 1.00
+位置: 根分叉区 (furcation，中心相对牙位框 y=0.50)
+尺寸: 约 150×265 像素，占牙位框宽 100%、高 100%（大）
+
+[病灶卡] image_id=train_231 lesion_id=L6
+牙位: 33 (左下尖牙)
+类别: 龋 (caries)
+置信度: 1.00
+位置: 根尖区 (apical，中心相对牙位框 y=0.50)
+尺寸: 约 95×277 像素，占牙位框宽 100%、高 100%（大）

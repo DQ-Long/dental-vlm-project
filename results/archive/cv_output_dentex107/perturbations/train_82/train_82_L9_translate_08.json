@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_82_L9_translate_08",
+  "source_image_id": "train_82",
+  "lesion_id": "L9",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "translate",
+  "perturb_param": 8,
+  "bbox_original": [
+    678.0,
+    836.0,
+    895.0,
+    1106.0
+  ],
+  "bbox_perturbed": [
+    678.0,
+    859.87,
+    895.0,
+    1129.87
+  ],
+  "iou_before_after": 0.837547,
+  "center_offset_px": 23.87,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "48",
+  "perturbed_tooth": "48",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "vertical",
+    "offset_pct": 11.0,
+    "dx": 0.0
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42
+}

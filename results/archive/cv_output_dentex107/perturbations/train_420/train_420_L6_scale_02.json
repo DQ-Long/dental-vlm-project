@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_420_L6_scale_02",
+  "source_image_id": "train_420",
+  "lesion_id": "L6",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "scale",
+  "perturb_param": 2,
+  "bbox_original": [
+    1310.0,
+    516.0,
+    1464.0,
+    863.0
+  ],
+  "bbox_perturbed": [
+    1317.7,
+    533.35,
+    1456.3,
+    845.65
+  ],
+  "iou_before_after": 0.81,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.9,
+  "area_ratio": 0.81,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "11",
+  "perturbed_tooth": "11",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2884,
+  "image_height": 1504,
+  "run_seed": 42
+}

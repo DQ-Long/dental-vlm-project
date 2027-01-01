@@ -1,0 +1,54 @@
+{
+  "split": "test",
+  "n_den": 540,
+  "roi_threshold": 0.1,
+  "model": "models\\roi\\resnet18_periapical_best.pt",
+  "summary": [
+    {
+      "strategy": "noflip_t0.05_l0.1",
+      "tooth_thr": 0.05,
+      "lesion_thr": 0.1,
+      "roi": false,
+      "n_gt": 540,
+      "loc": 402,
+      "cls": 325,
+      "joint": 262,
+      "joint_rate": 48.52,
+      "per_gt": 28,
+      "per_loc": 10,
+      "per_cls": 0,
+      "per_joint": 0
+    },
+    {
+      "strategy": "roi_t0.05_l0.1",
+      "tooth_thr": 0.05,
+      "lesion_thr": 0.1,
+      "roi": true,
+      "n_gt": 540,
+      "loc": 402,
+      "cls": 326,
+      "joint": 265,
+      "joint_rate": 49.07,
+      "per_gt": 28,
+      "per_loc": 10,
+      "per_cls": 8,
+      "per_joint": 7
+    }
+  ],
+  "bootstrap": {
+    "roi_t0.05_l0.1_vs_noflip": {
+      "joint_delta_pp": 0.55,
+      "joint_delta_ci95": [
+        -0.93,
+        1.86
+      ],
+      "per_joint_delta": 6.95,
+      "per_joint_delta_ci95": [
+        2,
+        13
+      ],
+      "n_boot": 1000,
+      "seed": 2026
+    }
+  }
+}

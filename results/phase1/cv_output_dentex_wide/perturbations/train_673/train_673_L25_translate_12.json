@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_673_L25_translate_12",
+  "source_image_id": "train_673",
+  "lesion_id": "L25",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "translate",
+  "perturb_param": 12,
+  "bbox_original": [
+    1344.2,
+    720.8,
+    1422.1,
+    1106.5
+  ],
+  "bbox_perturbed": [
+    1355.22,
+    731.82,
+    1433.12,
+    1117.52
+  ],
+  "iou_before_after": 0.715347,
+  "center_offset_px": 15.58,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "31",
+  "perturbed_tooth": "31",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 20.0,
+    "dx": 11.0167
+  },
+  "boundary": {
+    "x": 1413.0,
+    "neighbor_tooth": "32"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2744,
+  "image_height": 1316,
+  "run_seed": 42
+}

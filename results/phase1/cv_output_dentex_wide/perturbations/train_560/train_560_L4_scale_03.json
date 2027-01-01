@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_560_L4_scale_03",
+  "source_image_id": "train_560",
+  "lesion_id": "L4",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 3,
+  "bbox_original": [
+    1037.0,
+    734.0,
+    1150.0,
+    1050.0
+  ],
+  "bbox_perturbed": [
+    1037.0,
+    734.0,
+    1150.0,
+    1050.0
+  ],
+  "iou_before_after": 1.0,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "45",
+  "perturbed_tooth": "45",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2789,
+  "image_height": 1316,
+  "run_seed": 42
+}

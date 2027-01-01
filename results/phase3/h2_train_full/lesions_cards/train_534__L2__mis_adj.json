@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_534",
+  "lesion_id": "L2",
+  "tooth_fdi": "15",
+  "tooth_name": "右上第二前磨牙",
+  "lesion_category": "deep_caries",
+  "lesion_category_cn": "深龋",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "coronal",
+  "position_relative_cn": "冠部",
+  "position_source": "category_prior",
+  "center_rel_y": 0.474,
+  "center_rel_x": 0.55,
+  "size_px": [
+    255,
+    277
+  ],
+  "size_ratio": [
+    0.907,
+    0.969
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 255×277 像素，占牙位框宽 91%、高 97%（大）",
+  "tooth_bbox": [
+    805.0,
+    937.0,
+    1086.0,
+    1223.0
+  ],
+  "lesion_bbox": [
+    832.0,
+    934.0,
+    1087.0,
+    1211.0
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_196_L5_scale_05",
+  "source_image_id": "train_196",
+  "lesion_id": "L5",
+  "lesion_category": "deep_caries",
+  "perturb_type": "scale",
+  "perturb_param": 5,
+  "bbox_original": [
+    1767.7,
+    889.7,
+    1833.8,
+    1039.7
+  ],
+  "bbox_perturbed": [
+    1761.09,
+    874.7,
+    1840.41,
+    1054.7
+  ],
+  "iou_before_after": 0.694444,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.2,
+  "area_ratio": 1.44,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "35",
+  "perturbed_tooth": "35",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 3076,
+  "image_height": 1536,
+  "run_seed": 42
+}

@@ -1,0 +1,595 @@
+﻿source,level,image_id,lesion_id,reason
+detect,error,train_14,,牙位重复标注 46
+detect,error,train_141,,牙位重复标注 14
+detect,error,train_145,,牙位重复标注 33
+detect,error,train_159,,牙位重复标注 34
+detect,error,train_162,,牙位重复标注 36
+detect,error,train_162,,牙位重复标注 38
+detect,error,train_177,,牙位重复标注 37
+detect,error,train_187,,牙位重复标注 36
+detect,error,train_191,,牙位重复标注 18
+detect,error,train_191,,牙位重复标注 48
+detect,error,train_191,,牙位重复标注 47
+detect,error,train_191,,牙位重复标注 38
+detect,error,train_191,,牙位重复标注 36
+detect,error,train_191,,牙位重复标注 37
+detect,error,train_191,,牙位重复标注 28
+detect,error,train_191,,牙位重复标注 43
+detect,error,train_191,,牙位重复标注 44
+detect,error,train_197,,牙位重复标注 47
+detect,error,train_212,,牙位重复标注 46
+detect,error,train_240,,牙位重复标注 48
+detect,error,train_240,,牙位重复标注 18
+detect,error,train_240,,牙位重复标注 38
+detect,error,train_240,,牙位重复标注 28
+detect,error,train_240,,牙位重复标注 36
+detect,error,train_243,,牙位重复标注 25
+detect,error,train_250,,牙位重复标注 47
+detect,error,train_261,,牙位重复标注 37
+detect,error,train_267,,牙位重复标注 46
+detect,error,train_267,,牙位重复标注 46
+detect,error,train_272,,牙位重复标注 37
+detect,error,train_273,,牙位重复标注 36
+detect,error,train_273,,牙位重复标注 45
+detect,error,train_280,,牙位重复标注 15
+detect,error,train_281,,牙位重复标注 46
+detect,error,train_281,,牙位重复标注 16
+detect,error,train_281,,牙位重复标注 18
+detect,error,train_281,,牙位重复标注 26
+detect,error,train_281,,牙位重复标注 28
+detect,error,train_281,,牙位重复标注 36
+detect,error,train_281,,牙位重复标注 46
+detect,error,train_281,,牙位重复标注 47
+detect,error,train_281,,牙位重复标注 46
+detect,error,train_294,,牙位重复标注 17
+detect,error,train_294,,牙位重复标注 26
+detect,error,train_294,,牙位重复标注 16
+detect,error,train_294,,牙位重复标注 18
+detect,error,train_294,,牙位重复标注 24
+detect,error,train_294,,牙位重复标注 36
+detect,error,train_294,,牙位重复标注 37
+detect,error,train_294,,牙位重复标注 34
+detect,error,train_294,,牙位重复标注 17
+detect,error,train_294,,牙位重复标注 17
+detect,error,train_294,,牙位重复标注 26
+detect,error,train_294,,牙位重复标注 26
+detect,error,train_324,,牙位重复标注 44
+detect,error,train_343,,牙位重复标注 48
+detect,error,train_343,,牙位重复标注 38
+detect,error,train_343,,牙位重复标注 46
+detect,error,train_350,,牙位重复标注 47
+detect,error,train_377,,牙位重复标注 43
+detect,error,train_387,,牙位重复标注 36
+detect,error,train_39,,牙位重复标注 48
+detect,error,train_397,,牙位重复标注 36
+detect,error,train_406,,牙位重复标注 35
+detect,error,train_41,,牙位重复标注 15
+detect,error,train_420,,牙位重复标注 33
+detect,error,train_420,,牙位重复标注 44
+detect,error,train_420,,牙位重复标注 13
+detect,error,train_420,,牙位重复标注 14
+detect,error,train_420,,牙位重复标注 12
+detect,error,train_420,,牙位重复标注 11
+detect,error,train_420,,牙位重复标注 21
+detect,error,train_420,,牙位重复标注 23
+detect,error,train_420,,牙位重复标注 25
+detect,error,train_420,,牙位重复标注 26
+detect,error,train_420,,牙位重复标注 48
+detect,error,train_433,,牙位重复标注 44
+detect,error,train_440,,牙位重复标注 47
+detect,error,train_451,,牙位重复标注 36
+detect,error,train_451,,牙位重复标注 28
+detect,error,train_452,,牙位重复标注 35
+detect,error,train_467,,牙位重复标注 44
+detect,error,train_467,,牙位重复标注 46
+detect,error,train_467,,牙位重复标注 45
+detect,error,train_467,,牙位重复标注 34
+detect,error,train_467,,牙位重复标注 47
+detect,error,train_467,,牙位重复标注 44
+detect,error,train_467,,牙位重复标注 44
+detect,error,train_467,,牙位重复标注 25
+detect,error,train_467,,牙位重复标注 26
+detect,warn,train_467,L14,"无法明确归属，标记 uncertain（score=0.0, margin=0.0）"
+detect,warn,train_467,L6,"无法明确归属，标记 uncertain（score=0.0, margin=0.0）"
+detect,error,train_474,,牙位重复标注 17
+detect,error,train_474,,牙位重复标注 16
+detect,error,train_474,,牙位重复标注 47
+detect,error,train_474,,牙位重复标注 46
+detect,error,train_474,,牙位重复标注 36
+detect,error,train_474,,牙位重复标注 26
+detect,error,train_474,,牙位重复标注 28
+detect,error,train_481,,牙位重复标注 48
+detect,error,train_481,,牙位重复标注 44
+detect,error,train_485,,牙位重复标注 25
+detect,error,train_496,,牙位重复标注 46
+detect,warn,train_499,L4,"无法明确归属，标记 uncertain（score=1.0, margin=0.122343）"
+detect,error,train_503,,牙位重复标注 46
+detect,error,train_523,,牙位重复标注 38
+detect,error,train_534,,牙位重复标注 46
+detect,error,train_541,,牙位重复标注 47
+detect,error,train_550,,牙位重复标注 18
+detect,error,train_550,,牙位重复标注 46
+detect,error,train_550,,牙位重复标注 34
+detect,error,train_550,,牙位重复标注 36
+detect,error,train_550,,牙位重复标注 37
+detect,error,train_550,,牙位重复标注 27
+detect,error,train_557,,牙位重复标注 45
+detect,error,train_557,,牙位重复标注 36
+detect,error,train_572,,牙位重复标注 46
+detect,error,train_572,,牙位重复标注 46
+detect,error,train_576,,牙位重复标注 22
+detect,error,train_576,,牙位重复标注 16
+detect,error,train_576,,牙位重复标注 41
+detect,error,train_581,,牙位重复标注 36
+detect,error,train_581,,牙位重复标注 18
+detect,error,train_581,,牙位重复标注 36
+detect,error,train_581,,牙位重复标注 37
+detect,error,train_581,,牙位重复标注 46
+detect,error,train_581,,牙位重复标注 47
+detect,error,train_581,,牙位重复标注 36
+detect,error,train_582,,牙位重复标注 38
+detect,error,train_583,,牙位重复标注 47
+detect,error,train_59,,牙位重复标注 36
+detect,error,train_592,,牙位重复标注 36
+detect,error,train_605,,牙位重复标注 36
+detect,error,train_607,,牙位重复标注 46
+detect,error,train_621,,牙位重复标注 35
+detect,error,train_625,,牙位重复标注 36
+detect,error,train_639,,牙位重复标注 37
+detect,error,train_640,,牙位重复标注 46
+detect,error,train_644,,牙位重复标注 17
+detect,error,train_66,,牙位重复标注 36
+detect,error,train_663,,牙位重复标注 46
+detect,error,train_663,,牙位重复标注 16
+detect,error,train_663,,牙位重复标注 17
+detect,error,train_663,,牙位重复标注 24
+detect,error,train_663,,牙位重复标注 25
+detect,error,train_663,,牙位重复标注 26
+detect,error,train_663,,牙位重复标注 27
+detect,error,train_663,,牙位重复标注 28
+detect,error,train_663,,牙位重复标注 31
+detect,error,train_663,,牙位重复标注 34
+detect,error,train_663,,牙位重复标注 35
+detect,error,train_663,,牙位重复标注 43
+detect,error,train_663,,牙位重复标注 45
+detect,error,train_663,,牙位重复标注 46
+detect,error,train_663,,牙位重复标注 47
+detect,error,train_663,,牙位重复标注 46
+detect,error,train_67,,牙位重复标注 47
+detect,error,train_67,,牙位重复标注 46
+detect,error,train_67,,牙位重复标注 45
+detect,error,train_673,,牙位重复标注 48
+detect,error,train_673,,牙位重复标注 38
+detect,error,train_673,,牙位重复标注 47
+detect,error,train_673,,牙位重复标注 33
+detect,error,train_673,,牙位重复标注 34
+detect,error,train_673,,牙位重复标注 35
+detect,error,train_673,,牙位重复标注 26
+detect,error,train_673,,牙位重复标注 17
+detect,error,train_673,,牙位重复标注 36
+detect,error,train_673,,牙位重复标注 37
+detect,error,train_673,,牙位重复标注 32
+detect,error,train_673,,牙位重复标注 31
+detect,error,train_673,,牙位重复标注 41
+detect,error,train_689,,牙位重复标注 37
+detect,error,train_689,,牙位重复标注 35
+detect,error,train_689,,牙位重复标注 37
+detect,error,train_689,,牙位重复标注 38
+detect,error,train_689,,牙位重复标注 37
+detect,error,train_691,,牙位重复标注 36
+detect,error,train_696,,牙位重复标注 36
+detect,error,train_696,,牙位重复标注 36
+detect,error,train_696,,牙位重复标注 37
+detect,error,train_696,,牙位重复标注 38
+detect,error,train_696,,牙位重复标注 45
+detect,error,train_696,,牙位重复标注 17
+detect,error,train_696,,牙位重复标注 47
+detect,error,train_696,,牙位重复标注 22
+detect,error,train_696,,牙位重复标注 26
+detect,error,train_696,,牙位重复标注 35
+detect,error,train_696,,牙位重复标注 36
+detect,error,train_82,,牙位重复标注 45
+detect,error,train_82,,牙位重复标注 48
+detect,error,train_82,,牙位重复标注 38
+detect,error,train_82,,牙位重复标注 45
+detect,error,train_82,,牙位重复标注 46
+detect,error,train_82,,牙位重复标注 26
+detect,error,train_82,,牙位重复标注 28
+detect,error,train_82,,牙位重复标注 27
+detect,error,train_82,,牙位重复标注 45
+detect,error,train_85,,牙位重复标注 47
+detect,error,train_94,,牙位重复标注 37
+detect,error,train_94,,牙位重复标注 46
+detect,error,train_94,,牙位重复标注 37
+detect,error,train_94,,牙位重复标注 37
+detect,error,train_94,,牙位重复标注 17
+detect,error,train_94,,牙位重复标注 44
+detect,error,train_94,,牙位重复标注 27
+detect,error,train_95,,牙位重复标注 47
+detect,error,train_95,,牙位重复标注 46
+detect,error,train_95,,牙位重复标注 45
+detect,error,train_95,,牙位重复标注 44
+detect,error,train_95,,牙位重复标注 34
+detect,error,train_95,,牙位重复标注 37
+detect,error,train_95,,牙位重复标注 18
+detect,error,train_95,,牙位重复标注 17
+detect,error,train_95,,牙位重复标注 22
+detect,error,train_95,,牙位重复标注 25
+detect,error,train_95,,牙位重复标注 26
+detect,error,train_95,,牙位重复标注 35
+detect,error,train_95,,牙位重复标注 28
+detect,error,train_95,,牙位重复标注 27
+detect,error,train_97,,牙位重复标注 38
+detect,error,train_98,,牙位重复标注 47
+lesion_card,error,train_467,L14,uncertain 无 FDI
+lesion_card,error,train_467,L6,uncertain 无 FDI
+lesion_card,error,train_499,L4,uncertain 无 FDI
+perturb_mislabel,error,train_105,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_105,L2,mild 无可替换牙位（原 25）
+perturb_mislabel,error,train_105,L3,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_105,L7,mild 无可替换牙位（原 45）
+perturb_mislabel,error,train_105,L8,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_115,L1,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_115,L1,severe 无可替换牙位（原 28）
+perturb_mislabel,error,train_120,L3,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_120,L4,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_126,L1,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_126,L2,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_126,L3,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_137,L3,mild 无可替换牙位（原 12）
+perturb_mislabel,error,train_137,L4,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_137,L5,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_137,L7,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_137,L8,mild 无可替换牙位（原 33）
+perturb_mislabel,error,train_147,L1,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_148,L10,mild 无可替换牙位（原 14）
+perturb_mislabel,error,train_148,L5,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_148,L6,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_148,L7,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_148,L8,mild 无可替换牙位（原 45）
+perturb_mislabel,error,train_148,L9,mild 无可替换牙位（原 24）
+perturb_mislabel,error,train_150,L1,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_150,L2,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_150,L3,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_150,L4,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_157,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_157,L2,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_162,L1,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_162,L2,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_162,L3,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_162,L4,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_171,L11,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_173,L1,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_173,L1,severe 无可替换牙位（原 38）
+perturb_mislabel,error,train_19,L9,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_191,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_191,L10,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_191,L16,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_191,L7,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_196,L1,mild 无可替换牙位（原 11）
+perturb_mislabel,error,train_196,L2,mild 无可替换牙位（原 21）
+perturb_mislabel,error,train_196,L3,mild 无可替换牙位（原 23）
+perturb_mislabel,error,train_196,L4,mild 无可替换牙位（原 25）
+perturb_mislabel,error,train_196,L5,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_21,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_21,L1,severe 无可替换牙位（原 48）
+perturb_mislabel,error,train_211,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_211,L2,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_227,L1,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_227,L1,severe 无可替换牙位（原 36）
+perturb_mislabel,error,train_230,L1,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_230,L1,severe 无可替换牙位（原 47）
+perturb_mislabel,error,train_231,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_231,L2,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_231,L3,mild 无可替换牙位（原 45）
+perturb_mislabel,error,train_231,L4,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_231,L5,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_231,L6,mild 无可替换牙位（原 33）
+perturb_mislabel,error,train_235,L1,mild 无可替换牙位（原 11）
+perturb_mislabel,error,train_235,L9,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_237,L1,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_237,L2,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_237,L3,mild 无可替换牙位（原 14）
+perturb_mislabel,error,train_24,L1,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_24,L1,severe 无可替换牙位（原 26）
+perturb_mislabel,error,train_240,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_240,L10,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_240,L2,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_240,L3,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_240,L4,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_240,L5,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_240,L6,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_240,L7,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_240,L8,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_240,L9,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_242,L3,mild 无可替换牙位（原 25）
+perturb_mislabel,error,train_242,L6,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_254,L1,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_254,L4,mild 无可替换牙位（原 24）
+perturb_mislabel,error,train_254,L5,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_266,L1,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_266,L4,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_266,L5,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_271,L1,severe 无可替换牙位（原 38）
+perturb_mislabel,error,train_271,L2,severe 无可替换牙位（原 37）
+perturb_mislabel,error,train_281,L1,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_281,L10,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_281,L11,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_281,L12,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_281,L13,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_281,L2,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_281,L3,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_281,L4,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_281,L5,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_281,L9,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_283,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_283,L4,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_284,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_284,L10,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_284,L2,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_284,L3,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_284,L4,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_284,L5,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_292,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_292,L2,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_292,L3,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_292,L4,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_292,L5,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_292,L6,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_294,L10,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_294,L13,mild 无可替换牙位（原 24）
+perturb_mislabel,error,train_294,L16,mild 无可替换牙位（原 34）
+perturb_mislabel,error,train_294,L19,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_294,L20,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_294,L3,mild 无可替换牙位（原 24）
+perturb_mislabel,error,train_294,L6,mild 无可替换牙位（原 34）
+perturb_mislabel,error,train_294,L9,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_297,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_297,L1,severe 无可替换牙位（原 48）
+perturb_mislabel,error,train_302,L9,mild 无可替换牙位（原 33）
+perturb_mislabel,error,train_310,L1,mild 无可替换牙位（原 22）
+perturb_mislabel,error,train_310,L2,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_310,L3,mild 无可替换牙位（原 14）
+perturb_mislabel,error,train_310,L6,mild 无可替换牙位（原 41）
+perturb_mislabel,error,train_311,L1,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_312,L1,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_312,L1,severe 无可替换牙位（原 46）
+perturb_mislabel,error,train_321,L2,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_321,L3,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_321,L5,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_324,L1,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_324,L1,severe 无可替换牙位（原 44）
+perturb_mislabel,error,train_324,L2,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_324,L2,severe 无可替换牙位（原 44）
+perturb_mislabel,error,train_345,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_345,L2,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_345,L4,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_345,L6,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_347,L1,mild 无可替换牙位（原 27）
+perturb_mislabel,error,train_347,L1,severe 无可替换牙位（原 27）
+perturb_mislabel,error,train_350,L1,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_350,L2,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_350,L3,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_353,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_353,L2,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_353,L3,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_353,L4,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_361,L3,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_361,L4,mild 无可替换牙位（原 14）
+perturb_mislabel,error,train_362,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_362,L6,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_362,L7,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_362,L8,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_372,L1,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_372,L2,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_372,L3,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_372,L4,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_372,L5,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_372,L6,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_372,L7,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_373,L1,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_373,L2,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_373,L3,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_378,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_378,L2,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_384,L1,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_384,L1,severe 无可替换牙位（原 46）
+perturb_mislabel,error,train_388,L1,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_388,L2,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_388,L3,mild 无可替换牙位（原 14）
+perturb_mislabel,error,train_394,L1,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_394,L2,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_402,L3,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_402,L6,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_402,L7,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_420,L1,mild 无可替换牙位（原 33）
+perturb_mislabel,error,train_420,L11,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_420,L12,mild 无可替换牙位（原 33）
+perturb_mislabel,error,train_420,L13,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_420,L18,mild 无可替换牙位（原 21）
+perturb_mislabel,error,train_420,L19,mild 无可替换牙位（原 23）
+perturb_mislabel,error,train_420,L2,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_420,L22,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_420,L7,mild 无可替换牙位（原 21）
+perturb_mislabel,error,train_420,L8,mild 无可替换牙位（原 23）
+perturb_mislabel,error,train_425,L1,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_429,L1,mild 无可替换牙位（原 24）
+perturb_mislabel,error,train_429,L2,mild 无可替换牙位（原 12）
+perturb_mislabel,error,train_429,L3,mild 无可替换牙位（原 14）
+perturb_mislabel,error,train_429,L4,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_429,L8,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_429,L9,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_45,L1,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_45,L1,severe 无可替换牙位（原 35）
+perturb_mislabel,error,train_458,L1,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_458,L2,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_458,L3,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_458,L4,mild 无可替换牙位（原 45）
+perturb_mislabel,error,train_458,L5,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_467,L11,mild 无可替换牙位（原 34）
+perturb_mislabel,error,train_467,L14,uncertain 无 FDI
+perturb_mislabel,error,train_467,L3,mild 无可替换牙位（原 34）
+perturb_mislabel,error,train_467,L6,uncertain 无 FDI
+perturb_mislabel,error,train_474,L12,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_474,L13,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_474,L14,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_474,L5,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_474,L6,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_474,L7,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_489,L1,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_489,L1,severe 无可替换牙位（原 28）
+perturb_mislabel,error,train_491,L1,severe 无可替换牙位（原 35）
+perturb_mislabel,error,train_491,L2,severe 无可替换牙位（原 36）
+perturb_mislabel,error,train_499,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_499,L4,uncertain 无 FDI
+perturb_mislabel,error,train_499,L5,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_499,L6,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_499,L7,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_504,L1,mild 无可替换牙位（原 22）
+perturb_mislabel,error,train_504,L1,severe 无可替换牙位（原 22）
+perturb_mislabel,error,train_505,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_505,L2,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_505,L3,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_505,L4,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_505,L5,mild 无可替换牙位（原 34）
+perturb_mislabel,error,train_505,L6,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_505,L7,mild 无可替换牙位（原 32）
+perturb_mislabel,error,train_511,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_511,L2,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_511,L3,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_511,L4,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_522,L3,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_522,L4,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_528,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_528,L2,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_528,L3,mild 无可替换牙位（原 25）
+perturb_mislabel,error,train_528,L4,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_54,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_54,L4,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_54,L5,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_54,L6,mild 无可替换牙位（原 25）
+perturb_mislabel,error,train_543,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_543,L2,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_543,L6,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_549,L1,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_549,L2,mild 无可替换牙位（原 25）
+perturb_mislabel,error,train_549,L3,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_549,L4,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_550,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_550,L12,mild 无可替换牙位（原 27）
+perturb_mislabel,error,train_550,L2,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_550,L3,mild 无可替换牙位（原 34）
+perturb_mislabel,error,train_550,L6,mild 无可替换牙位（原 27）
+perturb_mislabel,error,train_550,L7,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_550,L8,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_550,L9,mild 无可替换牙位（原 34）
+perturb_mislabel,error,train_552,L1,mild 无可替换牙位（原 15）
+perturb_mislabel,error,train_552,L2,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_552,L3,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_555,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_555,L2,mild 无可替换牙位（原 24）
+perturb_mislabel,error,train_555,L3,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_555,L4,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_555,L5,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_560,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_560,L2,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_560,L5,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_57,L1,mild 无可替换牙位（原 15）
+perturb_mislabel,error,train_57,L4,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_576,L1,mild 无可替换牙位（原 22）
+perturb_mislabel,error,train_576,L2,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_576,L3,mild 无可替换牙位（原 41）
+perturb_mislabel,error,train_576,L4,mild 无可替换牙位（原 22）
+perturb_mislabel,error,train_576,L5,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_576,L6,mild 无可替换牙位（原 41）
+perturb_mislabel,error,train_581,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_581,L7,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_591,L1,mild 无可替换牙位（原 45）
+perturb_mislabel,error,train_591,L2,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_591,L3,mild 无可替换牙位（原 36）
+perturb_mislabel,error,train_598,L1,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_598,L2,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_598,L3,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_636,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_636,L2,mild 无可替换牙位（原 12）
+perturb_mislabel,error,train_636,L5,mild 无可替换牙位（原 42）
+perturb_mislabel,error,train_636,L6,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_644,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_644,L2,mild 无可替换牙位（原 13）
+perturb_mislabel,error,train_644,L3,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_644,L4,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_644,L5,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_644,L6,mild 无可替换牙位（原 43）
+perturb_mislabel,error,train_659,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_659,L1,severe 无可替换牙位（原 48）
+perturb_mislabel,error,train_661,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_661,L2,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_663,L11,mild 无可替换牙位（原 43）
+perturb_mislabel,error,train_663,L23,mild 无可替换牙位（原 31）
+perturb_mislabel,error,train_663,L26,mild 无可替换牙位（原 43）
+perturb_mislabel,error,train_663,L8,mild 无可替换牙位（原 31）
+perturb_mislabel,error,train_672,L2,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_672,L3,mild 无可替换牙位（原 15）
+perturb_mislabel,error,train_672,L4,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_673,L13,mild 无可替换牙位（原 41）
+perturb_mislabel,error,train_673,L20,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_673,L21,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_673,L26,mild 无可替换牙位（原 41）
+perturb_mislabel,error,train_673,L7,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_673,L8,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_68,L1,mild 无可替换牙位（原 14）
+perturb_mislabel,error,train_68,L2,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_684,L1,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_687,L2,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_689,L1,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_689,L5,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_696,L14,mild 无可替换牙位（原 45）
+perturb_mislabel,error,train_696,L15,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_696,L16,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_696,L17,mild 无可替换牙位（原 22）
+perturb_mislabel,error,train_696,L18,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_696,L4,mild 无可替换牙位（原 45）
+perturb_mislabel,error,train_696,L5,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_696,L6,mild 无可替换牙位（原 47）
+perturb_mislabel,error,train_696,L7,mild 无可替换牙位（原 22）
+perturb_mislabel,error,train_696,L8,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_697,L2,mild 无可替换牙位（原 35）
+perturb_mislabel,error,train_697,L4,mild 无可替换牙位（原 15）
+perturb_mislabel,error,train_700,L1,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_700,L4,mild 无可替换牙位（原 42）
+perturb_mislabel,error,train_73,L1,severe 无可替换牙位（原 16）
+perturb_mislabel,error,train_73,L2,severe 无可替换牙位（原 17）
+perturb_mislabel,error,train_79,L1,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_79,L2,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_79,L3,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_80,L3,mild 无可替换牙位（原 24）
+perturb_mislabel,error,train_82,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_82,L10,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_82,L2,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_82,L9,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_86,L1,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_86,L2,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_86,L3,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_86,L4,mild 无可替换牙位（原 12）
+perturb_mislabel,error,train_90,L1,mild 无可替换牙位（原 16）
+perturb_mislabel,error,train_90,L2,mild 无可替换牙位（原 26）
+perturb_mislabel,error,train_90,L3,mild 无可替换牙位（原 38）
+perturb_mislabel,error,train_90,L4,mild 无可替换牙位（原 28）
+perturb_mislabel,error,train_90,L5,mild 无可替换牙位（原 18）
+perturb_mislabel,error,train_90,L6,mild 无可替换牙位（原 48）
+perturb_mislabel,error,train_94,L1,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_94,L10,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_94,L11,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_94,L12,mild 无可替换牙位（原 27）
+perturb_mislabel,error,train_94,L2,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_94,L3,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_94,L4,mild 无可替换牙位（原 17）
+perturb_mislabel,error,train_94,L5,mild 无可替换牙位（原 44）
+perturb_mislabel,error,train_94,L6,mild 无可替换牙位（原 27）
+perturb_mislabel,error,train_94,L7,mild 无可替换牙位（原 46）
+perturb_mislabel,error,train_94,L8,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_94,L9,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_95,L20,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_95,L23,mild 无可替换牙位（原 22）
+perturb_mislabel,error,train_95,L6,mild 无可替换牙位（原 37）
+perturb_mislabel,error,train_95,L9,mild 无可替换牙位（原 22）

@@ -1,0 +1,77 @@
+{
+  "perturb_id": "case003_L2_mislabel_01",
+  "source_image_id": "case003",
+  "lesion_id": "L2",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "mislabel",
+  "perturb_param": 1,
+  "bbox_original": [
+    1061.4,
+    371.3,
+    1111.8,
+    433.0
+  ],
+  "bbox_perturbed": [
+    1061.4,
+    371.3,
+    1111.8,
+    433.0
+  ],
+  "iou_before_after": 1.0,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "46",
+  "perturbed_tooth": "47",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": "mild",
+  "image_width": 1600,
+  "image_height": 800,
+  "run_seed": 42,
+  "card_json": {
+    "schema_version": "card_v1",
+    "image_id": "case003",
+    "lesion_id": "L2",
+    "tooth_fdi": "47",
+    "tooth_name": "右下第二磨牙",
+    "lesion_category": "periapical_radiolucency",
+    "lesion_category_cn": "根尖周透射影",
+    "confidence": 1.0,
+    "confidence_str": "1.00",
+    "position_relative": "furcation",
+    "position_relative_cn": "根分叉区",
+    "center_rel_y": 0.628,
+    "center_rel_x": 0.548,
+    "size_px": [
+      50,
+      62
+    ],
+    "size_ratio": [
+      0.228,
+      0.148
+    ],
+    "size_level": "medium",
+    "size_level_cn": "中等",
+    "size_desc": "约 50×62 像素，占牙位框宽 23%、高 15%（中等）",
+    "tooth_bbox": [
+      965.6,
+      141.0,
+      1186.4,
+      557.0
+    ],
+    "lesion_bbox": [
+      1061.4,
+      371.3,
+      1111.8,
+      433.0
+    ]
+  },
+  "card_text": "[病灶卡] image_id=case003 lesion_id=L2\n牙位: 47 (右下第二磨牙)\n类别: 根尖周透射影 (periapical_radiolucency)\n置信度: 1.00\n位置: 根分叉区 (furcation，中心相对牙位框 y=0.63)\n尺寸: 约 50×62 像素，占牙位框宽 23%、高 15%（中等）"
+}

@@ -1,0 +1,18 @@
+[roi3] pretrained resnet18
+[roi3] ep 01/16 loss=0.3831 val_auroc=0.8091 val_ap=0.2880 (20s)
+[roi3] ep 02/16 loss=0.2104 val_auroc=0.8638 val_ap=0.3894 (39s)
+[roi3] ep 03/16 loss=0.1414 val_auroc=0.8865 val_ap=0.4507 (59s)
+[roi3] ep 04/16 loss=0.1380 val_auroc=0.9066 val_ap=0.4094 (79s)
+[roi3] ep 05/16 loss=0.1023 val_auroc=0.9176 val_ap=0.5365 (97s)
+[roi3] ep 06/16 loss=0.0751 val_auroc=0.9072 val_ap=0.5398 (116s)
+[roi3] ep 07/16 loss=0.0599 val_auroc=0.8960 val_ap=0.6255 (134s)
+[roi3] ep 08/16 loss=0.0634 val_auroc=0.9207 val_ap=0.6064 (153s)
+[roi3] ep 09/16 loss=0.0537 val_auroc=0.8964 val_ap=0.6556 (171s)
+[roi3] ep 10/16 loss=0.0429 val_auroc=0.8988 val_ap=0.5727 (190s)
+[roi3] ep 11/16 loss=0.0544 val_auroc=0.9178 val_ap=0.5519 (209s)
+[roi3] ep 12/16 loss=0.0473 val_auroc=0.9146 val_ap=0.5583 (227s)
+[roi3] ep 13/16 loss=0.0389 val_auroc=0.9123 val_ap=0.6422 (246s)
+[roi3] ep 14/16 loss=0.0397 val_auroc=0.9163 val_ap=0.6595 (264s)
+[roi3] ep 15/16 loss=0.0294 val_auroc=0.9159 val_ap=0.6460 (283s)
+[roi3] ep 16/16 loss=0.0509 val_auroc=0.9159 val_ap=0.6468 (301s)
+[roi3] best_ep 8 val_auroc_tta 0.9166598175392454 val_ap_tta 0.6026281443374477 saved F:\dental-vlm-project\models\roi_v3\resnet18_seed2027_best.pt

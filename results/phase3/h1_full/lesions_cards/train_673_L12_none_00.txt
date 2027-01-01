@@ -1,0 +1,6 @@
+[病灶卡] image_id=train_673 lesion_id=L12
+牙位: 31 (左下中切牙)
+类别: periapical_lesion (periapical_lesion)
+置信度: 1.00
+位置: 根尖区 (apical，整牙框级标注，按类别先验；中心相对牙位框 y=0.50)
+尺寸: 约 78×386 像素，占牙位框宽 100%、高 100%（大）

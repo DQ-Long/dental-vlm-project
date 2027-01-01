@@ -1,0 +1,21 @@
+{
+  "group": "E3",
+  "n": 20,
+  "parse_ok": 20,
+  "parse_ok_rate": 1.0,
+  "illegal_fdi_rate": 0.0,
+  "acc_fdi": 0.5,
+  "acc_dx": 1.0,
+  "induction_rate": null,
+  "latency_ms": {
+    "mean": 2404.4,
+    "p50": 2542.8,
+    "p95": 3131.5,
+    "max": 3131.5
+  },
+  "vram_peak_gb": 3.42,
+  "wall_s": 0.01,
+  "mock": true,
+  "model": "MOCK",
+  "max_pixels": 702464
+}

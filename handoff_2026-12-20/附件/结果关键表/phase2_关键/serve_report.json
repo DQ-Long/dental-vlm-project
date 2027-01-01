@@ -1,0 +1,48 @@
+{
+  "n": 5,
+  "cold_ms": 29652.3,
+  "warm_p50_ms": 9075.1,
+  "warm_max_ms": 9126.9,
+  "amortized_ms": 13096.2,
+  "total_s": 65.5,
+  "backend_instances": 1,
+  "worst_rc": 0,
+  "per_image": [
+    {
+      "i": 1,
+      "image_id": "train_105",
+      "rc": 0,
+      "wall_ms": 29652.3,
+      "cold": true
+    },
+    {
+      "i": 2,
+      "image_id": "train_137",
+      "rc": 0,
+      "wall_ms": 8948.1,
+      "cold": false
+    },
+    {
+      "i": 3,
+      "image_id": "train_147",
+      "rc": 0,
+      "wall_ms": 9075.1,
+      "cold": false
+    },
+    {
+      "i": 4,
+      "image_id": "train_148",
+      "rc": 0,
+      "wall_ms": 9126.9,
+      "cold": false
+    },
+    {
+      "i": 5,
+      "image_id": "train_150",
+      "rc": 0,
+      "wall_ms": 8678.6,
+      "cold": false
+    }
+  ],
+  "note": "cold 含权重加载；warm 为同进程内后续图片；amortized = 全部/张数"
+}

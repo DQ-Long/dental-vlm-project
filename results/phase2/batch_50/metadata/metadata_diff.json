@@ -1,0 +1,16 @@
+{
+  "rows": 2256,
+  "required_empty_cells": 0,
+  "required_na_cells": 1428,
+  "dup_perturb_id": 0,
+  "by_type": {
+    "none": 582,
+    "mislabel": 282,
+    "scale": 564,
+    "translate": 828
+  },
+  "units_missing_from_index": 0,
+  "ctrl_without_perturbation": 582,
+  "old_table_rows": 2256,
+  "cross_true": 124
+}

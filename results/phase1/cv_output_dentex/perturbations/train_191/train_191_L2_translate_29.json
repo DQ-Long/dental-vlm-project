@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_191_L2_translate_29",
+  "source_image_id": "train_191",
+  "lesion_id": "L2",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "translate",
+  "perturb_param": 29,
+  "bbox_original": [
+    698.0,
+    820.0,
+    930.0,
+    1092.0
+  ],
+  "bbox_perturbed": [
+    675.03,
+    797.03,
+    907.03,
+    1069.03
+  ],
+  "iou_before_after": 0.702022,
+  "center_offset_px": 32.48,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "48",
+  "perturbed_tooth": "48",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 14.0,
+    "dx": -22.9668
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": -1,
+  "mislabel_type": null,
+  "image_width": 2880,
+  "image_height": 1504,
+  "run_seed": 42
+}

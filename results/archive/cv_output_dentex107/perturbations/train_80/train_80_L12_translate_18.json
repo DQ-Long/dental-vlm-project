@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_80_L12_translate_18",
+  "source_image_id": "train_80",
+  "lesion_id": "L12",
+  "lesion_category": "deep_caries",
+  "perturb_type": "translate",
+  "perturb_param": 18,
+  "bbox_original": [
+    1838.0,
+    445.0,
+    1953.0,
+    772.0
+  ],
+  "bbox_perturbed": [
+    1825.35,
+    445.0,
+    1940.35,
+    772.0
+  ],
+  "iou_before_after": 0.801802,
+  "center_offset_px": 12.65,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "27",
+  "perturbed_tooth": "27",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "horizontal",
+    "offset_pct": 11.0,
+    "dx": -12.65
+  },
+  "boundary": {
+    "x": 1844.5,
+    "neighbor_tooth": "26"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": -1,
+  "mislabel_type": null,
+  "image_width": 2728,
+  "image_height": 1316,
+  "run_seed": 42
+}

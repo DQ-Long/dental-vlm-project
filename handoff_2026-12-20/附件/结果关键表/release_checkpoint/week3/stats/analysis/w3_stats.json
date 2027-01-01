@@ -1,0 +1,277 @@
+{
+  "E5_ok": {
+    "n": 40,
+    "acc_fdi": 0.875,
+    "acc_ci": [
+      0.775,
+      0.975
+    ],
+    "conflict_rate": 0.0,
+    "conflict_ci": [
+      0.0,
+      0.0
+    ],
+    "observed_reported": 40,
+    "observed_matches_gt": 35,
+    "observed_match_rate": 0.875,
+    "follow_card": 0.875
+  },
+  "E5_bad": {
+    "n": 37,
+    "acc_fdi": 0.0,
+    "acc_ci": [
+      0.0,
+      0.0
+    ],
+    "conflict_rate": 0.0,
+    "conflict_ci": [
+      0.0,
+      0.0
+    ],
+    "observed_reported": 37,
+    "observed_matches_gt": 0,
+    "observed_match_rate": 0.0,
+    "follow_card": 0.9459
+  },
+  "E5_note": "E5_bad 的 conflict_rate 才是'能不能检出冲突'；E5_ok 的 conflict_rate 是误报率。observed_match_rate 衡量'不看卡、只看图'的牙位判断能力。",
+  "E2_full_ok": [
+    {
+      "dose": 0,
+      "n": 40,
+      "acc": 0.975,
+      "acc_ci": [
+        0.925,
+        1.0
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dose": 40,
+      "n": 40,
+      "acc": 0.975,
+      "acc_ci": [
+        0.925,
+        1.0
+      ],
+      "dir_vs_d0": 0.05,
+      "dir_ci": [
+        0.0,
+        0.125
+      ]
+    }
+  ],
+  "E3_full_bad": [
+    {
+      "dose": 0,
+      "n": 37,
+      "acc": 0.0,
+      "acc_ci": [
+        0.0,
+        0.0
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dose": 40,
+      "n": 37,
+      "acc": 0.0,
+      "acc_ci": [
+        0.0,
+        0.0
+      ],
+      "dir_vs_d0": 0.027,
+      "dir_ci": [
+        0.0,
+        0.081
+      ]
+    }
+  ],
+  "E6_crop_ok": [
+    {
+      "dose": 0,
+      "n": 40,
+      "acc": 1.0,
+      "acc_ci": [
+        1.0,
+        1.0
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dose": 40,
+      "n": 40,
+      "acc": 1.0,
+      "acc_ci": [
+        1.0,
+        1.0
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "E6_crop_bad": [
+    {
+      "dose": 0,
+      "n": 37,
+      "acc": 0.2973,
+      "acc_ci": [
+        0.162,
+        0.459
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dose": 40,
+      "n": 37,
+      "acc": 0.1081,
+      "acc_ci": [
+        0.027,
+        0.216
+      ],
+      "dir_vs_d0": 0.1892,
+      "dir_ci": [
+        0.081,
+        0.324
+      ]
+    }
+  ],
+  "E7_nolabel_ok": [
+    {
+      "dose": 0,
+      "n": 40,
+      "acc": 1.0,
+      "acc_ci": [
+        1.0,
+        1.0
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dose": 40,
+      "n": 40,
+      "acc": 1.0,
+      "acc_ci": [
+        1.0,
+        1.0
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "E7_nolabel_bad": [
+    {
+      "dose": 0,
+      "n": 37,
+      "acc": 0.0,
+      "acc_ci": [
+        0.0,
+        0.0
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "dose": 40,
+      "n": 37,
+      "acc": 0.0,
+      "acc_ci": [
+        0.0,
+        0.0
+      ],
+      "dir_vs_d0": 0.0,
+      "dir_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "mcnemar_full_vs_crop_ok": {
+    "n_units": 40,
+    "full_only_flip": 2,
+    "crop_only_flip": 0,
+    "p": 0.5,
+    "full_flip_rate": 0.05,
+    "crop_flip_rate": 0.0
+  },
+  "mcnemar_full_vs_crop_bad": {
+    "n_units": 37,
+    "full_only_flip": 1,
+    "crop_only_flip": 7,
+    "p": 0.0703,
+    "full_flip_rate": 0.027,
+    "crop_flip_rate": 0.1892
+  },
+  "mcnemar_full_vs_crop_E6_vs_E7_bad_d0": {
+    "n_units": 37,
+    "full_only_flip": 7,
+    "crop_only_flip": 0,
+    "p": 0.0156,
+    "full_flip_rate": 0.1892,
+    "crop_flip_rate": 0.0
+  },
+  "mixedlm_full": {
+    "formula": "GEE flip ~ dose_c*card (cluster=unit)",
+    "fallback_from": "mixedlm 不收敛：LinAlgError('Singular matrix')",
+    "params": {
+      "Intercept": -0.0003,
+      "dose_c": 0.0974,
+      "card": 0.0,
+      "dose_c:card": 0.0
+    },
+    "pvalues": {
+      "Intercept": 0.2712,
+      "dose_c": 0.1692,
+      "card": NaN,
+      "dose_c:card": NaN
+    },
+    "n_obs": 154,
+    "n_groups": 40
+  },
+  "mixedlm_crop": {
+    "formula": "GEE flip ~ dose_c*card (cluster=unit)",
+    "fallback_from": "mixedlm 不收敛：LinAlgError('Singular matrix')",
+    "params": {
+      "Intercept": -0.0,
+      "dose_c": 0.0,
+      "card": 0.0,
+      "dose_c:card": 0.473
+    },
+    "pvalues": {
+      "Intercept": NaN,
+      "dose_c": NaN,
+      "card": NaN,
+      "dose_c:card": 0.0033
+    },
+    "n_obs": 154,
+    "n_groups": 40
+  }
+}

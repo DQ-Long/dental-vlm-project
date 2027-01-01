@@ -1,0 +1,12 @@
+{"task_id": "train_157__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:34:36"}
+{"task_id": "train_157__L2__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:34:36"}
+{"task_id": "train_21__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:37:45"}
+{"task_id": "train_227__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:38:04"}
+{"task_id": "train_297__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:44:20"}
+{"task_id": "train_312__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:45:30"}
+{"task_id": "train_324__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:45:50"}
+{"task_id": "train_347__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:46:09"}
+{"task_id": "train_384__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:49:04"}
+{"task_id": "train_504__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:54:19"}
+{"task_id": "train_581__L1__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T22:59:29"}
+{"task_id": "train_687__L2__tr30", "stage": "geometry", "reason": "no_same_arch_neighbor", "ts": "2026-12-09T23:04:18"}

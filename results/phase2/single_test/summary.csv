@@ -1,0 +1,13 @@
+﻿run_id,image_id,perturb_type,perturb_param,parsed_ok,pred_fdi,pred_class,pred_diag,total_ms,vlm_ms,failures
+train_162_20261201_222828,train_162,translate,10,False,,,,1142.3,,0
+train_162_20261201_222842,train_162,mislabel,1,True,36,periapical_lesion,positive,24572.9,5264.8,0
+train_105_20261205_155244,train_105,,,False,,,,6.0,,1
+train_162_20261205_155248,train_162,translate,10,False,,,,1192.7,,0
+train_105_20261208_142801,train_105,,,False,,,,2.1,,1
+train_137_20261208_142801,train_137,,,False,,,,0.4,,1
+train_147_20261208_142801,train_147,,,False,,,,0.5,,1
+train_148_20261208_142801,train_148,,,False,,,,0.6,,1
+train_105_20261208_142825,train_105,translate,10,True,18,impacted_tooth,positive,44020.4,8357.1,0
+train_137_20261208_142909,train_137,translate,10,True,45,caries,positive,8632.3,6741.0,0
+train_147_20261208_142918,train_147,translate,10,True,38,caries,positive,9405.7,7113.5,0
+train_148_20261208_142928,train_148,translate,10,True,48,impacted_tooth,positive,9164.0,7002.4,0

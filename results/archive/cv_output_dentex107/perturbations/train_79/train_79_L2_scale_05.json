@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_79_L2_scale_05",
+  "source_image_id": "train_79",
+  "lesion_id": "L2",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "scale",
+  "perturb_param": 5,
+  "bbox_original": [
+    1318.0,
+    245.2,
+    1415.5,
+    389.0
+  ],
+  "bbox_perturbed": [
+    1308.25,
+    230.82,
+    1425.25,
+    403.38
+  ],
+  "iou_before_after": 0.694444,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.2,
+  "area_ratio": 1.44,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "28",
+  "perturbed_tooth": "28",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 1976,
+  "image_height": 976,
+  "run_seed": 42
+}

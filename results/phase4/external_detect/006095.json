@@ -1,0 +1,111 @@
+{
+  "schema_version": "v1",
+  "image_id": "006095",
+  "image_path": "data/perioxrays/eval100/images/006095.jpg",
+  "image_size": {
+    "width": 1991,
+    "height": 1127
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models\\runs_ablation\\yolov8s_noflip_seed2026\\weights\\best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "16",
+      "bbox": [
+        520.6,
+        390.1,
+        664.5,
+        687.3
+      ],
+      "confidence": 0.3831
+    },
+    {
+      "tooth_id": "22",
+      "bbox": [
+        1069.4,
+        451.3,
+        1170.5,
+        694.1
+      ],
+      "confidence": 0.5254
+    },
+    {
+      "tooth_id": "23",
+      "bbox": [
+        1131.6,
+        384.0,
+        1259.9,
+        688.3
+      ],
+      "confidence": 0.4282
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        1223.0,
+        688.8,
+        1392.1,
+        902.7
+      ],
+      "confidence": 0.2942
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1145.2,
+        690.7,
+        1304.6,
+        887.1
+      ],
+      "confidence": 0.4551,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.5122
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        1337.7,
+        404.9,
+        1485.5,
+        688.8
+      ],
+      "confidence": 0.3008,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 747.11,
+      "overlap_ratio": 0.0
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        516.7,
+        388.6,
+        665.4,
+        686.4
+      ],
+      "confidence": 0.2673,
+      "tooth_id": "16",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9626
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 66.6,
+    "inference": 44.4,
+    "postprocess": 4.57,
+    "total": 0.0
+  }
+}

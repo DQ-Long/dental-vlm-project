@@ -1,0 +1,45 @@
+{
+  "perturb_id": "train_673_L12_translate_02",
+  "source_image_id": "train_673",
+  "lesion_id": "L12",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "translate",
+  "perturb_param": 2,
+  "bbox_original": [
+    1344.2,
+    720.8,
+    1422.1,
+    1106.5
+  ],
+  "bbox_perturbed": [
+    1350.43,
+    720.8,
+    1428.33,
+    1106.5
+  ],
+  "iou_before_after": 0.851852,
+  "center_offset_px": 6.232,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": false,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "31",
+  "perturbed_tooth": "31",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "horizontal",
+    "offset_pct": 8.0,
+    "dx": 6.232
+  },
+  "boundary": {
+    "x": 1413.0,
+    "neighbor_tooth": "32"
+  },
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2744,
+  "image_height": 1316,
+  "run_seed": 42
+}

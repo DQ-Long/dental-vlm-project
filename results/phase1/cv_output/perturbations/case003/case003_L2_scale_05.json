@@ -1,0 +1,38 @@
+{
+  "perturb_id": "case003_L2_scale_05",
+  "source_image_id": "case003",
+  "lesion_id": "L2",
+  "lesion_category": "periapical_radiolucency",
+  "perturb_type": "scale",
+  "perturb_param": 5,
+  "bbox_original": [
+    1061.4,
+    371.3,
+    1111.8,
+    433.0
+  ],
+  "bbox_perturbed": [
+    1056.36,
+    365.13,
+    1116.84,
+    439.17
+  ],
+  "iou_before_after": 0.694444,
+  "center_offset_px": 0.0,
+  "scale_ratio": 1.2,
+  "area_ratio": 1.44,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "46",
+  "perturbed_tooth": "46",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 1600,
+  "image_height": 800,
+  "run_seed": 42
+}

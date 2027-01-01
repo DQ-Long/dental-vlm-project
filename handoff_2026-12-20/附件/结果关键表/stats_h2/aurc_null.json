@@ -1,0 +1,62 @@
+{
+  "G4_learn_lr": {
+    "aurc": 0.0978,
+    "null_mean": 0.2644,
+    "null_sd": 0.0157,
+    "null_p025": 0.2343
+  },
+  "G4_learn_rf": {
+    "aurc": 0.0981,
+    "null_mean": 0.2652,
+    "null_sd": 0.0165,
+    "null_p025": 0.2354
+  },
+  "G5_leaky_lr": {
+    "aurc": 0.054,
+    "null_mean": 0.2655,
+    "null_sd": 0.0163,
+    "null_p025": 0.2369
+  },
+  "G5_leaky_rf": {
+    "aurc": 0.0531,
+    "null_mean": 0.2651,
+    "null_sd": 0.0158,
+    "null_p025": 0.2348
+  },
+  "G5_deploy_lr": {
+    "aurc": 0.0929,
+    "null_mean": 0.2651,
+    "null_sd": 0.0159,
+    "null_p025": 0.2351
+  },
+  "G5_deploy_rf": {
+    "aurc": 0.0956,
+    "null_mean": 0.2679,
+    "null_sd": 0.0158,
+    "null_p025": 0.2373
+  },
+  "G4_blind_lr": {
+    "aurc": 0.2438,
+    "null_mean": 0.2641,
+    "null_sd": 0.0147,
+    "null_p025": 0.2348
+  },
+  "G4_blind_rf": {
+    "aurc": 0.2474,
+    "null_mean": 0.2656,
+    "null_sd": 0.0155,
+    "null_p025": 0.2365
+  },
+  "G5_blind_lr": {
+    "aurc": 0.223,
+    "null_mean": 0.264,
+    "null_sd": 0.017,
+    "null_p025": 0.2317
+  },
+  "G5_blind_rf": {
+    "aurc": 0.2307,
+    "null_mean": 0.2637,
+    "null_sd": 0.0142,
+    "null_p025": 0.2379
+  }
+}

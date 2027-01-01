@@ -1,0 +1,111 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_458",
+  "image_path": "data/dentex/images/train_458.png",
+  "image_size": {
+    "width": 2868,
+    "height": 1504
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "36",
+      "bbox": [
+        850.0,
+        840.9,
+        1048.9,
+        1129.4
+      ],
+      "confidence": 0.6582
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        712.1,
+        807.3,
+        911.0,
+        1095.8
+      ],
+      "confidence": 0.5469
+    },
+    {
+      "tooth_id": "46",
+      "bbox": [
+        844.4,
+        841.6,
+        1048.9,
+        1125.9
+      ],
+      "confidence": 0.646
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        713.5,
+        812.2,
+        908.2,
+        1100.7
+      ],
+      "confidence": 0.2983
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        849.3,
+        844.4,
+        1048.2,
+        1124.5
+      ],
+      "confidence": 0.6372,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        712.4,
+        815.0,
+        908.9,
+        1092.3
+      ],
+      "confidence": 0.6074,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L3",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        850.0,
+        845.8,
+        1048.9,
+        1128.7
+      ],
+      "confidence": 0.4902,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 71.16,
+    "inference": 47.44,
+    "postprocess": 0.4,
+    "total": 0.0
+  }
+}

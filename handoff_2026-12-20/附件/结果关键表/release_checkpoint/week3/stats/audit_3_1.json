@@ -1,0 +1,30 @@
+{
+  "run": "results/phase3/h2_test_full",
+  "rows": 740,
+  "tasks": 740,
+  "errors": [],
+  "empty_by_field": {},
+  "unique_perturb_id": true,
+  "iou_mismatch": 0,
+  "center_offset_mismatch": 0,
+  "cross_mismatch": 0,
+  "cross_stat": {
+    "p30:False->false": 143,
+    "p30:True->true": 24
+  },
+  "clip_flag_without_touch": 0,
+  "missing_images": 0,
+  "by_arm": {
+    "ctrl": 191,
+    "tr30": 167,
+    "sc11": 191,
+    "mis_adj": 191
+  },
+  "distribution": {
+    "ctrl/none/0": 191,
+    "mis_adj/text_mismatch/1": 191,
+    "sc11/scale/11": 191,
+    "tr30/translate/30": 167
+  },
+  "pass": true
+}

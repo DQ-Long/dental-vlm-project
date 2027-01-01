@@ -1,0 +1,2 @@
+﻿comparison,point,ci_low,ci_mid,ci_high,n_boot
+"AUROC(G5_blind) - AUROC(G4_blind), LR",0.054200000000000026,0.022989999999999913,0.0534,0.09221749999999994,1000

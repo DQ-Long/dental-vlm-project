@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_581_L7_scale_02",
+  "source_image_id": "train_581",
+  "lesion_id": "L7",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "scale",
+  "perturb_param": 2,
+  "bbox_original": [
+    778.3,
+    231.9,
+    948.0,
+    414.0
+  ],
+  "bbox_perturbed": [
+    786.78,
+    241.0,
+    939.51,
+    404.89
+  ],
+  "iou_before_after": 0.81,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.9,
+  "area_ratio": 0.81,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "18",
+  "perturbed_tooth": "18",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2788,
+  "image_height": 1316,
+  "run_seed": 42
+}

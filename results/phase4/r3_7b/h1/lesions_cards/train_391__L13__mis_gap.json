@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_391",
+  "lesion_id": "L13",
+  "tooth_fdi": "24",
+  "tooth_name": "左上第一前磨牙",
+  "lesion_category": "periapical_radiolucency",
+  "lesion_category_cn": "根尖周透射影",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.5,
+  "center_rel_x": 0.5,
+  "size_px": [
+    133,
+    409
+  ],
+  "size_ratio": [
+    1.0,
+    1.0
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 133×409 像素，占牙位框宽 100%、高 100%（大）",
+  "tooth_bbox": [
+    1609.0,
+    454.0,
+    1742.0,
+    863.0
+  ],
+  "lesion_bbox": [
+    1609.0,
+    454.0,
+    1742.0,
+    863.0
+  ]
+}

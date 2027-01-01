@@ -1,0 +1,96 @@
+{
+  "generated": "2026-12-09T22:36:16",
+  "checks": [
+    {
+      "check": "L1 每图唯一 subset",
+      "pass": true,
+      "detail": "705 图，705 个唯一 id"
+    },
+    {
+      "check": "L2 h1 清单可读",
+      "pass": true,
+      "detail": "116 图（list_h1.csv）"
+    },
+    {
+      "check": "L2 h2_test 清单可读",
+      "pass": true,
+      "detail": "103 图（list_h2_test.csv）"
+    },
+    {
+      "check": "L2 h2_train 清单可读",
+      "pass": true,
+      "detail": "160 图（list_h2_train.csv）"
+    },
+    {
+      "check": "L2 h2_test ∩ h2_train = ∅",
+      "pass": true,
+      "detail": "重叠 0 张：[]"
+    },
+    {
+      "check": "L2 h1 与 H2 批次重叠（记录项，不判失败）",
+      "pass": true,
+      "detail": "h1 与 h2 清单重叠 62 张（H1 为全库机制实验，不用于 H2 评估）"
+    },
+    {
+      "check": "L3 h2_test ⊆ test",
+      "pass": true,
+      "detail": "越界 0 张：[]"
+    },
+    {
+      "check": "L3 h2_train ⊆ train",
+      "pass": true,
+      "detail": "越界 0 张：[]"
+    },
+    {
+      "check": "L3 h1 图都在 split 内（口径：全库）",
+      "pass": true,
+      "detail": "缺 0 张：[]"
+    },
+    {
+      "check": "L4 h1 图像 ∈ 清单",
+      "pass": true,
+      "detail": "1378 行；越界 0：[]"
+    },
+    {
+      "check": "L5 h1 perturb_id 唯一",
+      "pass": true,
+      "detail": "1378 行 / 1378 唯一"
+    },
+    {
+      "check": "L4 h2_test 图像 ∈ 清单",
+      "pass": true,
+      "detail": "740 行；越界 0：[]"
+    },
+    {
+      "check": "L5 h2_test perturb_id 唯一",
+      "pass": true,
+      "detail": "740 行 / 740 唯一"
+    },
+    {
+      "check": "L4 h2_train 图像 ∈ 清单",
+      "pass": true,
+      "detail": "1171 行；越界 0：[]"
+    },
+    {
+      "check": "L5 h2_train perturb_id 唯一",
+      "pass": true,
+      "detail": "1171 行 / 1171 唯一"
+    },
+    {
+      "check": "L5 H2 两批 perturb_id 不重复",
+      "pass": true,
+      "detail": "H2 共 1911 条 id"
+    },
+    {
+      "check": "L5 h1 与 H2 的 id 重叠（记录项，不判失败）",
+      "pass": true,
+      "detail": "h1∩H2 重复 id 158 条（同图同单元在两套实验里各自编号，属预期）"
+    },
+    {
+      "check": "L6 bbox_original 与检测 JSON 一致",
+      "pass": true,
+      "detail": "抽检 600 行，不一致 0：[]"
+    }
+  ],
+  "all_pass": true
+}

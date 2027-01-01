@@ -1,0 +1,94 @@
+[batch] 图 80 / 臂 4 / 已完成 155 条
+[batch] train_106 单元 1 × 臂 4 -> 0.0s
+[batch] train_112 单元 2 × 臂 4 -> 0.0s
+[batch] train_118 单元 2 × 臂 4 -> 0.0s
+[batch] train_13 单元 2 × 臂 4 -> 0.0s
+[batch] train_136 单元 2 × 臂 4 -> 0.0s
+[batch] train_139 单元 2 × 臂 4 -> 0.0s
+[batch] train_140 单元 2 × 臂 4 -> 0.0s
+[batch] train_145 单元 2 × 臂 4 -> 0.0s
+[batch] train_16 单元 2 × 臂 4 -> 0.0s
+[batch] train_17 单元 2 × 臂 4 -> 0.0s
+[backup] -> backup_10_080656.zip
+[batch] train_176 单元 2 × 臂 4 -> 0.0s
+[batch] train_186 单元 1 × 臂 4 -> 0.0s
+[batch] train_193 单元 2 × 臂 4 -> 0.0s
+[batch] train_198 单元 2 × 臂 4 -> 0.0s
+[batch] train_201 单元 2 × 臂 4 -> 0.0s
+[batch] train_206 单元 2 × 臂 4 -> 0.0s
+[batch] train_213 单元 2 × 臂 4 -> 0.0s
+[batch] train_226 单元 2 × 臂 4 -> 0.0s
+[batch] train_234 单元 2 × 臂 4 -> 0.0s
+[batch] train_238 单元 1 × 臂 4 -> 0.0s
+[backup] -> backup_20_080656.zip
+[batch] train_246 单元 2 × 臂 4 -> 0.0s
+[batch] train_25 单元 2 × 臂 4 -> 19.5s
+[batch] train_258 单元 2 × 臂 4 -> 51.0s
+[batch] train_261 单元 2 × 臂 4 -> 50.3s
+[batch] train_263 单元 2 × 臂 4 -> 50.3s
+[batch] train_269 单元 2 × 臂 4 -> 49.9s
+[batch] train_274 单元 1 × 臂 4 -> 18.7s
+[batch] train_3 单元 2 × 臂 4 -> 50.6s
+[batch] train_308 单元 2 × 臂 4 -> 44.5s
+[batch] train_315 单元 2 × 臂 4 -> 37.0s
+[backup] -> backup_30_081308.zip
+[batch] train_33 单元 1 × 臂 4 -> 20.1s
+[batch] train_331 单元 1 × 臂 4 -> 19.2s
+[batch] train_334 单元 2 × 臂 4 -> 53.4s
+[batch] train_338 单元 2 × 臂 4 -> 43.2s
+[batch] train_351 单元 2 × 臂 4 -> 51.9s
+[batch] train_355 单元 2 × 臂 4 -> 52.7s
+[batch] train_359 单元 2 × 臂 4 -> 51.6s
+[batch] train_363 单元 1 × 臂 4 -> 19.8s
+[batch] train_366 单元 2 × 臂 4 -> 52.0s
+[batch] train_381 单元 2 × 臂 4 -> 52.8s
+[backup] -> backup_40_082005.zip
+[batch] train_397 单元 2 × 臂 4 -> 51.1s
+[batch] train_406 单元 2 × 臂 4 -> 51.2s
+[batch] train_413 单元 2 × 臂 4 -> 44.4s
+[batch] train_417 单元 2 × 臂 4 -> 49.9s
+[batch] train_444 单元 2 × 臂 4 -> 50.4s
+[batch] train_452 单元 2 × 臂 4 -> 56.3s
+[batch] train_462 单元 2 × 臂 4 -> 51.7s
+[batch] train_469 单元 1 × 臂 4 -> 18.8s
+[batch] train_472 单元 2 × 臂 4 -> 50.2s
+[batch] train_492 单元 2 × 臂 4 -> 50.7s
+[backup] -> backup_50_082800.zip
+[batch] train_498 单元 2 × 臂 4 -> 48.9s
+[batch] train_508 单元 2 × 臂 4 -> 51.5s
+[batch] train_520 单元 1 × 臂 4 -> 18.6s
+[batch] train_529 单元 2 × 臂 4 -> 51.9s
+[batch] train_533 单元 2 × 臂 4 -> 51.2s
+[batch] train_536 单元 2 × 臂 4 -> 48.9s
+[batch] train_542 单元 2 × 臂 4 -> 50.4s
+[batch] train_554 单元 2 × 臂 4 -> 49.3s
+[batch] train_56 单元 2 × 臂 4 -> 51.1s
+[batch] train_573 单元 2 × 臂 4 -> 53.3s
+[backup] -> backup_60_083555.zip
+[batch] train_583 单元 2 × 臂 4 -> 57.2s
+[batch] train_592 单元 2 × 臂 4 -> 49.8s
+[batch] train_596 单元 2 × 臂 4 -> 48.6s
+[batch] train_606 单元 2 × 臂 4 -> 51.4s
+[batch] train_612 单元 2 × 臂 4 -> 49.1s
+[batch] train_618 单元 2 × 臂 4 -> 50.0s
+[batch] train_627 单元 2 × 臂 4 -> 37.8s
+[batch] train_633 单元 2 × 臂 4 -> 43.8s
+[batch] train_638 单元 2 × 臂 4 -> 48.6s
+[batch] train_646 单元 2 × 臂 4 -> 50.0s
+[backup] -> backup_70_084401.zip
+[batch] train_651 单元 2 × 臂 4 -> 52.5s
+[batch] train_66 单元 2 × 臂 4 -> 50.2s
+[batch] train_668 单元 2 × 臂 4 -> 50.0s
+[batch] train_679 单元 2 × 臂 4 -> 52.3s
+[batch] train_686 单元 2 × 臂 4 -> 53.4s
+[batch] train_692 单元 2 × 臂 4 -> 49.5s
+[batch] train_78 单元 2 × 臂 4 -> 51.0s
+[batch] train_92 单元 2 × 臂 4 -> 51.2s
+[batch] train_97 单元 2 × 臂 4 -> 44.1s
+[batch] train_99 单元 2 × 臂 4 -> 45.8s
+[backup] -> backup_80_085221.zip
+[batch] 完成 80 图，耗时 45.4 分钟
+  ctrl       n=110  parse=1.000 acc=0.964 cross=0/0 p50=6167ms
+  tr30       n=95   parse=1.000 acc=0.989 cross=18/95 p50=6150ms
+  sc11       n=111  parse=1.000 acc=0.955 cross=0/111 p50=6170ms
+  mis_adj    n=112  parse=1.000 acc=0.054 cross=0/0 p50=6182ms

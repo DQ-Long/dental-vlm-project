@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_191_L16_scale_01",
+  "source_image_id": "train_191",
+  "lesion_id": "L16",
+  "lesion_category": "deep_caries",
+  "perturb_type": "scale",
+  "perturb_param": 1,
+  "bbox_original": [
+    2033.0,
+    488.0,
+    2209.0,
+    801.0
+  ],
+  "bbox_perturbed": [
+    2050.6,
+    519.3,
+    2191.4,
+    769.7
+  ],
+  "iou_before_after": 0.64,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.8,
+  "area_ratio": 0.64,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "28",
+  "perturbed_tooth": "28",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2880,
+  "image_height": 1504,
+  "run_seed": 42
+}

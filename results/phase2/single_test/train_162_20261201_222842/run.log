@@ -1,0 +1,5 @@
+[2026-12-01 22:28:42] == train_162 | perturb=mislabel | backend=gt
+[2026-12-01 22:28:42] 检测完成：牙位 2 个、病灶 4 个（2952x1316）
+[2026-12-01 22:28:42] 病灶卡：L2 → 38 / periapical_radiolucency
+[2026-12-01 22:28:42] 扰动：mislabel #1 iou=1.0 cross=n/a clip=False
+[2026-12-01 22:29:07] VLM：5111.3ms tokens_in=1326 out=66 vram=2.623GB parse=ok

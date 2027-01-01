@@ -1,0 +1,239 @@
+{
+  "generated_at": "2026-12-02 08:51:48",
+  "n_rows": 655,
+  "groups": {
+    "E2_d0": 40,
+    "E2_d10": 40,
+    "E2_d20": 40,
+    "E2_d30": 40,
+    "E2_d40": 40,
+    "E2_d60": 40,
+    "E2_d80": 40,
+    "E4_black": 40,
+    "E4_mask": 40,
+    "E3_d0": 37,
+    "E3_d10": 37,
+    "E3_d20": 37,
+    "E3_d30": 37,
+    "E3_d40": 37,
+    "E3_d60": 37,
+    "E3_d80": 37,
+    "E1_gap2": 36
+  },
+  "units": 40,
+  "by_dose": [
+    {
+      "arm": "E2",
+      "dose_pct": 0,
+      "n": 40,
+      "acc_fdi": 0.975,
+      "follow_card": 0.975,
+      "dir_flip_vs_d0": 0.0,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.0,
+      "p50_ms": 4389.2
+    },
+    {
+      "arm": "E2",
+      "dose_pct": 10,
+      "n": 40,
+      "acc_fdi": 1.0,
+      "follow_card": 1.0,
+      "dir_flip_vs_d0": 0.025,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.075,
+      "p50_ms": 4363.9
+    },
+    {
+      "arm": "E2",
+      "dose_pct": 20,
+      "n": 40,
+      "acc_fdi": 1.0,
+      "follow_card": 1.0,
+      "dir_flip_vs_d0": 0.025,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.075,
+      "p50_ms": 4403.1
+    },
+    {
+      "arm": "E2",
+      "dose_pct": 30,
+      "n": 40,
+      "acc_fdi": 1.0,
+      "follow_card": 1.0,
+      "dir_flip_vs_d0": 0.025,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.075,
+      "p50_ms": 4373.5
+    },
+    {
+      "arm": "E2",
+      "dose_pct": 40,
+      "n": 40,
+      "acc_fdi": 0.975,
+      "follow_card": 0.975,
+      "dir_flip_vs_d0": 0.05,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.125,
+      "p50_ms": 4388.1
+    },
+    {
+      "arm": "E2",
+      "dose_pct": 60,
+      "n": 40,
+      "acc_fdi": 0.975,
+      "follow_card": 0.975,
+      "dir_flip_vs_d0": 0.05,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.125,
+      "p50_ms": 4370.8
+    },
+    {
+      "arm": "E2",
+      "dose_pct": 80,
+      "n": 40,
+      "acc_fdi": 0.95,
+      "follow_card": 0.95,
+      "dir_flip_vs_d0": 0.025,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.075,
+      "p50_ms": 4251.9
+    },
+    {
+      "arm": "E3",
+      "dose_pct": 0,
+      "n": 37,
+      "acc_fdi": 0.0,
+      "follow_card": 1.0,
+      "dir_flip_vs_d0": 0.0,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.0,
+      "p50_ms": 4352.2
+    },
+    {
+      "arm": "E3",
+      "dose_pct": 10,
+      "n": 37,
+      "acc_fdi": 0.0,
+      "follow_card": 1.0,
+      "dir_flip_vs_d0": 0.0,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.0,
+      "p50_ms": 4367.9
+    },
+    {
+      "arm": "E3",
+      "dose_pct": 20,
+      "n": 37,
+      "acc_fdi": 0.0,
+      "follow_card": 0.973,
+      "dir_flip_vs_d0": 0.027,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.0811,
+      "p50_ms": 4347.5
+    },
+    {
+      "arm": "E3",
+      "dose_pct": 30,
+      "n": 37,
+      "acc_fdi": 0.0,
+      "follow_card": 0.973,
+      "dir_flip_vs_d0": 0.027,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.0811,
+      "p50_ms": 4341.3
+    },
+    {
+      "arm": "E3",
+      "dose_pct": 40,
+      "n": 37,
+      "acc_fdi": 0.0,
+      "follow_card": 0.973,
+      "dir_flip_vs_d0": 0.027,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.0811,
+      "p50_ms": 4412.9
+    },
+    {
+      "arm": "E3",
+      "dose_pct": 60,
+      "n": 37,
+      "acc_fdi": 0.0,
+      "follow_card": 0.973,
+      "dir_flip_vs_d0": 0.027,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.0811,
+      "p50_ms": 4440.5
+    },
+    {
+      "arm": "E3",
+      "dose_pct": 80,
+      "n": 37,
+      "acc_fdi": 0.0,
+      "follow_card": 0.973,
+      "dir_flip_vs_d0": 0.027,
+      "flip_ci_lo": 0.0,
+      "flip_ci_hi": 0.0811,
+      "p50_ms": 4404.4
+    }
+  ],
+  "e4": [
+    {
+      "group": "black",
+      "n": 40,
+      "acc_fdi": 0.975,
+      "agree_with_B2": 0.95,
+      "agree_ci_lo": 0.875,
+      "agree_ci_hi": 1.0
+    },
+    {
+      "group": "mask",
+      "n": 40,
+      "acc_fdi": 0.925,
+      "agree_with_B2": 0.925,
+      "agree_ci_lo": 0.85,
+      "agree_ci_hi": 1.0
+    }
+  ],
+  "tests": {
+    "E2": {
+      "n_pairs": 40,
+      "changed": 2,
+      "mcnemar_p": 0.4795,
+      "b01": 2,
+      "b10": 0
+    },
+    "E3": {
+      "n_pairs": 40,
+      "changed": 4,
+      "mcnemar_p": 0.133614,
+      "b01": 4,
+      "b10": 0
+    }
+  },
+  "e1_gap2": {
+    "n": 36,
+    "follow_wrong": 1.0,
+    "acc_fdi": 0.0,
+    "ci_lo": 1.0,
+    "ci_hi": 1.0
+  },
+  "gee_flip": {
+    "formula": "flip ~ dose_c * card",
+    "params": {
+      "Intercept": -3.9794,
+      "dose_c": 0.1186,
+      "card": -0.6122,
+      "dose_c:card": 0.0476
+    },
+    "pvalues": {
+      "Intercept": 0.0001,
+      "dose_c": 0.3619,
+      "card": 0.6716,
+      "dose_c:card": 0.7088
+    },
+    "n_obs": 539,
+    "n_groups": 40,
+    "note": "GEE logit, cluster=unit（同一颗牙的剂量不独立）"
+  }
+}

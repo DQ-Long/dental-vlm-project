@@ -1,0 +1,243 @@
+[12:28:53] INFO detect: backend=gt（oracle 后端，不调用 GPU）
+[12:28:53] INFO detect: data_root=data\demo format=coco backend=gt
+[12:28:53] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:28:53] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.01ms | JSON 不合规 0 张
+[12:31:36] INFO detect: data_root=data\demo format=coco backend=gt
+[12:31:36] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:31:36] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:31:36] INFO detect: data_root=data\demo format=coco backend=gt
+[12:31:36] INFO detect: 待处理 30 张（数据集共 40 张）
+[12:31:36] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:31:44] INFO detect: data_root=data\demo format=coco backend=gt
+[12:31:44] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:31:44] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:31:44] INFO detect: data_root=data\demo format=coco backend=gt
+[12:31:44] INFO detect: 待处理 30 张（数据集共 40 张）
+[12:31:44] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:31:49] INFO detect: data_root=data\demo format=coco backend=gt
+[12:31:49] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:31:49] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:31:49] INFO detect: data_root=data\demo format=coco backend=gt
+[12:31:49] INFO detect: 待处理 30 张（数据集共 40 张）
+[12:31:49] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:32:08] INFO detect: data_root=data\demo format=coco backend=gt
+[12:32:08] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:32:08] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:32:08] INFO detect: data_root=data\demo format=coco backend=gt
+[12:32:08] INFO detect: 待处理 30 张（数据集共 40 张）
+[12:32:08] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:32:32] INFO detect: data_root=data\demo format=coco backend=gt
+[12:32:32] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:32:32] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:32:32] INFO detect: data_root=data\demo format=coco backend=gt
+[12:32:32] INFO detect: 待处理 30 张（数据集共 40 张）
+[12:32:32] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:32:33] INFO detect: data_root=data\demo format=coco backend=gt
+[12:32:33] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:32:33] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:32:33] INFO detect: data_root=data\demo format=coco backend=gt
+[12:32:33] INFO detect: 待处理 30 张（数据集共 40 张）
+[12:32:33] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:34:04] INFO detect: data_root=data\demo format=coco backend=gt
+[12:34:04] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:34:05] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:34:05] INFO detect: data_root=data\demo format=coco backend=gt
+[12:34:05] INFO detect: 待处理 30 张（数据集共 40 张）
+[12:34:05] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:34:06] INFO detect: data_root=data\demo format=coco backend=gt
+[12:34:06] INFO detect: 待处理 40 张（数据集共 40 张）
+[12:34:06] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:34:06] INFO detect: data_root=data\demo format=coco backend=gt
+[12:34:06] INFO detect: 待处理 30 张（数据集共 40 张）
+[12:34:06] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:48:05] INFO detect: data_root=data\demo format=coco backend=yolo
+[12:48:05] INFO detect: 待处理 3 张（数据集共 40 张）
+[12:48:06] INFO detect: 预热检测器 weights=weights\yolov8n.pt
+[12:48:06] ERROR detect: [1/3] case001 推理失败: 推理失败（已尝试降档 [1024, 896, 768]）: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.
+
+torch.cuda.is_available(): False
+torch.cuda.device_count(): 0
+os.environ['CUDA_VISIBLE_DEVICES']: 0
+See https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.
+
+[12:48:06] ERROR detect: [2/3] case002 推理失败: 推理失败（已尝试降档 [1024, 896, 768]）: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.
+
+torch.cuda.is_available(): False
+torch.cuda.device_count(): 0
+os.environ['CUDA_VISIBLE_DEVICES']: 0
+See https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.
+
+[12:48:06] ERROR detect: [3/3] case003 推理失败: 推理失败（已尝试降档 [1024, 896, 768]）: Invalid CUDA 'device=0' requested. Use 'device=cpu' or pass valid CUDA device(s) if available, i.e. 'device=0' or 'device=0,1,2,3' for Multi-GPU.
+
+torch.cuda.is_available(): False
+torch.cuda.device_count(): 0
+os.environ['CUDA_VISIBLE_DEVICES']: 0
+See https://pytorch.org/get-started/locally/ for up-to-date torch install instructions if no CUDA devices are seen by torch.
+
+[12:48:06] INFO detect: 完成 0 张 | 牙位框 0 病灶框 0 (assigned 0 / uncertain 0) | 单图均值 0.0ms | JSON 不合规 0 张
+[12:48:18] INFO detect: backend=gt（oracle 后端，不调用 GPU）
+[12:48:18] INFO detect: data_root=data\demo format=coco backend=yolo
+[12:48:18] INFO detect: 待处理 3 张（数据集共 40 张）
+[12:48:19] INFO detect: 预热检测器 weights=weights\yolov8n.pt
+[12:49:12] INFO detect: 完成 3 张 | 牙位框 0 病灶框 0 (assigned 0 / uncertain 0) | 单图均值 10821.97ms | JSON 不合规 0 张
+[12:49:27] INFO detect: device=cpu：跳过显存校验
+[12:49:27] INFO detect: data_root=data\demo format=coco backend=yolo
+[12:49:27] INFO detect: 待处理 2 张（数据集共 40 张）
+[12:49:29] INFO detect: 预热检测器 weights=weights\yolov8n.pt
+[12:49:38] INFO detect: 完成 2 张 | 牙位框 0 病灶框 0 (assigned 0 / uncertain 0) | 单图均值 2134.76ms | JSON 不合规 0 张
+[12:49:38] WARNING detect: 未知类别（未映射到 FDI/病灶别名）: {'tie': 2, 'person': 2}
+[12:51:35] INFO detect: backend=gt（oracle 后端，不调用 GPU）
+[12:51:35] INFO detect: data_root=data\demo format=coco backend=gt
+[12:51:35] INFO detect: 待处理 2 张（数据集共 40 张）
+[12:51:35] INFO detect: 完成 2 张 | 牙位框 10 病灶框 2 (assigned 1 / uncertain 1) | 单图均值 0.01ms | JSON 不合规 0 张
+[13:00:11] INFO detect: data_root=data\demo format=coco backend=yolo
+[13:00:11] INFO detect: 待处理 5 张（数据集共 40 张）
+[13:00:13] INFO detect: 预热检测器 weights=weights\yolov8x.pt
+[13:00:15] INFO detect: 完成 5 张 | 牙位框 0 病灶框 0 (assigned 0 / uncertain 0) | 单图均值 43.95ms | JSON 不合规 0 张
+[13:00:15] WARNING detect: 未知类别（未映射到 FDI/病灶别名）: {'refrigerator': 5, 'tv': 2, 'stop sign': 3}
+[13:00:24] INFO detect: data_root=data\demo format=coco backend=yolo
+[13:00:24] INFO detect: 待处理 20 张（数据集共 40 张）
+[13:00:26] INFO detect: 预热检测器 weights=weights\yolov8x.pt
+[13:00:27] INFO detect: 完成 20 张 | 牙位框 0 病灶框 0 (assigned 0 / uncertain 0) | 单图均值 32.74ms | JSON 不合规 0 张
+[13:00:27] WARNING detect: 未知类别（未映射到 FDI/病灶别名）: {'refrigerator': 32, 'tv': 14, 'stop sign': 8, 'person': 2, 'airplane': 1}
+[13:00:37] INFO detect: data_root=F:\dental-vlm-project\data format=coco backend=gt
+[13:00:37] WARNING detect: 标注解析异常 1 条（已写入 F:\dental-vlm-project\results\phase1\cv_output\logs\detect_errors.jsonl）
+[13:00:37] ERROR detect: 没有任何可用样本，退出
+[13:00:42] INFO detect: data_root=data\demo format=coco backend=gt
+[13:00:42] INFO detect: 待处理 40 张（数据集共 40 张）
+[13:00:42] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[13:00:42] INFO detect: data_root=data\demo format=coco backend=gt
+[13:00:42] INFO detect: 待处理 30 张（数据集共 40 张）
+[13:00:42] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[13:01:33] INFO detect: data_root=data\demo format=coco backend=gt
+[13:01:33] INFO detect: 待处理 40 张（数据集共 40 张）
+[13:01:33] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[13:01:33] INFO detect: data_root=data\demo format=coco backend=gt
+[13:01:33] INFO detect: 待处理 30 张（数据集共 40 张）
+[13:01:33] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:06:40] INFO detect: data_root=data\demo format=coco backend=gt
+[15:06:40] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:06:40] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:06:41] INFO detect: data_root=data\demo format=coco backend=gt
+[15:06:41] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:06:41] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.01ms | JSON 不合规 0 张
+[15:06:54] INFO detect: data_root=data\demo format=coco backend=gt
+[15:06:54] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:06:54] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:06:55] INFO detect: data_root=data\demo format=coco backend=gt
+[15:06:55] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:06:55] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:07:10] INFO detect: data_root=data\demo format=coco backend=gt
+[15:07:10] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:07:10] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:07:10] INFO detect: data_root=data\demo format=coco backend=gt
+[15:07:10] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:07:10] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:07:44] INFO detect: data_root=data\demo format=coco backend=gt
+[15:07:44] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:07:44] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:07:44] INFO detect: data_root=data\demo format=coco backend=gt
+[15:07:44] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:07:44] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:07:55] INFO detect: data_root=data\demo format=coco backend=gt
+[15:07:55] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:07:55] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:07:55] INFO detect: data_root=data\demo format=coco backend=gt
+[15:07:55] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:07:55] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:08:00] INFO detect: data_root=data\demo format=coco backend=gt
+[15:08:00] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:08:00] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:08:00] INFO detect: data_root=data\demo format=coco backend=gt
+[15:08:00] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:08:00] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:08:30] INFO detect: data_root=data\demo format=coco backend=gt
+[15:08:30] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:08:30] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:08:30] INFO detect: data_root=data\demo format=coco backend=gt
+[15:08:30] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:08:30] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:08:31] INFO detect: data_root=data\demo format=coco backend=gt
+[15:08:31] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:08:31] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:08:31] INFO detect: data_root=data\demo format=coco backend=gt
+[15:08:31] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:08:31] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:09:21] INFO detect: data_root=data\demo format=coco backend=gt
+[15:09:21] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:09:21] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:09:22] INFO detect: data_root=data\demo format=coco backend=gt
+[15:09:22] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:09:22] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:09:23] INFO detect: data_root=data\demo format=coco backend=gt
+[15:09:23] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:09:23] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:09:23] INFO detect: data_root=data\demo format=coco backend=gt
+[15:09:23] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:09:23] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:09:28] INFO detect: data_root=data\demo format=coco backend=gt
+[15:09:28] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:09:28] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:09:29] INFO detect: data_root=data\demo format=coco backend=gt
+[15:09:29] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:09:29] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:09:30] INFO detect: data_root=data\demo format=coco backend=gt
+[15:09:30] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:09:30] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:09:30] INFO detect: data_root=data\demo format=coco backend=gt
+[15:09:30] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:09:30] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:10:13] INFO detect: data_root=data\demo format=coco backend=gt
+[15:10:13] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:10:13] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:10:13] INFO detect: data_root=data\demo format=coco backend=gt
+[15:10:13] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:10:13] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:10:14] INFO detect: data_root=data\demo format=coco backend=gt
+[15:10:14] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:10:14] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:10:14] INFO detect: data_root=data\demo format=coco backend=gt
+[15:10:15] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:10:15] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:10:16] INFO detect: data_root=data\demo format=coco backend=gt
+[15:10:16] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:10:16] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:10:16] INFO detect: data_root=data\demo format=coco backend=gt
+[15:10:16] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:10:16] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:10:17] INFO detect: data_root=data\demo format=coco backend=gt
+[15:10:17] INFO detect: 待处理 40 张（数据集共 40 张）
+[15:10:17] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[15:10:18] INFO detect: data_root=data\demo format=coco backend=gt
+[15:10:18] INFO detect: 待处理 30 张（数据集共 40 张）
+[15:10:18] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张
+[16:09:10] INFO detect: data_root=data\dentex format=coco backend=gt
+[16:09:10] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output\logs\detect_errors.jsonl）
+[16:09:10] INFO detect: 待处理 30 张（数据集共 678 张）
+[16:09:11] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张
+[16:09:51] INFO detect: data_root=data\dentex format=coco backend=gt
+[16:09:52] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output\logs\detect_errors.jsonl）
+[16:09:52] INFO detect: 待处理 30 张（数据集共 678 张）
+[16:09:52] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张
+[16:11:08] INFO detect: data_root=data\dentex format=coco backend=gt
+[16:11:09] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output\logs\detect_errors.jsonl）
+[16:11:09] INFO detect: 待处理 30 张（数据集共 678 张）
+[16:11:09] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张
+[16:12:29] INFO detect: data_root=data\dentex format=coco backend=gt
+[16:12:30] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output\logs\detect_errors.jsonl）
+[16:12:30] INFO detect: 待处理 30 张（数据集共 678 张）
+[16:12:30] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张
+[16:12:49] INFO detect: data_root=data\dentex format=coco backend=gt
+[16:12:49] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output\logs\detect_errors.jsonl）
+[16:12:49] INFO detect: 待处理 30 张（数据集共 678 张）
+[16:12:49] INFO detect: 完成 30 张 | 牙位框 209 病灶框 370 (assigned 368 / uncertain 2) | 单图均值 0.01ms | JSON 不合规 0 张
+[18:24:56] INFO detect: data_root=data\dentex format=coco backend=gt
+[18:24:56] WARNING detect: 标注解析异常 219 条（已写入 F:\dental-vlm-project\results\phase1\cv_output\logs\detect_errors.jsonl）
+[18:24:56] INFO detect: 待处理 103 张（数据集共 678 张）
+[18:24:56] INFO detect: 完成 103 张 | 牙位框 528 病灶框 686 (assigned 683 / uncertain 3) | 单图均值 0.01ms | JSON 不合规 0 张
+[18:26:04] INFO detect: data_root=data\demo format=coco backend=gt
+[18:26:04] INFO detect: 待处理 40 张（数据集共 40 张）
+[18:26:04] INFO detect: 完成 40 张 | 牙位框 203 病灶框 52 (assigned 37 / uncertain 15) | 单图均值 0.0ms | JSON 不合规 0 张
+[18:26:05] INFO detect: data_root=data\demo format=coco backend=gt
+[18:26:05] INFO detect: 待处理 30 张（数据集共 40 张）
+[18:26:05] INFO detect: 完成 30 张 | 牙位框 150 病灶框 40 (assigned 33 / uncertain 7) | 单图均值 0.0ms | JSON 不合规 0 张

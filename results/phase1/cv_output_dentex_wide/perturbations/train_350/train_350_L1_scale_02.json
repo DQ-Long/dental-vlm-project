@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_350_L1_scale_02",
+  "source_image_id": "train_350",
+  "lesion_id": "L1",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 2,
+  "bbox_original": [
+    1875.5,
+    671.4,
+    2150.0,
+    946.0
+  ],
+  "bbox_perturbed": [
+    1889.22,
+    685.13,
+    2136.28,
+    932.27
+  ],
+  "iou_before_after": 0.81,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.9,
+  "area_ratio": 0.81,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "37",
+  "perturbed_tooth": "37",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2850,
+  "image_height": 1316,
+  "run_seed": 42
+}

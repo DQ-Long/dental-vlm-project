@@ -1,0 +1,81 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_237",
+  "image_path": "data/dentex/images/train_237.png",
+  "image_size": {
+    "width": 2884,
+    "height": 1504
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "36",
+      "bbox": [
+        743.5,
+        864.6,
+        1061.8,
+        1199.8
+      ],
+      "confidence": 0.2673
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        755.5,
+        863.2,
+        1052.6,
+        1192.7
+      ],
+      "confidence": 0.6021,
+      "tooth_id": "36",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9957
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        602.4,
+        816.8,
+        892.8,
+        1129.4
+      ],
+      "confidence": 0.2815,
+      "tooth_id": "36",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.4352
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        843.5,
+        576.0,
+        1020.9,
+        874.5
+      ],
+      "confidence": 0.272,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 139.41,
+      "overlap_ratio": 0.033
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 68.08,
+    "inference": 45.39,
+    "postprocess": 0.42,
+    "total": 0.0
+  }
+}

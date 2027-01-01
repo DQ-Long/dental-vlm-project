@@ -1,0 +1,45 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_21",
+  "card_count": 1,
+  "cards": [
+    {
+      "schema_version": "card_v1",
+      "image_id": "train_21",
+      "lesion_id": "L1",
+      "tooth_fdi": "48",
+      "tooth_name": "右下第三磨牙",
+      "lesion_category": "caries",
+      "lesion_category_cn": "龋",
+      "confidence": 1.0,
+      "confidence_str": "1.00",
+      "position_relative": "furcation",
+      "position_relative_cn": "根分叉区",
+      "center_rel_y": 0.5,
+      "center_rel_x": 0.5,
+      "size_px": [
+        172,
+        181
+      ],
+      "size_ratio": [
+        1.0,
+        1.0
+      ],
+      "size_level": "large",
+      "size_level_cn": "大",
+      "size_desc": "约 172×181 像素，占牙位框宽 100%、高 100%（大）",
+      "tooth_bbox": [
+        467.0,
+        483.0,
+        638.8,
+        664.0
+      ],
+      "lesion_bbox": [
+        467.0,
+        483.0,
+        638.8,
+        664.0
+      ]
+    }
+  ]
+}

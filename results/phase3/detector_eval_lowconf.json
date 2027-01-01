@@ -1,0 +1,158 @@
+{
+  "pred": "results/phase1/cv_output_yolo_test_lowconf/detection",
+  "gt": "results/phase1/cv_output_gt_full/detection",
+  "split": "test",
+  "images": 103,
+  "lesion": {
+    "recall@0.5": 0.723,
+    "gt": 686,
+    "hit": 496,
+    "pred": 1518,
+    "precision_proxy": 0.3267
+  },
+  "tooth": {
+    "recall@0.5": 0.6098,
+    "gt": 528,
+    "hit": 322,
+    "pred": 1101
+  },
+  "fdi_match_rate": 0.483,
+  "conf": {
+    "lesion": {
+      "n": 496,
+      "mean": 0.3407,
+      "sd": 0.2658,
+      "min": 0.0511,
+      "max": 0.9717
+    },
+    "tooth": {
+      "n": 322,
+      "mean": 0.2691,
+      "sd": 0.1958,
+      "min": 0.0505,
+      "max": 0.8032
+    }
+  },
+  "missed_gt_sample": [
+    [
+      "train_105",
+      "tooth",
+      "18",
+      ""
+    ],
+    [
+      "train_105",
+      "tooth",
+      "25",
+      ""
+    ],
+    [
+      "train_105",
+      "tooth",
+      "35",
+      ""
+    ],
+    [
+      "train_120",
+      "tooth",
+      "15",
+      ""
+    ],
+    [
+      "train_120",
+      "tooth",
+      "16",
+      ""
+    ],
+    [
+      "train_126",
+      "lesion",
+      "18",
+      "caries"
+    ],
+    [
+      "train_126",
+      "tooth",
+      "16",
+      ""
+    ],
+    [
+      "train_126",
+      "tooth",
+      "18",
+      ""
+    ],
+    [
+      "train_137",
+      "lesion",
+      "12",
+      "caries"
+    ],
+    [
+      "train_137",
+      "tooth",
+      "12",
+      ""
+    ],
+    [
+      "train_137",
+      "tooth",
+      "33",
+      ""
+    ],
+    [
+      "train_137",
+      "tooth",
+      "44",
+      ""
+    ],
+    [
+      "train_147",
+      "tooth",
+      "38",
+      ""
+    ],
+    [
+      "train_148",
+      "lesion",
+      "14",
+      "caries"
+    ],
+    [
+      "train_148",
+      "tooth",
+      "14",
+      ""
+    ],
+    [
+      "train_148",
+      "tooth",
+      "17",
+      ""
+    ],
+    [
+      "train_148",
+      "tooth",
+      "18",
+      ""
+    ],
+    [
+      "train_148",
+      "tooth",
+      "24",
+      ""
+    ],
+    [
+      "train_150",
+      "tooth",
+      "18",
+      ""
+    ],
+    [
+      "train_150",
+      "tooth",
+      "46",
+      ""
+    ]
+  ]
+}

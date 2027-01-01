@@ -1,0 +1,186 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_673",
+  "image_path": "data/dentex/images/train_673.png",
+  "image_size": {
+    "width": 2744,
+    "height": 1316
+  },
+  "detector": {
+    "backend": "gt",
+    "weights": "n/a",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "17",
+      "bbox": [
+        779.0,
+        376.0,
+        911.0,
+        693.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "26",
+      "bbox": [
+        1701.0,
+        371.0,
+        1846.0,
+        661.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "31",
+      "bbox": [
+        1344.2,
+        720.8,
+        1422.1,
+        1106.5
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "32",
+      "bbox": [
+        1405.2,
+        724.7,
+        1480.5,
+        1077.9
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "33",
+      "bbox": [
+        1463.0,
+        725.0,
+        1561.0,
+        1150.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "34",
+      "bbox": [
+        1536.0,
+        753.0,
+        1639.0,
+        1134.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "35",
+      "bbox": [
+        1600.0,
+        762.0,
+        1722.0,
+        1099.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "36",
+      "bbox": [
+        1667.0,
+        723.0,
+        1904.0,
+        1079.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "37",
+      "bbox": [
+        1806.0,
+        696.0,
+        2043.0,
+        1004.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "38",
+      "bbox": [
+        1952.0,
+        693.0,
+        2129.0,
+        963.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "41",
+      "bbox": [
+        1288.3,
+        723.4,
+        1350.6,
+        1110.4
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "47",
+      "bbox": [
+        675.0,
+        708.0,
+        918.0,
+        1008.0
+      ],
+      "confidence": 1.0
+    },
+    {
+      "tooth_id": "48",
+      "bbox": [
+        542.0,
+        698.0,
+        762.0,
+        969.0
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L11",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1405.2,
+        724.7,
+        1480.5,
+        1077.9
+      ],
+      "confidence": 1.0,
+      "tooth_id": "32",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    },
+    {
+      "lesion_id": "L12",
+      "category": "periapical_radiolucency",
+      "bbox": [
+        1344.2,
+        720.8,
+        1422.1,
+        1106.5
+      ],
+      "confidence": 1.0,
+      "tooth_id": "31",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 1.0
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 0.0,
+    "inference": 0.0,
+    "postprocess": 0.02,
+    "total": 0.0
+  }
+}

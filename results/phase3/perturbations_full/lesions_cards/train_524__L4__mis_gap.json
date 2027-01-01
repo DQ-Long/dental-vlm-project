@@ -1,0 +1,39 @@
+{
+  "schema_version": "card_v1",
+  "image_id": "train_524",
+  "lesion_id": "L4",
+  "tooth_fdi": "47",
+  "tooth_name": "右下第二磨牙",
+  "lesion_category": "periapical_radiolucency",
+  "lesion_category_cn": "根尖周透射影",
+  "confidence": 1.0,
+  "confidence_str": "1.00",
+  "position_relative": "apical",
+  "position_relative_cn": "根尖区",
+  "position_source": "category_prior",
+  "center_rel_y": 0.5,
+  "center_rel_x": 0.5,
+  "size_px": [
+    151,
+    324
+  ],
+  "size_ratio": [
+    1.0,
+    1.0
+  ],
+  "size_level": "large",
+  "size_level_cn": "大",
+  "size_desc": "约 151×324 像素，占牙位框宽 100%、高 100%（大）",
+  "tooth_bbox": [
+    1037.0,
+    851.0,
+    1188.0,
+    1175.0
+  ],
+  "lesion_bbox": [
+    1037.0,
+    851.0,
+    1188.0,
+    1175.0
+  ]
+}

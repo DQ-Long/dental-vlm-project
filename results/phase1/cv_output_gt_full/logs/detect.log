@@ -1,0 +1,7 @@
+[20:05:22] INFO detect: data_root=F:\dental-vlm-project\data format=coco backend=gt
+[20:05:22] WARNING detect: 标注解析异常 1 条（已写入 results\phase1\cv_output_gt_full\logs\detect_errors.jsonl）
+[20:05:22] ERROR detect: 没有任何可用样本，退出
+[20:05:30] INFO detect: data_root=data\dentex format=coco backend=gt
+[20:05:30] WARNING detect: 标注解析异常 219 条（已写入 results\phase1\cv_output_gt_full\logs\detect_errors.jsonl）
+[20:05:30] INFO detect: 待处理 678 张（数据集共 678 张）
+[20:05:30] INFO detect: 完成 678 张 | 牙位框 3456 病灶框 3675 (assigned 3663 / uncertain 12) | 单图均值 0.01ms | JSON 不合规 0 张

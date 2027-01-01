@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-01T22:15:43+0800",
+  "run_at": "2026-12-01T22:15:09+0800",
+  "backend": "gt",
+  "n_images": 30,
+  "n_rows": 10890,
+  "env": {
+    "python": "3.13.15",
+    "torch": "2.9.0+cu128",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "arch_list": [
+      "sm_70",
+      "sm_75",
+      "sm_80",
+      "sm_86",
+      "sm_90",
+      "sm_100",
+      "sm_120"
+    ],
+    "ultralytics": "8.3.253",
+    "opencv": "4.10.0",
+    "yolo_smoke": "yolov8x.pt @ imgsz 1024 (cuda:0) -> 32.74 ms/图 × 20 张，峰值显存 0.28 GB，未知类别 5 种",
+    "yolo_smoke_detail": {
+      "weights": "weights\\yolov8x.pt",
+      "imgsz": 1024,
+      "device": "cuda:0",
+      "mean_total_ms": 32.74,
+      "gpu_peak_alloc_gb": 0.28,
+      "unknown_yolo_classes": {
+        "refrigerator": 32,
+        "tv": 14,
+        "stop sign": 8,
+        "person": 2,
+        "airplane": 1
+      },
+      "vram": {
+        "total_gb": 7.96,
+        "capability": "12.0"
+      }
+    }
+  },
+  "monitors": {
+    "m1": {
+      "pass": true,
+      "checked": 20,
+      "population": 30,
+      "invalid": 0,
+      "schema_errors": [],
+      "schema_file_in_sync": true,
+      "cards": {
+        "cards": 368,
+        "text_files": 30,
+        "json_files": 30,
+        "mismatch": 0,
+        "mismatch_samples": [],
+        "confidence_format_violations": 0,
+        "pass": true
+      }
+    },
+    "m2": {
+      "rows": 10890,
+      "counts": {
+        "mislabel": 586,
+        "scale": 1840,
+        "translate": 8464
+      },
+      "required_fields_checked": 152460,
+      "empty_required": 0,
+      "duplicate_perturb_id": 0,
+      "iou_recomputed": 10890,
+      "iou_mismatch": 0,
+      "cross_recomputed": 3048,
+      "cross_mismatch": 0,
+      "cross_rule_violations": 0,
+      "bad_enum": 0,
+      "types_missing": [],
+      "images_without_samples": 3,
+      "fatal": 0,
+      "samples": {
+        "images_without_samples": [
+          {
+            "image_id": "train_323",
+            "missing": [
+              "mislabel"
+            ]
+          },
+          {
+            "image_id": "train_324",
+            "missing": [
+              "mislabel"
+            ]
+          },
+          {
+            "image_id": "train_395",
+            "missing": [
+              "mislabel"
+            ]
+          }
+        ]
+      },
+      "pass": true,
+      "cross_probe": {
+        "n_probes": 289,
+        "n_with_neighbor_and_direction": 289,
+        "n_crossed_within_max_pct": 289,
+        "n_never_crossed": 0,
+        "n_matched": 289,
+        "match_rate": 1.0,
+        "reproducible_rate": 1.0,
+        "step_pct": 0.5,
+        "max_pct": 200.0,
+        "median_delta_pct": 0.241,
+        "min_required_pct": 14.0,
+        "median_required_pct": 35.0,
+        "rows_below_20pct": 6
+      }
+    },
+    "m3": {
+      "detect_plus_perturb_ms_per_image": 208.61,
+      "budget_ms": 500.0,
+      "within_budget": true,
+      "total_wall_s": 8.059,
+      "budget_total_s": 60.0,
+      "total_within_budget": true,
+      "phase_wall_s": {
+        "detect_s": 0.204,
+        "cards_s": 0.093,
+        "perturb_s": 6.258
+      },
+      "pass": true
+    },
+    "m4": {
+      "verdict": "pass",
+      "verdict_cn": "达标：可生成足够的跨界/非跨界对照样本",
+      "cross_share": 0.003,
+      "pairs": null,
+      "success_rate": 1.0,
+      "threshold": 0.6,
+      "meets_threshold": true,
+      "pass": true,
+      "degradation_advice": []
+    },
+    "m5": {
+      "fingerprint": "0df083156a662d7ca682ea4541a84420fe2ed8fb0c1fe946ad3de91d8712445b",
+      "compared_with_previous": true,
+      "identical": true,
+      "n_files_hashed": 65,
+      "requirements_txt": true,
+      "note": "fingerprint 对 JSON 的 timing_ms 做了归零归一化（实测耗时不可复现）",
+      "pass": true
+    }
+  },
+  "hard_ok": true,
+  "all_ok": true
+}

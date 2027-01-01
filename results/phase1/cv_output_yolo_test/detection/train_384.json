@@ -1,0 +1,116 @@
+{
+  "schema_version": "v1",
+  "image_id": "train_384",
+  "image_path": "data/dentex/images/train_384.png",
+  "image_size": {
+    "width": 2872,
+    "height": 1504
+  },
+  "detector": {
+    "backend": "yolo",
+    "weights": "models/runs/dentex_yolov8n/weights/best.pt",
+    "imgsz": 1024,
+    "conf": 0.25,
+    "iou": 0.7
+  },
+  "teeth": [
+    {
+      "tooth_id": "35",
+      "bbox": [
+        1730.5,
+        785.3,
+        1853.9,
+        1130.3
+      ],
+      "confidence": 0.3738
+    },
+    {
+      "tooth_id": "36",
+      "bbox": [
+        967.6,
+        771.3,
+        1194.8,
+        1102.2
+      ],
+      "confidence": 0.6494
+    },
+    {
+      "tooth_id": "46",
+      "bbox": [
+        959.2,
+        771.3,
+        1197.6,
+        1107.9
+      ],
+      "confidence": 0.2681
+    }
+  ],
+  "lesions": [
+    {
+      "lesion_id": "L1",
+      "category": "caries",
+      "bbox": [
+        971.8,
+        769.2,
+        1196.2,
+        1105.7
+      ],
+      "confidence": 0.3923,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9938
+    },
+    {
+      "lesion_id": "L2",
+      "category": "caries",
+      "bbox": [
+        1733.3,
+        792.3,
+        1856.7,
+        1120.5
+      ],
+      "confidence": 0.3345,
+      "tooth_id": "35",
+      "pairing_status": "assigned",
+      "distance_px": 0.0,
+      "overlap_ratio": 0.9773
+    },
+    {
+      "lesion_id": "L3",
+      "category": "caries",
+      "bbox": [
+        788.1,
+        771.3,
+        1057.4,
+        1089.6
+      ],
+      "confidence": 0.3208,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 36.46,
+      "overlap_ratio": 0.3646
+    },
+    {
+      "lesion_id": "L4",
+      "category": "caries",
+      "bbox": [
+        1811.8,
+        771.3,
+        2053.0,
+        1110.7
+      ],
+      "confidence": 0.2554,
+      "tooth_id": null,
+      "pairing_status": "uncertain",
+      "distance_px": 78.53,
+      "overlap_ratio": 0.1672
+    }
+  ],
+  "timing_ms": {
+    "preprocess": 70.83,
+    "inference": 47.22,
+    "postprocess": 0.54,
+    "total": 0.0
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_555_L4_translate_03",
+  "source_image_id": "train_555",
+  "lesion_id": "L4",
+  "lesion_category": "impacted_tooth",
+  "perturb_type": "translate",
+  "perturb_param": 3,
+  "bbox_original": [
+    1892.3,
+    349.1,
+    2141.0,
+    613.2
+  ],
+  "bbox_perturbed": [
+    1966.91,
+    349.1,
+    2215.61,
+    613.2
+  ],
+  "iou_before_after": 0.538462,
+  "center_offset_px": 74.61,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "28",
+  "perturbed_tooth": "28",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "horizontal",
+    "offset_pct": 30.0,
+    "dx": 74.61
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": 1,
+  "mislabel_type": null,
+  "image_width": 2828,
+  "image_height": 1316,
+  "run_seed": 42
+}

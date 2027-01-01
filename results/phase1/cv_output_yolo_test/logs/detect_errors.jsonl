@@ -1,0 +1,536 @@
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_14", "annotation_id": 461}
+{"stage": "load", "reason": "牙位重复标注 14", "image_id": "train_141", "annotation_id": 491}
+{"stage": "load", "reason": "牙位重复标注 33", "image_id": "train_145", "annotation_id": 533}
+{"stage": "load", "reason": "牙位重复标注 34", "image_id": "train_159", "annotation_id": 711}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_177", "annotation_id": 893}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_187", "annotation_id": 1013}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_197", "annotation_id": 1175}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_212", "annotation_id": 1305}
+{"stage": "load", "reason": "牙位重复标注 25", "image_id": "train_243", "annotation_id": 1571}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_250", "annotation_id": 1645}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_261", "annotation_id": 1805}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_267", "annotation_id": 1887}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_267", "annotation_id": 1889}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_272", "annotation_id": 1955}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_273", "annotation_id": 2009}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_273", "annotation_id": 2015}
+{"stage": "load", "reason": "牙位重复标注 15", "image_id": "train_280", "annotation_id": 2091}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_281", "annotation_id": 2115}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_294", "annotation_id": 2273}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_294", "annotation_id": 2277}
+{"stage": "load", "reason": "牙位重复标注 48", "image_id": "train_343", "annotation_id": 2805}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_343", "annotation_id": 2807}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_343", "annotation_id": 2809}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_350", "annotation_id": 2875}
+{"stage": "load", "reason": "牙位重复标注 43", "image_id": "train_377", "annotation_id": 3167}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_387", "annotation_id": 3267}
+{"stage": "load", "reason": "牙位重复标注 48", "image_id": "train_39", "annotation_id": 3285}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_397", "annotation_id": 3377}
+{"stage": "load", "reason": "牙位重复标注 35", "image_id": "train_406", "annotation_id": 3463}
+{"stage": "load", "reason": "牙位重复标注 15", "image_id": "train_41", "annotation_id": 3499}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_433", "annotation_id": 3741}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_440", "annotation_id": 3781}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_451", "annotation_id": 3897}
+{"stage": "load", "reason": "牙位重复标注 28", "image_id": "train_451", "annotation_id": 3899}
+{"stage": "load", "reason": "牙位重复标注 35", "image_id": "train_452", "annotation_id": 3903}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_467", "annotation_id": 4097}
+{"stage": "load", "reason": "牙位重复标注 48", "image_id": "train_481", "annotation_id": 4303}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_481", "annotation_id": 4305}
+{"stage": "load", "reason": "牙位重复标注 25", "image_id": "train_485", "annotation_id": 4343}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_496", "annotation_id": 4453}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_503", "annotation_id": 4543}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_523", "annotation_id": 4741}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_534", "annotation_id": 4879}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_541", "annotation_id": 4979}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_557", "annotation_id": 5193}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_557", "annotation_id": 5195}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_572", "annotation_id": 5349}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_572", "annotation_id": 5355}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_581", "annotation_id": 5439}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_582", "annotation_id": 5459}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_583", "annotation_id": 5465}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_59", "annotation_id": 5549}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_592", "annotation_id": 5575}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_605", "annotation_id": 5677}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_607", "annotation_id": 5689}
+{"stage": "load", "reason": "牙位重复标注 35", "image_id": "train_621", "annotation_id": 5813}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_625", "annotation_id": 5859}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_639", "annotation_id": 6003}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_640", "annotation_id": 6017}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_644", "annotation_id": 6063}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_66", "annotation_id": 6219}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_663", "annotation_id": 6263}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_67", "annotation_id": 6313}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_67", "annotation_id": 6317}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_67", "annotation_id": 6321}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_689", "annotation_id": 6553}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_691", "annotation_id": 6577}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_696", "annotation_id": 6647}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_82", "annotation_id": 6857}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_85", "annotation_id": 6899}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_94", "annotation_id": 6983}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_97", "annotation_id": 7029}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_98", "annotation_id": 7049}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_162", "annotation_id": 1}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_162", "annotation_id": 3}
+{"stage": "load", "reason": "牙位重复标注 18", "image_id": "train_191", "annotation_id": 5}
+{"stage": "load", "reason": "牙位重复标注 48", "image_id": "train_191", "annotation_id": 7}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_191", "annotation_id": 9}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_191", "annotation_id": 11}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_191", "annotation_id": 13}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_191", "annotation_id": 15}
+{"stage": "load", "reason": "牙位重复标注 28", "image_id": "train_191", "annotation_id": 17}
+{"stage": "load", "reason": "牙位重复标注 43", "image_id": "train_191", "annotation_id": 19}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_191", "annotation_id": 21}
+{"stage": "load", "reason": "牙位重复标注 48", "image_id": "train_240", "annotation_id": 23}
+{"stage": "load", "reason": "牙位重复标注 18", "image_id": "train_240", "annotation_id": 25}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_240", "annotation_id": 27}
+{"stage": "load", "reason": "牙位重复标注 28", "image_id": "train_240", "annotation_id": 29}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_240", "annotation_id": 31}
+{"stage": "load", "reason": "牙位重复标注 16", "image_id": "train_281", "annotation_id": 33}
+{"stage": "load", "reason": "牙位重复标注 18", "image_id": "train_281", "annotation_id": 35}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_281", "annotation_id": 37}
+{"stage": "load", "reason": "牙位重复标注 28", "image_id": "train_281", "annotation_id": 39}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_281", "annotation_id": 41}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_281", "annotation_id": 43}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_281", "annotation_id": 45}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_281", "annotation_id": 47}
+{"stage": "load", "reason": "牙位重复标注 16", "image_id": "train_294", "annotation_id": 49}
+{"stage": "load", "reason": "牙位重复标注 18", "image_id": "train_294", "annotation_id": 51}
+{"stage": "load", "reason": "牙位重复标注 24", "image_id": "train_294", "annotation_id": 53}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_294", "annotation_id": 55}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_294", "annotation_id": 57}
+{"stage": "load", "reason": "牙位重复标注 34", "image_id": "train_294", "annotation_id": 59}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_294", "annotation_id": 61}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_294", "annotation_id": 63}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_294", "annotation_id": 65}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_294", "annotation_id": 67}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_324", "annotation_id": 69}
+{"stage": "load", "reason": "牙位重复标注 33", "image_id": "train_420", "annotation_id": 71}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_420", "annotation_id": 73}
+{"stage": "load", "reason": "牙位重复标注 13", "image_id": "train_420", "annotation_id": 75}
+{"stage": "load", "reason": "牙位重复标注 14", "image_id": "train_420", "annotation_id": 77}
+{"stage": "load", "reason": "牙位重复标注 12", "image_id": "train_420", "annotation_id": 79}
+{"stage": "load", "reason": "牙位重复标注 11", "image_id": "train_420", "annotation_id": 81}
+{"stage": "load", "reason": "牙位重复标注 21", "image_id": "train_420", "annotation_id": 83}
+{"stage": "load", "reason": "牙位重复标注 23", "image_id": "train_420", "annotation_id": 85}
+{"stage": "load", "reason": "牙位重复标注 25", "image_id": "train_420", "annotation_id": 87}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_420", "annotation_id": 89}
+{"stage": "load", "reason": "牙位重复标注 48", "image_id": "train_420", "annotation_id": 91}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_467", "annotation_id": 93}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_467", "annotation_id": 95}
+{"stage": "load", "reason": "牙位重复标注 34", "image_id": "train_467", "annotation_id": 97}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_467", "annotation_id": 99}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_467", "annotation_id": 101}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_467", "annotation_id": 103}
+{"stage": "load", "reason": "牙位重复标注 25", "image_id": "train_467", "annotation_id": 105}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_467", "annotation_id": 107}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_474", "annotation_id": 109}
+{"stage": "load", "reason": "牙位重复标注 16", "image_id": "train_474", "annotation_id": 111}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_474", "annotation_id": 113}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_474", "annotation_id": 115}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_474", "annotation_id": 117}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_474", "annotation_id": 119}
+{"stage": "load", "reason": "牙位重复标注 28", "image_id": "train_474", "annotation_id": 121}
+{"stage": "load", "reason": "牙位重复标注 18", "image_id": "train_550", "annotation_id": 123}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_550", "annotation_id": 125}
+{"stage": "load", "reason": "牙位重复标注 34", "image_id": "train_550", "annotation_id": 127}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_550", "annotation_id": 129}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_550", "annotation_id": 131}
+{"stage": "load", "reason": "牙位重复标注 27", "image_id": "train_550", "annotation_id": 133}
+{"stage": "load", "reason": "牙位重复标注 22", "image_id": "train_576", "annotation_id": 135}
+{"stage": "load", "reason": "牙位重复标注 16", "image_id": "train_576", "annotation_id": 137}
+{"stage": "load", "reason": "牙位重复标注 41", "image_id": "train_576", "annotation_id": 139}
+{"stage": "load", "reason": "牙位重复标注 18", "image_id": "train_581", "annotation_id": 141}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_581", "annotation_id": 143}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_581", "annotation_id": 145}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_581", "annotation_id": 147}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_581", "annotation_id": 149}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_581", "annotation_id": 151}
+{"stage": "load", "reason": "牙位重复标注 16", "image_id": "train_663", "annotation_id": 153}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_663", "annotation_id": 155}
+{"stage": "load", "reason": "牙位重复标注 24", "image_id": "train_663", "annotation_id": 157}
+{"stage": "load", "reason": "牙位重复标注 25", "image_id": "train_663", "annotation_id": 159}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_663", "annotation_id": 161}
+{"stage": "load", "reason": "牙位重复标注 27", "image_id": "train_663", "annotation_id": 163}
+{"stage": "load", "reason": "牙位重复标注 28", "image_id": "train_663", "annotation_id": 165}
+{"stage": "load", "reason": "牙位重复标注 31", "image_id": "train_663", "annotation_id": 167}
+{"stage": "load", "reason": "牙位重复标注 34", "image_id": "train_663", "annotation_id": 169}
+{"stage": "load", "reason": "牙位重复标注 35", "image_id": "train_663", "annotation_id": 171}
+{"stage": "load", "reason": "牙位重复标注 43", "image_id": "train_663", "annotation_id": 173}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_663", "annotation_id": 175}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_663", "annotation_id": 177}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_663", "annotation_id": 179}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_663", "annotation_id": 181}
+{"stage": "load", "reason": "牙位重复标注 48", "image_id": "train_673", "annotation_id": 183}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_673", "annotation_id": 185}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_673", "annotation_id": 187}
+{"stage": "load", "reason": "牙位重复标注 33", "image_id": "train_673", "annotation_id": 189}
+{"stage": "load", "reason": "牙位重复标注 34", "image_id": "train_673", "annotation_id": 191}
+{"stage": "load", "reason": "牙位重复标注 35", "image_id": "train_673", "annotation_id": 193}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_673", "annotation_id": 195}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_673", "annotation_id": 197}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_673", "annotation_id": 199}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_673", "annotation_id": 201}
+{"stage": "load", "reason": "牙位重复标注 32", "image_id": "train_673", "annotation_id": 203}
+{"stage": "load", "reason": "牙位重复标注 31", "image_id": "train_673", "annotation_id": 205}
+{"stage": "load", "reason": "牙位重复标注 41", "image_id": "train_673", "annotation_id": 207}
+{"stage": "load", "reason": "牙位重复标注 35", "image_id": "train_689", "annotation_id": 209}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_689", "annotation_id": 211}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_689", "annotation_id": 213}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_689", "annotation_id": 215}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_696", "annotation_id": 217}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_696", "annotation_id": 219}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_696", "annotation_id": 221}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_696", "annotation_id": 223}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_696", "annotation_id": 225}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_696", "annotation_id": 227}
+{"stage": "load", "reason": "牙位重复标注 22", "image_id": "train_696", "annotation_id": 229}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_696", "annotation_id": 231}
+{"stage": "load", "reason": "牙位重复标注 35", "image_id": "train_696", "annotation_id": 233}
+{"stage": "load", "reason": "牙位重复标注 36", "image_id": "train_696", "annotation_id": 235}
+{"stage": "load", "reason": "牙位重复标注 48", "image_id": "train_82", "annotation_id": 237}
+{"stage": "load", "reason": "牙位重复标注 38", "image_id": "train_82", "annotation_id": 239}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_82", "annotation_id": 241}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_82", "annotation_id": 243}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_82", "annotation_id": 245}
+{"stage": "load", "reason": "牙位重复标注 28", "image_id": "train_82", "annotation_id": 247}
+{"stage": "load", "reason": "牙位重复标注 27", "image_id": "train_82", "annotation_id": 249}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_82", "annotation_id": 251}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_94", "annotation_id": 253}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_94", "annotation_id": 255}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_94", "annotation_id": 257}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_94", "annotation_id": 259}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_94", "annotation_id": 261}
+{"stage": "load", "reason": "牙位重复标注 27", "image_id": "train_94", "annotation_id": 263}
+{"stage": "load", "reason": "牙位重复标注 47", "image_id": "train_95", "annotation_id": 265}
+{"stage": "load", "reason": "牙位重复标注 46", "image_id": "train_95", "annotation_id": 267}
+{"stage": "load", "reason": "牙位重复标注 45", "image_id": "train_95", "annotation_id": 269}
+{"stage": "load", "reason": "牙位重复标注 44", "image_id": "train_95", "annotation_id": 271}
+{"stage": "load", "reason": "牙位重复标注 34", "image_id": "train_95", "annotation_id": 273}
+{"stage": "load", "reason": "牙位重复标注 37", "image_id": "train_95", "annotation_id": 275}
+{"stage": "load", "reason": "牙位重复标注 18", "image_id": "train_95", "annotation_id": 277}
+{"stage": "load", "reason": "牙位重复标注 17", "image_id": "train_95", "annotation_id": 279}
+{"stage": "load", "reason": "牙位重复标注 22", "image_id": "train_95", "annotation_id": 281}
+{"stage": "load", "reason": "牙位重复标注 25", "image_id": "train_95", "annotation_id": 283}
+{"stage": "load", "reason": "牙位重复标注 26", "image_id": "train_95", "annotation_id": 285}
+{"stage": "load", "reason": "牙位重复标注 35", "image_id": "train_95", "annotation_id": 287}
+{"stage": "load", "reason": "牙位重复标注 28", "image_id": "train_95", "annotation_id": 289}
+{"stage": "load", "reason": "牙位重复标注 27", "image_id": "train_95", "annotation_id": 291}
+{"stage": "select", "reason": "白名单 image_id 不存在", "image_id": "train_677"}
+{"stage": "select", "reason": "白名单 image_id 不存在", "image_id": "train_538"}
+{"stage": "select", "reason": "白名单 image_id 不存在", "image_id": "train_123"}
+{"stage": "select", "reason": "白名单 image_id 不存在", "image_id": "train_611"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.963467, margin=0.011155）", "image_id": "train_57", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.138797, margin=0.11949）", "image_id": "train_57", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.11561, margin=0.006941）", "image_id": "train_57", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.483645, margin=0.020812）", "image_id": "train_57", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.996648, margin=0.020802）", "image_id": "train_21", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.993662, margin=0.006035）", "image_id": "train_511", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.07358, margin=0.006235）", "image_id": "train_511", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.438336, margin=0.023537）", "image_id": "train_511", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.089761, margin=0.089761）", "image_id": "train_511", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.54931, margin=0.54931）", "image_id": "train_511", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_312", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_312", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_312", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.995946, margin=0.004768）", "image_id": "train_311", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.086555, margin=0.003059）", "image_id": "train_311", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_311", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.985833, margin=0.006974）", "image_id": "train_311", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.184538, margin=0.184538）", "image_id": "train_297", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.099267, margin=0.099267）", "image_id": "train_297", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.065147, margin=0.065147）", "image_id": "train_297", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.023095, margin=0.023095）", "image_id": "train_297", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.033076, margin=0.000467）", "image_id": "train_126", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.996053, margin=0.001138）", "image_id": "train_126", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.045117, margin=0.001056）", "image_id": "train_126", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.997479, margin=0.005042）", "image_id": "train_126", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_697", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.243786, margin=0.243786）", "image_id": "train_659", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.95, margin=0.01184）", "image_id": "train_659", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_271", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_271", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_235", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_402", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_388", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.06951, margin=0.06951）", "image_id": "train_388", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.039961, margin=0.039961）", "image_id": "train_388", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_388", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_549", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_549", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_549", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.093837, margin=0.038539）", "image_id": "train_504", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.310461, margin=0.195004）", "image_id": "train_504", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.302961, margin=0.187608）", "image_id": "train_504", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.064292, margin=0.032489）", "image_id": "train_504", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.321803, margin=0.202493）", "image_id": "train_504", "lesion_id": "L10", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.163251, margin=0.163251）", "image_id": "train_504", "lesion_id": "L11", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.99625, margin=0.009938）", "image_id": "train_384", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.513339, margin=0.043884）", "image_id": "train_384", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.212353, margin=0.212353）", "image_id": "train_384", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.004099）", "image_id": "train_115", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_115", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_120", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_120", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.01）", "image_id": "train_636", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_636", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.070187, margin=0.000841）", "image_id": "train_636", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.286287, margin=0.172301）", "image_id": "train_636", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_310", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.186372, margin=0.186372）", "image_id": "train_237", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_24", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.185065, margin=0.085106）", "image_id": "train_684", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_230", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.137861, margin=0.110068）", "image_id": "train_208", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_208", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.993878, margin=0.006921）", "image_id": "train_137", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.254774, margin=0.015885）", "image_id": "train_137", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.247513, margin=0.011074）", "image_id": "train_137", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.215854, margin=0.007912）", "image_id": "train_137", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_137", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.977284, margin=0.011082）", "image_id": "train_19", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_361", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.021263, margin=0.021263）", "image_id": "train_361", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.329126, margin=0.001447）", "image_id": "train_147", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.069795, margin=0.069795）", "image_id": "train_147", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.024348, margin=0.000629）", "image_id": "train_147", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.208833, margin=0.208833）", "image_id": "train_147", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.994718, margin=0.0）", "image_id": "train_147", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_196", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_196", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_196", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_196", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.634931, margin=0.114236）", "image_id": "train_425", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.06951, margin=0.06951）", "image_id": "train_425", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_672", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.117333, margin=0.117333）", "image_id": "train_672", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_254", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_254", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_254", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_254", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_254", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_350", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_350", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.416068, margin=0.416068）", "image_id": "train_700", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.280694, margin=0.280694）", "image_id": "train_700", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.098089, margin=0.098089）", "image_id": "train_700", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_73", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_73", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_73", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.99781, margin=0.002866）", "image_id": "train_242", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.423372, margin=0.356192）", "image_id": "train_242", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.406415, margin=0.003526）", "image_id": "train_242", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.459868, margin=0.351241）", "image_id": "train_242", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.116581, margin=0.116581）", "image_id": "train_242", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.429254, margin=0.362893）", "image_id": "train_242", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.516711, margin=0.448596）", "image_id": "train_242", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.974822, margin=0.005894）", "image_id": "train_80", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.98421, margin=0.015789）", "image_id": "train_80", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.984615, margin=0.0）", "image_id": "train_491", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.069239, margin=0.069239）", "image_id": "train_644", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_644", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.275651, margin=0.275651）", "image_id": "train_644", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.121849, margin=0.121849）", "image_id": "train_644", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_644", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_302", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.469524, margin=0.40548）", "image_id": "train_171", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.139146, margin=0.038628）", "image_id": "train_171", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.483692, margin=0.420198）", "image_id": "train_171", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.118487, margin=0.118487）", "image_id": "train_171", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.603454, margin=0.008676）", "image_id": "train_522", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.159151, margin=0.159151）", "image_id": "train_687", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.50516, margin=0.50516）", "image_id": "train_687", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.066926, margin=0.066926）", "image_id": "train_373", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.002113）", "image_id": "train_458", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.005348）", "image_id": "train_458", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.005941）", "image_id": "train_458", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.990258, margin=0.012558）", "image_id": "train_148", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.046295, margin=0.025656）", "image_id": "train_148", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.986723, margin=0.007308）", "image_id": "train_148", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.492811, margin=0.012997）", "image_id": "train_148", "lesion_id": "L10", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.401805, margin=0.326767）", "image_id": "train_148", "lesion_id": "L11", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.116961, margin=0.051634）", "image_id": "train_148", "lesion_id": "L13", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.633511, margin=0.016162）", "image_id": "train_266", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.936765, margin=0.0）", "image_id": "train_266", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.105893, margin=0.105893）", "image_id": "train_266", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.059168, margin=0.033009）", "image_id": "train_150", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.393023, margin=0.393023）", "image_id": "train_378", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.439896, margin=0.373017）", "image_id": "train_543", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.994392, margin=0.015571）", "image_id": "train_543", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.113287, margin=0.079805）", "image_id": "train_543", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.082545, margin=0.003466）", "image_id": "train_321", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.00283）", "image_id": "train_321", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.988461, margin=0.013254）", "image_id": "train_321", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.327098, margin=0.024613）", "image_id": "train_321", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.72123, margin=0.102885）", "image_id": "train_321", "lesion_id": "L10", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.486717, margin=0.423053）", "image_id": "train_321", "lesion_id": "L11", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.442001, margin=0.011991）", "image_id": "train_321", "lesion_id": "L12", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.0）", "image_id": "train_362", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_362", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.985388, margin=0.012228）", "image_id": "train_362", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.986667, margin=0.0）", "image_id": "train_362", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_362", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.974193, margin=0.010526）", "image_id": "train_362", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.03034, margin=0.000979）", "image_id": "train_362", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_362", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_362", "lesion_id": "L10", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.527433, margin=0.013675）", "image_id": "train_362", "lesion_id": "L11", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.026321, margin=0.001131）", "image_id": "train_362", "lesion_id": "L12", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.427843, margin=0.002449）", "image_id": "train_362", "lesion_id": "L13", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.063892, margin=0.001318）", "image_id": "train_362", "lesion_id": "L14", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.0）", "image_id": "train_499", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.992388, margin=0.003762）", "image_id": "train_499", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.229636, margin=0.120511）", "image_id": "train_499", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.475173, margin=0.012702）", "image_id": "train_499", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.023412, margin=0.001455）", "image_id": "train_284", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.005632）", "image_id": "train_284", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_284", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.028567）", "image_id": "train_284", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.134443, margin=0.134443）", "image_id": "train_284", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.9975, margin=0.027986）", "image_id": "train_284", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.521858, margin=0.46933）", "image_id": "train_284", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.369473, margin=0.050178）", "image_id": "train_284", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.137071, margin=0.137071）", "image_id": "train_284", "lesion_id": "L10", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.991667, margin=0.024401）", "image_id": "train_284", "lesion_id": "L11", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.007693）", "image_id": "train_555", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.052432, margin=0.052432）", "image_id": "train_555", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.050448, margin=0.000372）", "image_id": "train_555", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_555", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.977808, margin=0.010334）", "image_id": "train_550", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.118049, margin=0.006737）", "image_id": "train_550", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.027462, margin=0.027462）", "image_id": "train_550", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.024075, margin=0.024075）", "image_id": "train_550", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.151515, margin=0.151515）", "image_id": "train_550", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.69815, margin=0.03069）", "image_id": "train_550", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_550", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_550", "lesion_id": "L10", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.989307, margin=0.001307）", "image_id": "train_550", "lesion_id": "L11", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.993548, margin=0.064516）", "image_id": "train_191", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.156999, margin=0.0）", "image_id": "train_191", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.034341, margin=0.004433）", "image_id": "train_191", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.0）", "image_id": "train_191", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.367921, margin=0.042438）", "image_id": "train_191", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.152766, margin=0.005908）", "image_id": "train_191", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.055481, margin=0.006688）", "image_id": "train_191", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.067802, margin=0.022702）", "image_id": "train_191", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.096709, margin=0.096709）", "image_id": "train_82", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.043487, margin=0.043487）", "image_id": "train_82", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.105439, margin=0.105439）", "image_id": "train_82", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_581", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.985106, margin=0.014184）", "image_id": "train_474", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.105813, margin=0.077824）", "image_id": "train_474", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.984842, margin=0.003789）", "image_id": "train_95", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_95", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_95", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.486644, margin=0.013947）", "image_id": "train_95", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.088287, margin=0.055054）", "image_id": "train_95", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.152014, margin=0.092941）", "image_id": "train_663", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.121597, margin=0.121597）", "image_id": "train_663", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.177935, margin=0.177935）", "image_id": "train_663", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.006818）", "image_id": "train_294", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.360174, margin=0.121347）", "image_id": "train_294", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.365004, margin=0.127653）", "image_id": "train_294", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_696", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.138924, margin=0.138924）", "image_id": "train_696", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.470047, margin=0.443914）", "image_id": "train_420", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_420", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_420", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.995385, margin=0.007939）", "image_id": "train_54", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_54", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_54", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.42565, margin=0.387496）", "image_id": "train_345", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.993306, margin=0.016795）", "image_id": "train_105", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.036267, margin=0.005364）", "image_id": "train_105", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.044179, margin=0.006296）", "image_id": "train_105", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.072419, margin=0.007898）", "image_id": "train_105", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.079866, margin=0.003247）", "image_id": "train_105", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.507815, margin=0.42286）", "image_id": "train_105", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.076103, margin=0.076103）", "image_id": "train_86", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.400672, margin=0.400672）", "image_id": "train_86", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.085032, margin=0.085032）", "image_id": "train_86", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.307428, margin=0.136953）", "image_id": "train_86", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_598", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.038496, margin=0.012648）", "image_id": "train_598", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_283", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.988889, margin=0.012037）", "image_id": "train_283", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_283", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_283", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.155755, margin=0.155755）", "image_id": "train_528", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.994137, margin=0.003909）", "image_id": "train_528", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.470299, margin=0.004706）", "image_id": "train_661", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.021622）", "image_id": "train_661", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.288163, margin=0.288163）", "image_id": "train_661", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.050655, margin=0.001971）", "image_id": "train_661", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_661", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.16052, margin=0.006681）", "image_id": "train_79", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.047952, margin=0.002297）", "image_id": "train_79", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.973214, margin=0.011666）", "image_id": "train_79", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.52185, margin=0.468555）", "image_id": "train_79", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.645774, margin=0.021029）", "image_id": "train_79", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.987692, margin=0.001883）", "image_id": "train_231", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.060047, margin=0.035985）", "image_id": "train_231", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_231", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.690884, margin=0.03873）", "image_id": "train_231", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.081999, margin=0.081999）", "image_id": "train_372", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.089849, margin=0.089849）", "image_id": "train_372", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.344432, margin=0.344432）", "image_id": "train_591", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.028648, margin=0.028648）", "image_id": "train_591", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.322468, margin=0.322468）", "image_id": "train_591", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.060706, margin=0.023106）", "image_id": "train_591", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_591", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.993731, margin=0.026345）", "image_id": "train_90", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.996046, margin=0.005282）", "image_id": "train_90", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.056498, margin=0.001414）", "image_id": "train_90", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.054765, margin=0.054765）", "image_id": "train_90", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.976692, margin=0.007677）", "image_id": "train_90", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.711055, margin=0.023262）", "image_id": "train_90", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.669206, margin=0.004029）", "image_id": "train_90", "lesion_id": "L9", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.275232, margin=0.022938）", "image_id": "train_90", "lesion_id": "L10", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.44004, margin=0.44004）", "image_id": "train_90", "lesion_id": "L11", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_505", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.989655, margin=0.016687）", "image_id": "train_505", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_505", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.998281, margin=0.002629）", "image_id": "train_560", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.993506, margin=0.011039）", "image_id": "train_560", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_560", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.373684, margin=0.002315）", "image_id": "train_560", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.389658, margin=0.007403）", "image_id": "train_560", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.074783, margin=0.004268）", "image_id": "train_560", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.989474, margin=0.004335）", "image_id": "train_157", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.983158, margin=0.010526）", "image_id": "train_157", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_157", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_673", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.655169, margin=0.023922）", "image_id": "train_673", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=1.0, margin=0.023125）", "image_id": "train_673", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_673", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_673", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.067136, margin=0.00612）", "image_id": "train_281", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.997059, margin=0.001345）", "image_id": "train_281", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.960612, margin=0.007507）", "image_id": "train_281", "lesion_id": "L7", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.959669, margin=0.001362）", "image_id": "train_281", "lesion_id": "L8", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_94", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_94", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_467", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_467", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_467", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_467", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.411451, margin=0.411451）", "image_id": "train_467", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_576", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_576", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.978897, margin=0.003513）", "image_id": "train_227", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.570642, margin=0.008362）", "image_id": "train_227", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_227", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.960666, margin=0.006444）", "image_id": "train_45", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.210492, margin=0.018221）", "image_id": "train_45", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.0, margin=0.0）", "image_id": "train_45", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.645869, margin=0.003152）", "image_id": "train_45", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.15994, margin=0.010229）", "image_id": "train_689", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.983371, margin=0.014233）", "image_id": "train_689", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.482688, margin=0.482688）", "image_id": "train_689", "lesion_id": "L5", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.350775, margin=0.021159）", "image_id": "train_689", "lesion_id": "L6", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.073993, margin=0.073993）", "image_id": "train_162", "lesion_id": "L2", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.285129, margin=0.285129）", "image_id": "train_489", "lesion_id": "L1", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.024447, margin=0.024447）", "image_id": "train_353", "lesion_id": "L3", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.217678, margin=0.173871）", "image_id": "train_240", "lesion_id": "L4", "level": "warn"}
+{"stage": "pairing", "reason": "无法明确归属，标记 uncertain（score=0.10276, margin=0.028495）", "image_id": "train_240", "lesion_id": "L5", "level": "warn"}

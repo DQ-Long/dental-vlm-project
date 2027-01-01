@@ -1,0 +1,4 @@
+﻿arm,n_pairs,b_ctrl_ok_arm_err,c_ctrl_err_arm_ok,diff_pp,p_mcnemar
+mis_adj,191,168,0,88.0,0.0
+sc11,191,2,3,-0.5,1.0
+tr30,167,2,4,-1.2,0.6875

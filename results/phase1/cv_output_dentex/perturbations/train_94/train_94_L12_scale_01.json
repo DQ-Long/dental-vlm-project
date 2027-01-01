@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_94_L12_scale_01",
+  "source_image_id": "train_94",
+  "lesion_id": "L12",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 1,
+  "bbox_original": [
+    2036.0,
+    581.0,
+    2190.0,
+    866.0
+  ],
+  "bbox_perturbed": [
+    2051.4,
+    609.5,
+    2174.6,
+    837.5
+  ],
+  "iou_before_after": 0.64,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.8,
+  "area_ratio": 0.64,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "27",
+  "perturbed_tooth": "27",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42
+}

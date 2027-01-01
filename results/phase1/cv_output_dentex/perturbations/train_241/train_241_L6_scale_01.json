@@ -1,0 +1,38 @@
+{
+  "perturb_id": "train_241_L6_scale_01",
+  "source_image_id": "train_241",
+  "lesion_id": "L6",
+  "lesion_category": "caries",
+  "perturb_type": "scale",
+  "perturb_param": 1,
+  "bbox_original": [
+    1746.0,
+    607.0,
+    1853.0,
+    882.0
+  ],
+  "bbox_perturbed": [
+    1756.7,
+    634.5,
+    1842.3,
+    854.5
+  ],
+  "iou_before_after": 0.64,
+  "center_offset_px": 0.0,
+  "scale_ratio": 0.8,
+  "area_ratio": 0.64,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "25",
+  "perturbed_tooth": "25",
+  "detection_confidence": 1.0,
+  "translate": null,
+  "boundary": null,
+  "translate_basis": null,
+  "translate_sign": null,
+  "mislabel_type": null,
+  "image_width": 2872,
+  "image_height": 1504,
+  "run_seed": 42
+}

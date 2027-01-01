@@ -1,0 +1,7 @@
+{
+  "raw": "```json\n{\n  \"fdi_tooth\": \"45\",\n  \"lesion_type\": \"caries\",\n  \"diagnosis\": \"positive\",\n  \"confidence\": 1.0,\n  \"evidence\": \"冠部有明显的龋齿病变\"\n}\n```",
+  "total_ms": 6523.6,
+  "tokens_in": 1298,
+  "tokens_out": 59,
+  "vram_peak_gb": 2.61
+}

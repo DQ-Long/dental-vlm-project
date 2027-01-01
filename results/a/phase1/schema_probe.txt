@@ -1,0 +1,58 @@
+======================================================================
+DENTEX 数据 schema 探测报告
+根目录: D:\dental-vlm-project\data\raw\dentex\training_data
+======================================================================
+
+[1] 目录与文件统计（图片/JSON）
+  quadrant : images=0, jsons=1
+  quadrant-enumeration-disease : images=0, jsons=1
+  quadrant-enumeration-disease\xrays : images=705, jsons=0
+  quadrant\xrays : images=693, jsons=0
+  quadrant_enumeration : images=0, jsons=1
+  quadrant_enumeration\xrays : images=634, jsons=0
+  unlabelled\xrays : images=1571, jsons=0
+  ---- 合计 images=3603, jsons=3
+
+[2] JSON 结构抽样
+
+  目录: quadrant  (共 1 个JSON)
+  JSON: train_quadrant.json
+    顶层类型: dict, 字段: ['annotations', 'categories', 'images']
+    [images] 类型 list, 长度 693
+    [annotations] 类型 list, 长度 2772
+    [categories] 类型 list, 长度 4
+     annotations[0] 字段: ['area', 'bbox', 'category_id', 'id', 'image_id', 'iscrowd', 'segmentation']
+     样例: {'iscrowd': 0, 'image_id': 1, 'bbox': [1453.9245283018868, 332.2452830188679, 624.5283018867922, 467.92452830188677], 'segmentation': [[1474, 800, 1453, 473, 1931, 332, 2078, 539, 1789, 728]], 'category_id': 0, 'id': 1, 'area': 180569}
+     categories 样例（id -> name）:
+       id=0  name='2'  supercategory=2
+       id=1  name='1'  supercategory=1
+       id=2  name='3'  supercategory=3
+       id=3  name='4'  supercategory=4
+     images[0] 字段: ['file_name', 'height', 'id', 'width']
+     样例: {'height': 1316, 'width': 2965, 'id': 1, 'file_name': 'train_673.png'}
+
+  目录: quadrant-enumeration-disease  (共 1 个JSON)
+  JSON: train_quadrant_enumeration_disease.json
+    顶层类型: dict, 字段: ['annotations', 'categories_1', 'categories_2', 'categories_3', 'images']
+    [images] 类型 list, 长度 705
+    [annotations] 类型 list, 长度 3529
+     annotations[0] 字段: ['area', 'bbox', 'category_id_1', 'category_id_2', 'category_id_3', 'id', 'image_id', 'iscrowd', 'segmentation']
+     样例: {'iscrowd': 0, 'image_id': 1, 'bbox': [542.0, 698.0, 220.0, 271.0], 'segmentation': [[621, 703, 573, 744, 542, 885, 580, 945, 650, 969, 711, 883, 762, 807, 748, 741, 649, 698]], 'id': 1, 'area': 39683, 'category_id_1': 3, 'category_id_2': 7, 'category_id_3': 0}
+     images[0] 字段: ['file_name', 'height', 'id', 'width']
+     样例: {'height': 1316, 'width': 2744, 'id': 1, 'file_name': 'train_673.png'}
+
+  目录: quadrant_enumeration  (共 1 个JSON)
+  JSON: train_quadrant_enumeration.json
+    顶层类型: dict, 字段: ['annotations', 'categories_1', 'categories_2', 'images']
+    [images] 类型 list, 长度 634
+    [annotations] 类型 list, 长度 18095
+     annotations[0] 字段: ['area', 'bbox', 'category_id_1', 'category_id_2', 'id', 'image_id', 'iscrowd', 'segmentation']
+     样例: {'iscrowd': 0, 'image_id': 1, 'bbox': [1283.3333333333333, 459.25925925925924, 100.0, 262.03703703703707], 'segmentation': [[1366, 459, 1383, 662, 1380, 716, 1295, 721, 1288, 659, 1283, 464]], 'id': 1, 'area': 22904, 'category_id_1': 0, 'category_id_2': 0}
+     images[0] 字段: ['file_name', 'height', 'id', 'width']
+     样例: {'height': 1316, 'width': 2710, 'id': 1, 'file_name': 'train_283.png'}
+
+[3] 类别映射一致性（如存在 categories 字段）
+  id=0 name='2' 出现次数=1
+  id=1 name='1' 出现次数=1
+  id=2 name='3' 出现次数=1
+  id=3 name='4' 出现次数=1

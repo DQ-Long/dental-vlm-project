@@ -1,0 +1,5 @@
+﻿strategy,tooth_thr,lesion_thr,roi,n_gt,loc,cls,joint,joint_rate,per_gt,per_loc,per_cls,per_joint
+noflip_t0.05_l0.02,0.05,0.02,False,552,446,351,272,49.28,23,11,0,0
+roi_t0.05_l0.02,0.05,0.02,True,552,446,350,274,49.64,23,11,6,5
+noflip_t0.05_l0.01,0.05,0.01,False,552,446,351,272,49.28,23,11,0,0
+roi_t0.05_l0.01,0.05,0.01,True,552,446,350,274,49.64,23,11,6,5

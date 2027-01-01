@@ -1,0 +1,98 @@
+{
+  "split": "val",
+  "n_den": 552,
+  "roi_threshold": 0.1,
+  "model": "models\\roi\\resnet18_periapical_best.pt",
+  "summary": [
+    {
+      "strategy": "noflip_t0.05_l0.02",
+      "tooth_thr": 0.05,
+      "lesion_thr": 0.02,
+      "roi": false,
+      "n_gt": 552,
+      "loc": 446,
+      "cls": 351,
+      "joint": 272,
+      "joint_rate": 49.28,
+      "per_gt": 23,
+      "per_loc": 11,
+      "per_cls": 0,
+      "per_joint": 0
+    },
+    {
+      "strategy": "roi_t0.05_l0.02",
+      "tooth_thr": 0.05,
+      "lesion_thr": 0.02,
+      "roi": true,
+      "n_gt": 552,
+      "loc": 446,
+      "cls": 350,
+      "joint": 274,
+      "joint_rate": 49.64,
+      "per_gt": 23,
+      "per_loc": 11,
+      "per_cls": 6,
+      "per_joint": 5
+    },
+    {
+      "strategy": "noflip_t0.05_l0.01",
+      "tooth_thr": 0.05,
+      "lesion_thr": 0.01,
+      "roi": false,
+      "n_gt": 552,
+      "loc": 446,
+      "cls": 351,
+      "joint": 272,
+      "joint_rate": 49.28,
+      "per_gt": 23,
+      "per_loc": 11,
+      "per_cls": 0,
+      "per_joint": 0
+    },
+    {
+      "strategy": "roi_t0.05_l0.01",
+      "tooth_thr": 0.05,
+      "lesion_thr": 0.01,
+      "roi": true,
+      "n_gt": 552,
+      "loc": 446,
+      "cls": 350,
+      "joint": 274,
+      "joint_rate": 49.64,
+      "per_gt": 23,
+      "per_loc": 11,
+      "per_cls": 6,
+      "per_joint": 5
+    }
+  ],
+  "bootstrap": {
+    "roi_t0.05_l0.02_vs_noflip": {
+      "joint_delta_pp": 0.37,
+      "joint_delta_ci95": [
+        -0.36,
+        1.27
+      ],
+      "per_joint_delta": 5.02,
+      "per_joint_delta_ci95": [
+        1,
+        10
+      ],
+      "n_boot": 1000,
+      "seed": 2026
+    },
+    "roi_t0.05_l0.01_vs_noflip": {
+      "joint_delta_pp": 0.34,
+      "joint_delta_ci95": [
+        -0.54,
+        1.27
+      ],
+      "per_joint_delta": 4.9,
+      "per_joint_delta_ci95": [
+        1,
+        10
+      ],
+      "n_boot": 1000,
+      "seed": 2026
+    }
+  }
+}

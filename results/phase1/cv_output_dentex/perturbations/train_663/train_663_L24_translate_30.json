@@ -1,0 +1,42 @@
+{
+  "perturb_id": "train_663_L24_translate_30",
+  "source_image_id": "train_663",
+  "lesion_id": "L24",
+  "lesion_category": "caries",
+  "perturb_type": "translate",
+  "perturb_param": 30,
+  "bbox_original": [
+    1108.6,
+    545.6,
+    1208.0,
+    778.8
+  ],
+  "bbox_perturbed": [
+    1095.95,
+    532.95,
+    1195.35,
+    766.15
+  ],
+  "iou_before_after": 0.70267,
+  "center_offset_px": 17.892,
+  "scale_ratio": 1.0,
+  "area_ratio": 1.0,
+  "cross_boundary": null,
+  "edge_clip": false,
+  "edge_clip_sides": [],
+  "original_tooth": "34",
+  "perturbed_tooth": "34",
+  "detection_confidence": 1.0,
+  "translate": {
+    "direction": "diagonal_45",
+    "offset_pct": 18.0,
+    "dx": -12.6516
+  },
+  "boundary": null,
+  "translate_basis": "tooth_width",
+  "translate_sign": -1,
+  "mislabel_type": null,
+  "image_width": 1976,
+  "image_height": 976,
+  "run_seed": 42
+}
