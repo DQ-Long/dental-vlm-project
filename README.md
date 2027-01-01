@@ -70,7 +70,7 @@ VLM 推理（Qwen2.5-VL-3B / 7B，4bit NF4）
 
 ### 2.2 元数据
 
-每条扰动样本都有唯一 `perturb_id`，形如 `image_id_扰动类型_参数编号`。强制字段包括：
+每条扰动样本都有唯一 `perturb_id`，形如 `image_id_lesion_id_扰动类型_参数编号`（规范 v1 的旧示例省略了病灶号；为避免一图多病灶冲突，实际实现统一带病灶号）。强制字段包括：
 
 `source_image_id`、`perturb_id`、`perturb_type`、`perturb_param`、`bbox_original`、`bbox_perturbed`、`iou_before_after`、`center_offset_px`、`scale_ratio`、`cross_boundary`、`edge_clip`、`original_tooth`、`perturbed_tooth`、`detection_confidence`。
 
@@ -227,6 +227,7 @@ R3 配置在 `code/pipeline/config_r3_*.json`，结果在 `results/phase4/r3_7b/
 | R3 详细计划书 | [`docs/R3_计划书_7B量化与外部验证_详细版.docx`](docs/R3_计划书_7B量化与外部验证_详细版.docx) |
 | 数值唯一源 | [`final/report/metrics.json`](final/report/metrics.json) |
 | 运行手册 | [`docs/运行手册.md`](docs/运行手册.md) |
+| 生医工代码审查与优化建议 | [`docs/代码审查_生医工视角.md`](docs/代码审查_生医工视角.md) |
 | 接口说明（供上下游对接） | [`docs/接口说明.md`](docs/接口说明.md) |
 | 文件清单与归档说明 | [`docs/文件清单.md`](docs/文件清单.md) |
 | R2 检测/ROI/可靠性实验 | [`docs/R2_优化成果报告.md`](docs/R2_优化成果报告.md)、[`results/phase3/`](results/phase3/) |

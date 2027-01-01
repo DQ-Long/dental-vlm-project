@@ -38,6 +38,7 @@ from PIL import Image, ImageDraw, ImageFont
 import lesion_card as LC
 from utils import boundary as B
 from utils import geometry as G
+from utils.metadata import make_perturb_id
 from utils.store import load_json, record_from_json
 
 META_FIELDS = [
@@ -228,7 +229,7 @@ def apply_perturb(rec, les, card, cfg: dict, image_w: int, image_h: int):
     new_text = LC.render_card(new_card)
     row = {
         "source_image_id": rec.image_id,
-        "perturb_id": f"{rec.image_id}_{ptype}_{param:02d}",
+        "perturb_id": make_perturb_id(rec.image_id, les.lesion_id, ptype, param),
         "perturb_type": ptype,
         "perturb_param": param,
         "bbox_original": [round(float(v), 1) for v in bbox],

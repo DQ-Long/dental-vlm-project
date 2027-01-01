@@ -78,6 +78,14 @@ class LocalizeTest(unittest.TestCase):
         self.assertIsNone(les[0].tooth_id)
         self.assertEqual(les[0].pairing_status, "uncertain")
 
+    def test_guarded_thresholds_are_configurable(self):
+        teeth = [T("36", 600, 0, 700, 100)]
+        les = [L("L1", 610, 10, 690, 90)]
+        localize(les, teeth, WIDTH, "guarded", {"guarded_min_iou": .70})
+        self.assertEqual(les[0].pairing_status, "uncertain")
+        localize(les, teeth, WIDTH, "guarded", {"guarded_min_iou": .50, "guarded_min_margin": .10})
+        self.assertEqual(les[0].pairing_status, "assigned")
+
     def test_uncertain_when_best_iou_low(self):
         teeth = [T("36", 600, 0, 700, 100)]
         les = [L("L1", 750, 0, 850, 100)]

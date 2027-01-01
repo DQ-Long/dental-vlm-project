@@ -38,6 +38,28 @@ def _rate(hits: Iterable[bool]) -> float:
     return sum(1 for h in hits if h) / len(hits)
 
 
+def _binary(values) -> list[int]:
+    """把布尔/0-1/CSV 字符串统一成 0/1，避免 bool("0") == True 的陷阱。"""
+    out: list[int] = []
+    for v in _norm(values):
+        if isinstance(v, str):
+            s = v.strip().lower()
+            if s in ("", "0", "false", "f", "no", "n"):
+                out.append(0)
+            elif s in ("1", "true", "t", "yes", "y"):
+                out.append(1)
+            else:
+                try:
+                    out.append(int(float(s) != 0))
+                except ValueError as exc:
+                    raise ValueError(f"无法把 {v!r} 转成二值") from exc
+        elif isinstance(v, float) and math.isnan(v):
+            out.append(0)
+        else:
+            out.append(int(bool(v)))
+    return out
+
+
 # ---------------------------------------------------------------- 牙位判定
 def acc_fdi(pred: Sequence, gt: Sequence) -> float:
     """牙位准确率 acc_fdi = #{pred == gt 且 gt 非空} / #{gt 非空}。
@@ -123,7 +145,7 @@ def post_review_error_random(errors: Sequence, rate: float = 0.2, seeds: int = 5
     """
     import random
 
-    y = [int(bool(e)) for e in _norm(errors)]
+    y = _binary(errors)
     if not y:
         return float("nan")
     keep_n = int(round(len(y) * (1 - rate)))
@@ -139,8 +161,8 @@ def post_review_error_random(errors: Sequence, rate: float = 0.2, seeds: int = 5
 
 # ---------------------------------------------------------------- 排序类指标
 def risk_coverage(errors: Sequence, score: Sequence) -> list[tuple[float, float]]:
-    """风险-覆盖曲线：按 score 升序（分低=更该复核）逐个放弃样本，返回 [(coverage, error_rate)]。"""
-    pair = sorted(zip(_norm(score), [int(bool(e)) for e in _norm(errors)]), key=lambda t: t[0])
+    """风险-覆盖曲线：score 越大 = 越可能出错；按 score 升序保留（低风险在前），返回 [(coverage, error_rate)]。"""
+    pair = sorted(zip(_norm(score), _binary(errors)), key=lambda t: t[0])
     errs = [e for _, e in pair]
     n = len(errs)
     pts, cum = [], 0
@@ -165,7 +187,7 @@ def aurc(errors: Sequence, score: Sequence) -> float:
 def ece(probs: Sequence, hits: Sequence, bins: int = 10) -> float:
     """期望校准误差 ECE = Σ (n_b/n) · |acc_b - conf_b|。"""
     p = [float(x) for x in _norm(probs)]
-    y = [int(bool(h)) for h in _norm(hits)]
+    y = _binary(hits)
     if not p:
         return float("nan")
     total, acc = len(p), 0.0
@@ -180,8 +202,29 @@ def ece(probs: Sequence, hits: Sequence, bins: int = 10) -> float:
     return acc
 
 
+def net_benefit(errors: Sequence, score: Sequence, threshold: float = 0.5) -> float:
+    """复核决策的净获益（decision curve）：事件=确实有错，动作=送人工复核。
+
+    nb = TP/n - FP/n * pt/(1-pt)。score 越高越应复核；pt 是“复核收益/漏错代价”
+    的等价阈值。仅作效用敏感性分析，不替代临床成本校准。
+    """
+    if not (0.0 < threshold < 1.0):
+        raise ValueError("threshold 必须在 (0,1) 内")
+    y = _binary(errors)
+    s = [float(v) for v in _norm(score)]
+    if len(y) != len(s):
+        raise ValueError("errors 与 score 长度不一致")
+    n = len(y)
+    if n == 0:
+        return float("nan")
+    flagged = [i for i, v in enumerate(s) if v >= threshold]
+    tp = sum(y[i] for i in flagged)
+    fp = len(flagged) - tp
+    return tp / n - (fp / n) * (threshold / (1.0 - threshold))
+
+
 __all__ = [
     "acc_fdi", "legal_fdi_rate", "follow_card_rate",
     "dir_rate", "car_rate", "flip_rate", "dx_consistency",
-    "post_review_error_random", "risk_coverage", "aurc", "ece",
+    "post_review_error_random", "risk_coverage", "aurc", "ece", "net_benefit",
 ]

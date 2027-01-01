@@ -44,12 +44,14 @@ def localize(lesions: list[Lesion], raw: list[Tooth], width: int,
     if strategy in ('side','mirror','legacy'):
         return teeth, assign_all(lesions, teeth, pcfg)
     diagnostics = []
+    min_iou = float(pcfg.get("guarded_min_iou", .50))
+    min_margin = float(pcfg.get("guarded_min_margin", .10))
     for lesion in lesions:
         ranked = sorted(((G.iou(lesion.bbox,t.bbox),t) for t in teeth),
                         key=lambda pair:(-pair[0],pair[1].tooth_id))
         best,t = ranked[0] if ranked else (0.0,None)
         margin = best - (ranked[1][0] if len(ranked)>1 else 0.0)
-        ok = t is not None and best >= .50 and margin >= .10
+        ok = t is not None and best >= min_iou and margin >= min_margin
         lesion.tooth_id = t.tooth_id if ok else None
         lesion.pairing_status = 'assigned' if ok else 'uncertain'
         lesion.distance_px = G.distance_point_to_bbox(G.center(lesion.bbox),t.bbox) if t else None

@@ -78,5 +78,16 @@ check("aurc 常数分数 ≈ 总体错误率", abs(M.aurc(rnd, [1] * 100) - 0.5)
 check("is_degenerate 常数", R.is_degenerate([1.0] * 10), True)
 check("is_degenerate 非常数", R.is_degenerate([0.1, 0.2]), False)
 
+# ---- CSV 字符串布尔值：不能把 "0" 当 True
+check("risk_coverage 字符串0不是错误", M.risk_coverage(["0", "0", "1", "0"], [1, 1, 9, 1])[0][1], 0.0)
+check("post_review 字符串0/1", M.post_review_error_random(["0", "0", "1", "1"], rate=0.5, seeds=1), 0.5)
+check("ece 字符串命中", M.ece([0.9, 0.1], ["1", "0"], bins=2), 0.1)
+
+# ---- 净获益：完美排序在 pt=0.5 时应为 1 - 0 - 0 = 0.5（全为错时），或至少高于随机
+nb = M.net_benefit([1, 0, 1, 0], [0.9, 0.1, 0.8, 0.2], threshold=0.5)
+check("net_benefit 完美排序", nb, 0.5)
+nb_rand = M.net_benefit([1, 0, 1, 0], [0.5, 0.5, 0.5, 0.5], threshold=0.5)
+check("net_benefit 全复核", nb_rand, 0.0)
+
 print(f"\n{'全部通过' if not FAILED else '失败: ' + ', '.join(FAILED)}")
 raise SystemExit(0 if not FAILED else 1)
